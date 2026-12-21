@@ -85,6 +85,13 @@ h2 { font-size: 1.5rem; }
 #liste-et input { position: absolute; opacity: 0; pointer-events: none; }
 .num { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--accent); color: var(--accent); display: grid; place-items: center; font-weight: 700; font-size: 1.05rem; }
 #liste-et input:focus-visible + .num { outline: 3px solid var(--accent); outline-offset: 2px; }
+.corps { flex: 1; min-width: 0; }
+.qtes { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.qtes:empty { display: none; }
+.qtes span { background: var(--creme); border: 1px solid var(--ligne); border-radius: 999px; padding: 3px 12px; font-size: 16px; color: var(--texte); }
+.fait .qtes { opacity: .55; }
+.focus-qtes { margin: -8px 0 22px; }
+.focus-qtes span { background: #fff; font-size: 18px; padding: 5px 14px; }
 .fait .num { background: var(--accent); color: #fff; }
 .fait .texte { color: var(--doux); text-decoration: line-through; }
 

@@ -61,6 +61,39 @@ async function telecharger(nom, contenu) {
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
 }
 
+/* ---- Quantités citées dans une étape : repérage des ingrédients par leur nom ---- */
+const MOTS_VIDES = new Set(["de", "d", "du", "des", "la", "le", "les", "l", "un", "une", "gros", "grosse", "grosses", "petit", "petite",
+  "petits", "petites", "belle", "belles", "bon", "bonne", "jeune", "jeunes", "bouquet", "poignee", "morceau", "branche", "gousse", "gousses", "pincee"]);
+const SYNONYMES = { sucre: ["sucre", "cassonade", "vergeoise"], cassonade: ["sucre", "cassonade", "vergeoise"], vergeoise: ["sucre", "cassonade", "vergeoise"] };
+
+function normaliser(s) {
+  return sansAccents(String(s).replace(/œ/gi, "oe").replace(/æ/gi, "ae"));
+}
+const ADJECTIFS = new Set(["liquide", "frais", "fraiche", "fraichement", "doux", "douce", "fin", "fine", "fort", "forte", "entier", "entiers", "entiere",
+  "noir", "noire", "blanc", "blanche", "rouge", "rouges", "vert", "verte", "verts", "moulu", "moulue", "rape", "rapee", "hache", "haches", "froid", "froide",
+  "tiede", "neutre", "grille", "grilles", "grillee", "seche", "sechee", "sechees", "secs", "sec", "brute", "pur", "pure", "bien", "extra", "feuille", "feuilles",
+  "tige", "tiges", "ferme", "fermes", "mou", "mous", "rond", "ronde", "rondes", "chimique", "poudre", "environ", "moyen", "moyenne", "moyennes", "plat", "plates"]);
+function motsCles(nom) {
+  const debut = normaliser(nom).split(/[(,;:+]/)[0].split(/ a | ou | et /)[0].replace(/\bnon \w+/g, "");
+  const mots = debut.split(/[^a-z]+/).filter(w => w.length >= 3 && !MOTS_VIDES.has(w) && !ADJECTIFS.has(w));
+  const reste = mots.length ? mots : debut.split(/[^a-z]+/).filter(w => w.length >= 3 && !MOTS_VIDES.has(w));
+  return [...new Set(reste.map(m => (m.length > 3 ? m.replace(/[sx]$/, "") : m)))];
+}
+function motCle(nom) { return motsCles(nom).join("/"); }
+function nomCourt(nom) {
+  let s = String(nom).split(/[(;:+]/)[0].split(",")[0].trim().replace(/^(de |d['’]|du |des )/i, "");
+  if (s.length > 34) s = s.slice(0, 32).replace(/\s+\S*$/, "") + "…";
+  return s;
+}
+function ingredientsDeLEtape(recette, texte) {
+  const t = normaliser(texte);
+  return recette.ingredients.filter(i => {
+    if (i.quantite === null || i.quantite === undefined) return false;
+    const cles = motsCles(i.nom).flatMap(c => SYNONYMES[c] || [c]);
+    return cles.some(k => new RegExp("(^|[^a-z])" + k + "(s|x)?($|[^a-z])").test(t));
+  });
+}
+
 function slug(s) {
   return sansAccents(s).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "recette";
 }
@@ -86,13 +119,14 @@ function formaterQuantite(q) {
   if (q === null || q === undefined) return "";
   const fractions = [[0.25, "¼"], [1 / 3, "⅓"], [0.5, "½"], [2 / 3, "⅔"], [0.75, "¾"]];
   if (q >= 100) return String(Math.round(q / 5) * 5);
+  if (q >= 10) return String(Math.round(q));
   const entier = Math.floor(q + 1e-9);
   const reste = q - entier;
-  if (reste < 0.05) return String(entier);
+  if (entier > 0 && reste < 0.12) return String(entier);
   for (const [v, s] of fractions) {
-    if (Math.abs(reste - v) < 0.06) return (entier ? entier + " " : "") + s;
+    if (Math.abs(reste - v) < 0.07) return (entier ? entier + " " : "") + s;
   }
-  if (reste > 0.95) return String(entier + 1);
+  if (reste > 0.9) return String(entier + 1);
   return String(Math.round(q * 10) / 10).replace(".", ",");
 }
 

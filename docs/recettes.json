@@ -11,7 +11,8 @@
       "dessert",
       "végétarien",
       "gâteau",
-      "chocolat"
+      "chocolat",
+      "goûter"
     ],
     "astuce": "Le secret : l'émulsion à chaud et une cuisson arrêtée à cœur fondant, sans levure. Moule carré 20 × 20 cm.",
     "ingredients": [
@@ -748,57 +749,62 @@
   },
   {
     "id": "pad-thai",
-    "titre": "Pad Thaï",
+    "titre": "Pad thaï",
     "photo": "assets/photos/pad-thai.svg",
     "portions": 4,
-    "temps_prep": 30,
+    "temps_prep": 50,
     "temps_cuisson": 10,
     "difficulte": "moyen",
     "categories": [
       "plat",
       "asiatique"
     ],
-    "astuce": "Le secret : tremper les nouilles à l'eau tiède (jamais les bouillir) et préparer la sauce avant d'allumer le feu. Équilibre aigre-doux-salé-umami.",
+    "astuce": "Le piège du pad thaï maison : des nouilles détrempées ou une sauce fade. Tout doit être prêt avant d'allumer le feu, et le wok doit être brûlant. Équilibre sucré, acide, salé, umami.",
     "ingredients": [
       {
-        "quantite": 300,
+        "quantite": 325,
         "unite": "g",
-        "nom": "de nouilles de riz moyennes"
+        "nom": "de nouilles de riz plates moyennes (n° 5), trempées 30 à 45 min dans l'eau tiède ou froide (fermes, pas cuites à l'eau bouillante)"
       },
       {
-        "quantite": 300,
+        "quantite": 275,
         "unite": "g",
-        "nom": "de crevettes décortiquées (ou de blanc de poulet émincé)"
+        "nom": "de crevettes décortiquées (ou de poulet émincé)"
       },
       {
         "quantite": 3,
         "unite": "",
-        "nom": "œufs"
-      },
-      {
-        "quantite": 2,
-        "unite": "",
-        "nom": "échalotes émincées"
+        "nom": "œufs battus"
       },
       {
         "quantite": 3,
-        "unite": "gousses",
-        "nom": "d'ail hachées"
-      },
-      {
-        "quantite": 2,
         "unite": "c. à soupe",
-        "nom": "d'huile neutre"
+        "nom": "de pâte de tamarin (délayée dans un peu d'eau chaude si dense) (sauce)"
       },
       {
-        "quantite": 175,
-        "unite": "g",
-        "nom": "de pousses de soja"
+        "quantite": 3,
+        "unite": "c. à soupe",
+        "nom": "de sucre de palme ou de cassonade (sauce)"
+      },
+      {
+        "quantite": 3,
+        "unite": "c. à soupe",
+        "nom": "de sauce de poisson (nuoc-mâm), ou de tamari pour une version plus douce (sauce)"
       },
       {
         "quantite": 1,
-        "unite": "bouquet",
-        "nom": "de ciboulette thaïe (ou de ciboulette ordinaire)"
+        "unite": "c. à café",
+        "nom": "de piment en paillettes (sauce, facultatif)"
+      },
+      {
+        "quantite": 120,
+        "unite": "g",
+        "nom": "de pousses de soja frais"
+      },
+      {
+        "quantite": 5,
+        "unite": "tiges",
+        "nom": "de ciboule thaï ou de cébette, en tronçons"
       },
       {
         "quantite": 60,
@@ -808,36 +814,25 @@
       {
         "quantite": 2,
         "unite": "",
-        "nom": "citrons verts"
+        "nom": "citrons verts en quartiers"
       },
       {
-        "quantite": 3,
+        "quantite": 4,
         "unite": "c. à soupe",
-        "nom": "de pâte de tamarin (sauce)"
+        "nom": "d'huile neutre (au total)"
       },
       {
-        "quantite": 2.5,
-        "unite": "c. à soupe",
-        "nom": "de sucre de palme ou de cassonade (sauce)"
-      },
-      {
-        "quantite": 2,
-        "unite": "c. à soupe",
-        "nom": "de sauce poisson ou de tamari (sauce)"
-      },
-      {
-        "quantite": 1,
-        "unite": "c. à soupe",
-        "nom": "de sauce soja (sauce)"
+        "quantite": null,
+        "unite": "",
+        "nom": "coriandre"
       }
     ],
     "etapes": [
-      "Mélanger les ingrédients de la sauce (tamarin, sucre de palme, sauce poisson, sauce soja) avant d'allumer le feu.",
-      "Réhydrater les nouilles dans de l'eau tiède jusqu'à ce qu'elles soient souples mais encore fermes, puis égoutter.",
-      "Chauffer l'huile dans un wok très chaud. Saisir l'ail et les échalotes 30 secondes, ajouter les crevettes (ou le poulet) et cuire 2 à 3 minutes jusqu'à coloration. Pousser sur le côté.",
-      "Casser les œufs dans le wok et les brouiller.",
-      "Ajouter les nouilles et la sauce, enrober 1 à 2 minutes à feu vif en ajoutant un trait d'eau si besoin.",
-      "Terminer avec les pousses de soja, la ciboulette, les cacahuètes et le jus d'un citron vert. Servir avec l'autre citron en quartiers."
+      "Tremper les nouilles 30 à 45 minutes dans l'eau tiède ou froide : elles doivent rester fermes, pas cuites.",
+      "Sauce : faire fondre ensemble le tamarin, le sucre et la sauce de poisson à feu doux 1 minute, puis couper le feu.",
+      "Saisie : chauffer le wok à fumée, saisir les crevettes (ou le poulet) 1 à 2 minutes, réserver.",
+      "Œufs et nouilles : remettre un filet d'huile, verser les œufs et les brouiller rapidement. Ajouter les nouilles égouttées et la sauce. Sauter vigoureusement 2 à 3 minutes en remuant sans cesse, pour que les nouilles boivent la sauce sans coller.",
+      "Finition : remettre les crevettes (ou le poulet), ajouter les pousses de soja et la ciboule, donner 3 à 4 tours de wok (garder le croquant). Servir immédiatement avec les cacahuètes, le citron vert et la coriandre."
     ]
   },
   {
@@ -958,7 +953,8 @@
     "categories": [
       "plat",
       "asiatique",
-      "végétarien"
+      "végétarien",
+      "curry"
     ],
     "astuce": "Le secret : faire « fleurir » les épices dans la matière grasse avant d'ajouter les liquides. Pour 4 à 5 personnes. Avec une pâte de curry (verte ou rouge), remplacer les 4 épices par 2 c. à soupe de pâte. On peut remplacer le lait de coco par 400 g de tomates concassées.",
     "ingredients": [
@@ -1406,7 +1402,8 @@
       "dessert",
       "végétarien",
       "pain",
-      "pâtisserie"
+      "pâtisserie",
+      "goûter"
     ],
     "astuce": "Le secret : un pétrissage long pour développer le réseau de gluten (test du voile) et un pointage retardé au froid (12 h) qui fige le beurre et facilite le façonnage. Pour 2 petites brioches ou 1 grande tresse. Prévoir une nuit de repos au frais.",
     "ingredients": [
@@ -1460,6 +1457,1011 @@
       "Le lendemain, façonner la pâte bien froide (en boules pour une brioche Nanterre, ou en 3 brins pour une tresse) et déposer dans des moules beurrés.",
       "Apprêt : laisser lever 1 h 30 à 2 h à température ambiante (25–28 °C maximum, jamais plus chaud sinon le beurre fond), jusqu'au doublement du volume.",
       "Préchauffer le four à 175 °C. Dorer délicatement au pinceau (sans appuyer), saupoudrer éventuellement de sucre perlé et enfourner 25 à 30 minutes (15 minutes pour des briochettes individuelles). Démouler tiède sur une grille."
+    ]
+  },
+  {
+    "id": "ceviche-peruvien",
+    "titre": "Ceviche péruvien & sa leche de tigre",
+    "photo": "assets/photos/ceviche-peruvien.svg",
+    "portions": 4,
+    "temps_prep": 40,
+    "temps_cuisson": 0,
+    "difficulte": "moyen",
+    "categories": [
+      "entrée",
+      "poisson",
+      "péruvien"
+    ],
+    "astuce": "Le secret : la fraîcheur absolue du poisson, une coupe nette (jamais écrasée) et un choc acide court. On cherche un poisson nacré à cœur, pas « cuit » façon bloc blanc.",
+    "ingredients": [
+      {
+        "quantite": 600,
+        "unite": "g",
+        "nom": "de filet de bar, dorade, lieu jaune ou maigre extra-frais (sans peau, paré, en cubes de 1,5 cm)"
+      },
+      {
+        "quantite": 180,
+        "unite": "ml",
+        "nom": "de jus de citron vert fraîchement pressé (leche de tigre ; sans presser la partie blanche, qui rend amer)"
+      },
+      {
+        "quantite": 80,
+        "unite": "g",
+        "nom": "de parures de poisson (ou 1 petit filet sacrifié) (leche de tigre)"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "oignon rouge : une moitié dans la leche de tigre, l'autre émincée très fin pour la garniture"
+      },
+      {
+        "quantite": 1,
+        "unite": "branche",
+        "nom": "de céleri (leche de tigre)"
+      },
+      {
+        "quantite": 1,
+        "unite": "gousse",
+        "nom": "d'ail dégermée (leche de tigre)"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de gingembre frais (leche de tigre)"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "",
+        "nom": "piment ají amarillo ou piment frais, épépiné (leche de tigre, selon tolérance)"
+      },
+      {
+        "quantite": 1,
+        "unite": "poignée",
+        "nom": "de coriandre, tiges incluses (leche de tigre)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "nom": "de fumet de poisson froid, ou 2 glaçons (pour garder l'émulsion glacée)"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "patate douce, cuite à l'eau ou à la vapeur puis tranchée"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "sel fin, maïs type choclo ou grains de maïs grillés, feuilles de coriandre, huile d'olive neutre ou piment en poudre"
+      }
+    ],
+    "etapes": [
+      "Leche de tigre : mixer à grande vitesse 20 à 30 secondes tous les ingrédients de la base avec le sel, puis passer au chinois étamine en pressant bien. Réserver au grand froid (bol posé sur un saladier de glace).",
+      "Mise en place : garder les cubes de poisson au réfrigérateur jusqu'à la dernière seconde. Les saler légèrement juste avant l'assemblage pour amorcer l'osmose.",
+      "Saisissement acide : verser la leche de tigre glacée sur le poisson avec l'oignon rouge rincé à l'eau glacée et un filet d'huile. Mélanger 45 secondes à 1 minute 30 maximum, selon l'épaisseur des cubes.",
+      "Dressage : servir immédiatement dans des assiettes creuses glacées, avec la patate douce, le maïs et la coriandre."
+    ]
+  },
+  {
+    "id": "couscous-traditionnel",
+    "titre": "Couscous traditionnel",
+    "photo": "assets/photos/couscous-traditionnel.svg",
+    "portions": 6,
+    "temps_prep": 40,
+    "temps_cuisson": 90,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "viande",
+      "maghrébin"
+    ],
+    "astuce": "L'objectif : une graine légère qui ne colle pas, un bouillon parfumé par couches (épices torréfiées, légumes racines, pois chiches) et une cuisson maîtrisée. La viande est facultative pour une version végétarienne.",
+    "ingredients": [
+      {
+        "quantite": 650,
+        "unite": "g",
+        "nom": "de semoule moyenne"
+      },
+      {
+        "quantite": 3,
+        "unite": "c. à soupe",
+        "nom": "d'huile d'olive (semoule)"
+      },
+      {
+        "quantite": 55,
+        "unite": "cl",
+        "nom": "d'eau tiède, en plusieurs passes (semoule)"
+      },
+      {
+        "quantite": 900,
+        "unite": "g",
+        "nom": "d'épaule d'agneau ou de poulet fermier en morceaux (ou merguez saisies à part)"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "gros oignons émincés"
+      },
+      {
+        "quantite": 3,
+        "unite": "gousses",
+        "nom": "d'ail écrasées"
+      },
+      {
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "nom": "de concentré de tomate"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "tomates concassées (ou 1 boîte de pulpe)"
+      },
+      {
+        "quantite": 4,
+        "unite": "",
+        "nom": "carottes"
+      },
+      {
+        "quantite": 3,
+        "unite": "",
+        "nom": "navets violets"
+      },
+      {
+        "quantite": 3,
+        "unite": "",
+        "nom": "courgettes"
+      },
+      {
+        "quantite": 1,
+        "unite": "morceau",
+        "nom": "de potimarron ou de courge"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "de pois chiches cuits (trempés la veille et cuits, ou en bocal rincés)"
+      },
+      {
+        "quantite": 1,
+        "unite": "branche",
+        "nom": "de céleri"
+      },
+      {
+        "quantite": 1,
+        "unite": "bouquet",
+        "nom": "de coriandre ou de persil"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "nom": "de curcuma"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de cumin moulu"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de gingembre moulu"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "c. à café",
+        "nom": "de paprika doux ou fumé"
+      },
+      {
+        "quantite": 1,
+        "unite": "pincée",
+        "nom": "de cannelle"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "sel, poivre, huile d'olive, noix de beurre, harissa, raisins secs (pour accompagner)"
+      }
+    ],
+    "etapes": [
+      "Base aromatique : faire revenir la viande (si utilisée) dans un fond d'huile d'olive, puis ajouter les oignons, l'ail et les épices (curcuma, cumin, gingembre, paprika, cannelle) 2 minutes à feu moyen, pour les torréfier sans les brûler.",
+      "Mouillage : ajouter les tomates, le concentré, les pois chiches, les carottes, les navets et le céleri, puis couvrir d'eau chaude (environ 2 à 2,5 L). Mijoter à feu doux 45 minutes.",
+      "Courgettes et courge : les ajouter 20 à 25 minutes avant la fin pour qu'elles gardent leur tenue.",
+      "Semoule : mélanger la semoule avec l'huile d'olive et le sel.",
+      "1re vapeur : 15 minutes au-dessus du bouillon frémissant (couscoussier ou passoire vapeur). Verser dans un grand plat, aérer à la fourchette, arroser d'un verre d'eau tiède et laisser absorber.",
+      "2e vapeur : 15 minutes. Aérer, réajuster l'eau si nécessaire.",
+      "3e vapeur : 10 minutes. Terminer par une noix de beurre ou un filet d'huile d'olive.",
+      "Servir la semoule garnie de viande et de légumes, avec le bouillon, la harissa délayée dans une louche de bouillon et des raisins secs gonflés à l'eau chaude."
+    ]
+  },
+  {
+    "id": "flammekueche",
+    "titre": "Flammekueche (tarte flambée alsacienne)",
+    "photo": "assets/photos/flammekueche.svg",
+    "portions": 4,
+    "temps_prep": 40,
+    "temps_cuisson": 25,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "viande",
+      "alsacien",
+      "tarte"
+    ],
+    "astuce": "La clé : une pâte très fine, croustillante sur les bords et souple au centre, et une garniture légère qui ne détrempe pas le fond. Pour 4 grandes tartes fines. Prévoir 1 h de repos pour la pâte.",
+    "ingredients": [
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "de farine de blé T55 ou T65 (pâte)"
+      },
+      {
+        "quantite": 255,
+        "unite": "ml",
+        "nom": "d'eau tiède (pâte)"
+      },
+      {
+        "quantite": 30,
+        "unite": "ml",
+        "nom": "d'huile neutre, tournesol ou colza (pâte)"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de sel fin (pâte)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "en option : 3 à 4 g de levure fraîche pour une pâte levée très fine, sinon sans levure pour un craquant pur"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "de fromage blanc égoutté ou de faisselle bien essorée (appareil)"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de crème fraîche épaisse (appareil)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "muscade, poivre noir, sel léger (appareil)"
+      },
+      {
+        "quantite": 3,
+        "unite": "",
+        "nom": "oignons blancs ou jaunes, émincés très finement"
+      },
+      {
+        "quantite": 225,
+        "unite": "g",
+        "nom": "de poitrine fumée en fins bâtonnets (blanchie 2 min si très salée, bien égouttée)"
+      }
+    ],
+    "etapes": [
+      "Pâte : pétrir 8 à 10 minutes jusqu'à obtenir une pâte lisse et élastique. Filmer et laisser reposer 1 heure à température ambiante (ou au frais).",
+      "Four au maximum : préchauffer à 250–280 °C, idéalement avec une pierre réfractaire ou une plaque retournée brûlante.",
+      "Mélanger le fromage blanc, la crème fraîche, la muscade, le poivre et un peu de sel.",
+      "Abaisse : étaler au rouleau sur 2 à 3 mm d'épaisseur maximum.",
+      "Montage et cuisson : napper finement d'appareil, répartir les oignons et les lardons. Enfourner 6 à 9 minutes : les bords doivent cloquer et dorer sans brûler l'appareil."
+    ]
+  },
+  {
+    "id": "gyozas",
+    "titre": "Gyozas maison",
+    "photo": "assets/photos/gyozas.svg",
+    "portions": 6,
+    "temps_prep": 90,
+    "temps_cuisson": 10,
+    "difficulte": "difficile",
+    "categories": [
+      "plat",
+      "asiatique",
+      "viande"
+    ],
+    "astuce": "La technique « hane-tsuki » (cuisson vapeur, saisissement, puis fine dentelle croustillante) fait toute la différence. Pâte fine, farce juteuse et socle croustillant. Environ 40 à 50 pièces.",
+    "ingredients": [
+      {
+        "quantite": 400,
+        "unite": "g",
+        "nom": "de farine T55 (pâte)"
+      },
+      {
+        "quantite": 200,
+        "unite": "ml",
+        "nom": "d'eau très chaude, à peine bouillante (pâte)"
+      },
+      {
+        "quantite": 4,
+        "unite": "g",
+        "nom": "de sel (pâte)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "fécule de maïs pour le façonnage"
+      },
+      {
+        "quantite": 400,
+        "unite": "g",
+        "nom": "de porc haché gras (échine), ou crevettes crues hachées au couteau + poulet (farce)"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "de chou chinois finement haché, salé 10 min puis pressé à bloc dans un torchon (farce)"
+      },
+      {
+        "quantite": 3,
+        "unite": "",
+        "nom": "cives ou cébettes ciselées (farce)"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de gingembre râpé (farce)"
+      },
+      {
+        "quantite": 2,
+        "unite": "gousses",
+        "nom": "d'ail râpées (farce)"
+      },
+      {
+        "quantite": 1.5,
+        "unite": "c. à soupe",
+        "nom": "de sauce soja ou de tamari (farce)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "nom": "d'huile de sésame grillé (farce)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de saké ou de mirin (farce)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de fécule diluée dans 120 ml d'eau (cuisson, pour la croûte dentelle)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "poivre, huile neutre pour la cuisson ; sauce : soja ou tamari, vinaigre de riz, quelques gouttes d'huile pimentée"
+      }
+    ],
+    "etapes": [
+      "Pâte : mélanger la farine et le sel, verser l'eau chaude en filet en pétrissant 8 à 10 minutes. Laisser reposer 30 à 45 minutes sous film.",
+      "Farce : travailler la viande dans un seul sens avec l'assaisonnement jusqu'à ce qu'elle devienne collante, puis incorporer le chou essoré, les cives, le gingembre et l'ail.",
+      "Façonnage : détailler des disques d'environ 8 cm (2 mm d'épaisseur), garnir d'une cuillère à café de farce, humidifier le bord et plisser un côté en le rabattant sur l'autre.",
+      "Cuisson : saisir les bases 2 minutes dans une poêle huilée à feu moyen-vif. Verser le mélange eau et fécule, couvrir 5 à 6 minutes jusqu'à évaporation, puis découvrir 1 à 2 minutes pour sécher et dorer la dentelle. Retourner sur l'assiette.",
+      "Servir avec la sauce : soja ou tamari, vinaigre de riz et quelques gouttes d'huile pimentée."
+    ]
+  },
+  {
+    "id": "boeuf-bourguignon",
+    "titre": "Bœuf bourguignon",
+    "photo": "assets/photos/boeuf-bourguignon.svg",
+    "portions": 6,
+    "temps_prep": 40,
+    "temps_cuisson": 180,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "viande",
+      "mijoté"
+    ],
+    "astuce": "Le secret : un brunissage franc (réaction de Maillard), un déglaçage complet des sucs et une cuisson lente à frémissement, jamais à gros bouillons, pour que le collagène se transforme en gélatine. Sauce nappante, viande fondante.",
+    "ingredients": [
+      {
+        "quantite": 1300,
+        "unite": "g",
+        "nom": "de bœuf à mijoter (joue, paleron ou macreuse), en gros cubes de 4–5 cm"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de poitrine fumée en lardons (blanchis 2 min)"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "carottes en rondelles épaisses"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "oignon ciselé"
+      },
+      {
+        "quantite": 2,
+        "unite": "gousses",
+        "nom": "d'ail écrasées"
+      },
+      {
+        "quantite": 75,
+        "unite": "cl",
+        "nom": "de vin rouge de garde ou de terroir (Bourgogne, Morgon ou Madiran)"
+      },
+      {
+        "quantite": 30,
+        "unite": "cl",
+        "nom": "de bouillon de bœuf (ou fond brun)"
+      },
+      {
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "nom": "de concentré de tomate"
+      },
+      {
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "nom": "de farine (pour singer)"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "bouquet garni (thym, laurier, queues de persil)"
+      },
+      {
+        "quantite": 275,
+        "unite": "g",
+        "nom": "de champignons de Paris ou de chanterelles"
+      },
+      {
+        "quantite": 175,
+        "unite": "g",
+        "nom": "de petits oignons grelots (ou d'échalotes)"
+      },
+      {
+        "quantite": 1,
+        "unite": "noix",
+        "nom": "de beurre"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "huile neutre ou beurre clarifié, sel, poivre"
+      }
+    ],
+    "etapes": [
+      "Saisie : sécher la viande et la saisir par petites fournées dans une cocotte très chaude avec un filet d'huile. Réserver.",
+      "Base et singeage : faire revenir les lardons, les carottes et l'oignon. Ajouter l'ail et le concentré de tomate (1 minute), remettre la viande, saupoudrer de farine et mélanger 1 à 2 minutes pour la torréfier.",
+      "Mouillage : verser le vin en grattant bien les sucs, ajouter le bouillon à hauteur et le bouquet garni. Couvrir et cuire 2 h 30 à 3 h à 140–150 °C au four (ou à feu très doux).",
+      "Garniture à part : faire glacer les oignons grelots (eau, sucre, beurre, sel) et poêler vivement les champignons.",
+      "Finition : retirer le bouquet garni, incorporer les champignons et les grelots 15 minutes avant la fin. Si la sauce est trop liquide, la réduire à découvert ou la lier légèrement au beurre manié."
+    ]
+  },
+  {
+    "id": "poulet-chorizo",
+    "titre": "Mijoté de poulet au chorizo",
+    "photo": "assets/photos/poulet-chorizo.svg",
+    "portions": 4,
+    "temps_prep": 20,
+    "temps_cuisson": 50,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "viande",
+      "mijoté"
+    ],
+    "astuce": "On utilise la graisse rendue par le chorizo comme base de cuisson, pour infuser le paprika fumé et l'ail dans la chair du poulet. Gras parfumé, légumes fondants.",
+    "ingredients": [
+      {
+        "quantite": 1000,
+        "unite": "g",
+        "nom": "de hauts de cuisse de poulet désossés (plus juteux que les blancs)"
+      },
+      {
+        "quantite": 190,
+        "unite": "g",
+        "nom": "de chorizo fort ou doux, sans boyau, en rondelles ou demi-lunes"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "oignon"
+      },
+      {
+        "quantite": 3,
+        "unite": "gousses",
+        "nom": "d'ail"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "poivron rouge en lanières"
+      },
+      {
+        "quantite": 400,
+        "unite": "g",
+        "nom": "de tomates concassées (ou de pulpe)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de paprika fumé"
+      },
+      {
+        "quantite": 1,
+        "unite": "branche",
+        "nom": "de thym"
+      },
+      {
+        "quantite": 1,
+        "unite": "feuille",
+        "nom": "de laurier"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "en option : 400 g de pommes de terre fermes en cubes ou 250 g de pois chiches rincés"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "persil plat ciselé, un trait de jus de citron ou de vinaigre de Xérès, un peu de bouillon si besoin"
+      }
+    ],
+    "etapes": [
+      "Extraction du gras : faire revenir le chorizo 3 à 4 minutes à feu moyen dans une cocotte ; l'égoutter et garder la cocotte.",
+      "Saisie du poulet : dorer les hauts de cuisse dans l'huile du chorizo, puis les réserver.",
+      "Compotée : faire suer l'oignon et le poivron, ajouter l'ail et le paprika 30 secondes. Déglacer avec les tomates, ajouter le thym, le laurier et, si utilisés, les pommes de terre ou les pois chiches.",
+      "Mijotage : remettre le poulet et le chorizo, couvrir à moitié (avec un peu de bouillon si besoin) et laisser mijoter 35 à 45 minutes à feu doux.",
+      "Rectifier l'acidité avec le citron ou le vinaigre de Xérès, parsemer de persil et servir."
+    ]
+  },
+  {
+    "id": "gratin-dauphinois",
+    "titre": "Gratin dauphinois",
+    "photo": "assets/photos/gratin-dauphinois.svg",
+    "portions": 6,
+    "temps_prep": 30,
+    "temps_cuisson": 90,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "végétarien",
+      "gratin"
+    ],
+    "astuce": "La vraie version ne contient ni fromage ni œuf : la liaison vient de l'amidon de la pomme de terre, infusé dans le lait et la crème. Ne pas rincer les tranches.",
+    "ingredients": [
+      {
+        "quantite": 1300,
+        "unite": "g",
+        "nom": "de pommes de terre à chair fondante (Monnalisa, Charlotte ou Agria), épluchées et tranchées à 2–3 mm (mandoline), non rincées"
+      },
+      {
+        "quantite": 40,
+        "unite": "cl",
+        "nom": "de crème entière liquide"
+      },
+      {
+        "quantite": 40,
+        "unite": "cl",
+        "nom": "de lait entier"
+      },
+      {
+        "quantite": 3,
+        "unite": "gousses",
+        "nom": "d'ail (1 pour frotter le plat, le reste écrasé dans le lait)"
+      },
+      {
+        "quantite": 1,
+        "unite": "pincée",
+        "nom": "de muscade râpée"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de beurre"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "sel fin, poivre blanc"
+      }
+    ],
+    "etapes": [
+      "Infusion : porter à frémissement le lait, la crème, l'ail écrasé, le sel, le poivre et la muscade. Couper le feu et laisser infuser 15 minutes.",
+      "Précuisson (facultative, mais pour une cuisson très régulière) : plonger les tranches 8 à 10 minutes dans l'infusion frémissante.",
+      "Montage : frotter un plat à gratin avec l'ail, le beurrer, disposer les tranches en couches serrées et verser le liquide à fleur (sans noyer).",
+      "Cuisson : 1 h 15 à 1 h 30 à 160–170 °C (chaleur douce). Le dessus doit être doré et cloqué, et un couteau doit s'enfoncer sans résistance. Laisser reposer 10 minutes avant de couper."
+    ]
+  },
+  {
+    "id": "curry-rouge",
+    "titre": "Curry rouge de légumes",
+    "photo": "assets/photos/curry-rouge.svg",
+    "portions": 4,
+    "temps_prep": 25,
+    "temps_cuisson": 30,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "asiatique",
+      "curry"
+    ],
+    "astuce": "La clé : faire frire la pâte de curry dans la crème épaisse du lait de coco (la partie supérieure de la boîte), pour libérer les huiles essentielles des piments et de la citronnelle. Pâte torréfiée, lait de coco émulsionné.",
+    "ingredients": [
+      {
+        "quantite": 2.5,
+        "unite": "c. à soupe",
+        "nom": "de pâte de curry rouge (à doser selon le piquant)"
+      },
+      {
+        "quantite": 800,
+        "unite": "ml",
+        "nom": "de lait de coco entier (2 boîtes)"
+      },
+      {
+        "quantite": 15,
+        "unite": "cl",
+        "nom": "de bouillon de légumes"
+      },
+      {
+        "quantite": 1.5,
+        "unite": "c. à soupe",
+        "nom": "de sauce de poisson (nuoc-mâm) ou de tamari"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "nom": "de sucre de palme ou de cassonade"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "patate douce en cubes"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "poivron rouge"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de haricots verts ou de pois gourmands"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "aubergine (ou courgette) en dés"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "oignon émincé"
+      },
+      {
+        "quantite": 2,
+        "unite": "gousses",
+        "nom": "d'ail"
+      },
+      {
+        "quantite": 1,
+        "unite": "morceau",
+        "nom": "de gingembre râpé"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "pour finir : feuilles de combava (si possible), coriandre fraîche, basilic thaï, quartiers de citron vert, riz jasmin cuit à la vapeur"
+      }
+    ],
+    "etapes": [
+      "Casser le coco : ouvrir une boîte sans la secouer et prélever 3 à 4 cuillères à soupe de crème épaisse. La faire crépiter au wok ou à la cocotte à feu moyen-vif.",
+      "Torréfaction : ajouter la pâte de curry, l'ail et le gingembre ; remuer 1 à 2 minutes, jusqu'à ce que l'huile se sépare et sente fort.",
+      "Mijotage : ajouter l'oignon, la patate douce et l'aubergine, verser le reste du lait de coco et le bouillon. Mijoter 15 à 20 minutes.",
+      "Finition : ajouter le poivron et les haricots verts 5 à 7 minutes avant la fin. Assaisonner (salé, sucré, acide) avec le nuoc-mâm ou le tamari, le sucre et le citron vert.",
+      "Servir avec le riz jasmin, la coriandre, le basilic thaï et les feuilles de combava."
+    ]
+  },
+  {
+    "id": "curry-vert",
+    "titre": "Curry vert coco",
+    "photo": "assets/photos/curry-vert.svg",
+    "portions": 4,
+    "temps_prep": 20,
+    "temps_cuisson": 20,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "asiatique",
+      "curry"
+    ],
+    "astuce": "Plus aromatique et plus vif que le rouge grâce aux herbes vertes, il demande des légumes qui gardent du croquant : cuisson courte.",
+    "ingredients": [
+      {
+        "quantite": 2.5,
+        "unite": "c. à soupe",
+        "nom": "de pâte de curry vert"
+      },
+      {
+        "quantite": 700,
+        "unite": "ml",
+        "nom": "de lait de coco entier"
+      },
+      {
+        "quantite": 12,
+        "unite": "cl",
+        "nom": "de bouillon clair"
+      },
+      {
+        "quantite": 1.5,
+        "unite": "c. à soupe",
+        "nom": "de sauce de poisson (ou de tamari)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de sucre"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "courgettes en demi-lunes"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de brocoli en petites fleurettes"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "de pois mange-tout"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "poivron vert (ou pousses de bambou)"
+      },
+      {
+        "quantite": 300,
+        "unite": "g",
+        "nom": "d'émincé de poulet ou de crevettes (facultatif)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "pour finir : citron vert, coriandre, basilic thaï, piment frais émincé"
+      }
+    ],
+    "etapes": [
+      "Émulsion : faire revenir la pâte de curry vert dans la crème de coco 1 minute à feu moyen.",
+      "Cuisson étagée : ajouter le poulet ou les crevettes (si utilisés) pour les saisir, puis verser le lait de coco et le bouillon. Laisser frémir 5 minutes.",
+      "Légumes verts : intégrer le brocoli, les courgettes, les pois mange-tout et le poivron ; cuire 6 à 8 minutes seulement, pour garder une belle couleur et du croquant.",
+      "Équilibre : terminer hors du feu avec le jus de citron vert, les herbes, le piment, et ajuster le sel et le sucre."
+    ]
+  },
+  {
+    "id": "nouilles-sautees",
+    "titre": "Nouilles sautées au wok",
+    "photo": "assets/photos/nouilles-sautees.svg",
+    "portions": 4,
+    "temps_prep": 25,
+    "temps_cuisson": 10,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "asiatique",
+      "rapide"
+    ],
+    "astuce": "Pour éviter le paquet collant : nouilles bien égouttées, chaleur forte et sauce ajoutée sur les bords du wok. Wok fumant, assaisonnement en fin de course.",
+    "ingredients": [
+      {
+        "quantite": 400,
+        "unite": "g",
+        "nom": "de nouilles de blé (ou nouilles asiatiques fraîches, ou ramen sans bouillon)"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "carotte en julienne"
+      },
+      {
+        "quantite": 0.25,
+        "unite": "",
+        "nom": "chou blanc ou chinois, émincé"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "poivron"
+      },
+      {
+        "quantite": 3,
+        "unite": "tiges",
+        "nom": "de cébette"
+      },
+      {
+        "quantite": 2,
+        "unite": "gousses",
+        "nom": "d'ail"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de gingembre"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "œufs battus (facultatif)"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "de crevettes ou de lamelles de bœuf (facultatif)"
+      },
+      {
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "nom": "de sauce soja claire (sauce)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "nom": "de sauce soja foncée, ou de tamari + 1 c. à café de mélasse ou de sucre (sauce)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "nom": "de sauce huître (sauce, facultatif)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "d'huile de sésame grillé (sauce)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "poivre blanc, huile neutre"
+      }
+    ],
+    "etapes": [
+      "Nouilles : les ébouillanter 1 à 2 minutes, les rincer à l'eau froide, bien les égoutter et les huiler légèrement.",
+      "Saisie vive : chauffer le wok à fumée, saisir la viande ou les crevettes et réserver.",
+      "Légumes : faire sauter l'ail, le gingembre, la carotte, le chou et le poivron 2 à 3 minutes, en mouvement constant.",
+      "Assemblage : pousser les légumes sur le côté, brouiller les œufs si utilisés, puis verser les nouilles et la sauce sur les bords du wok.",
+      "Finition : remettre la garniture, ajouter la cébette et l'huile de sésame, sauter 1 minute. Servir aussitôt."
+    ]
+  },
+  {
+    "id": "tarte-soleil",
+    "titre": "Tarte soleil pesto-tomate-fromage",
+    "photo": "assets/photos/tarte-soleil.svg",
+    "portions": 8,
+    "temps_prep": 30,
+    "temps_cuisson": 30,
+    "difficulte": "moyen",
+    "categories": [
+      "entrée",
+      "végétarien",
+      "tarte"
+    ],
+    "astuce": "La difficulté : un feuilletage bien développé sans que l'humidité des tomates ne détrempe le centre. Les tomates doivent être très sèches ; le passage au froid avant cuisson fige le beurre.",
+    "ingredients": [
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "pâtes feuilletées pur beurre rondes, bien froides"
+      },
+      {
+        "quantite": 4.5,
+        "unite": "c. à soupe",
+        "nom": "de pesto vert (basilic, ail, pignons ou amandes, parmesan, huile d'olive)"
+      },
+      {
+        "quantite": 9,
+        "unite": "",
+        "nom": "tomates séchées à l'huile, bien égouttées et hachées (ou concassé de tomates fraîches épépiné et égoutté sur papier absorbant)"
+      },
+      {
+        "quantite": 135,
+        "unite": "g",
+        "nom": "de fromage râpé affiné (comté, gruyère ou parmesan), ou de mozzarella très égouttée"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "jaune d'œuf + 1 c. à soupe de lait (dorure)"
+      }
+    ],
+    "etapes": [
+      "Montage à froid : dérouler la 1re pâte sur du papier cuisson. Étaler le pesto en laissant 1,5 cm de marge, répartir les tomates bien sèches et le fromage. Couvrir avec la 2e pâte et souder les bords à la fourchette.",
+      "Découpe : poser un verre au centre (sans appuyer trop fort) et découper 16 à 24 bandes radiales jusqu'au verre.",
+      "Torsade : torsader chaque bande 2 à 3 tours sur elle-même. Placer 20 minutes au réfrigérateur (ou 10 minutes au congélateur) pour figer le beurre.",
+      "Cuisson : dorer au pinceau et enfourner 25 à 35 minutes à 190–200 °C (chaleur tournante ou sole), jusqu'à ce que les spires soient bien dorées et croustillantes."
+    ]
+  },
+  {
+    "id": "cake-roquefort-noix",
+    "titre": "Cake roquefort & noix ultra-moelleux",
+    "photo": "assets/photos/cake-roquefort-noix.svg",
+    "portions": 6,
+    "temps_prep": 25,
+    "temps_cuisson": 42,
+    "difficulte": "facile",
+    "categories": [
+      "entrée",
+      "salé",
+      "gâteau"
+    ],
+    "astuce": "Le secret du moelleux (et d'une mie qui ne s'émiette pas) : beaucoup de liquide gras ou laitier (yaourt grec, lait, huile), des noix torréfiées, et une partie du roquefort écrasée dans l'appareil pendant que l'autre reste en morceaux fondants. Moule à cake de 24–26 cm, 5 à 6 parts.",
+    "ingredients": [
+      {
+        "quantite": 180,
+        "unite": "g",
+        "nom": "de farine T55 ou T65"
+      },
+      {
+        "quantite": 11,
+        "unite": "g",
+        "nom": "de levure chimique (1 sachet)"
+      },
+      {
+        "quantite": 3,
+        "unite": "",
+        "nom": "gros œufs à température ambiante"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "de yaourt grec ou de fromage blanc entier (ou de crème épaisse)"
+      },
+      {
+        "quantite": 100,
+        "unite": "ml",
+        "nom": "de lait entier tiède"
+      },
+      {
+        "quantite": 80,
+        "unite": "ml",
+        "nom": "d'huile neutre (tournesol ou colza), ou 40 ml d'huile + 40 g de beurre fondu pour plus de rondeur"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de roquefort (en dés d'1 cm ; en réserver 40 g à émietter finement dans la pâte)"
+      },
+      {
+        "quantite": 80,
+        "unite": "g",
+        "nom": "de cerneaux de noix concassés grossièrement (quelques-uns entiers pour le dessus)"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "de fromage râpé doux (emmental ou comté) pour lier la mie"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "poivre noir fraîchement moulu (très peu de sel, le roquefort sale déjà bien)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "en option, pour adoucir le roquefort : 1 petite poire ferme en petits dés ou 1 échalote fondue au beurre"
+      }
+    ],
+    "etapes": [
+      "Torréfaction des noix : faire griller les cerneaux à sec dans une poêle (ou 6 à 8 minutes au four à 160 °C) pour réveiller leurs huiles et éviter qu'ils ne ramollissent. Laisser tiédir et concasser.",
+      "Moule et four : préchauffer le four à 180 °C (chaleur statique de préférence, pour ne pas dessécher la croûte). Beurrer et fariner le moule (ou le chemiser).",
+      "Émulsion : dans un saladier, fouetter les œufs avec le yaourt grec et l'huile jusqu'à obtenir une base bien lisse. Ajouter le lait tiède.",
+      "Incorporation : tamiser la farine et la levure au-dessus du mélange. Incorporer délicatement à la maryse ou au fouet, juste assez pour ne plus voir de traces blanches (ne pas trop travailler la pâte, sinon elle devient caoutchouteuse).",
+      "Garniture : incorporer le fromage râpé, le poivre, les noix concassées (en gardant un peu pour le dessus), les 40 g de roquefort émietté (qui parfumera toute la mie), puis délicatement les dés de roquefort.",
+      "Cuisson douce : verser dans le moule, parsemer des cerneaux de noix réservés. Enfourner 38 à 45 minutes à 180 °C : la pointe d'un couteau doit ressortir tout juste sèche (légère humidité sur la lame, pas de pâte liquide).",
+      "Astuce anti-séchage : à la sortie du four, attendre 10 minutes, démouler sur une grille et filmer encore tiède (ou envelopper dans un torchon propre) si on le mange plus tard : la vapeur piégée garantit un moelleux incroyable le lendemain."
     ]
   }
 ]

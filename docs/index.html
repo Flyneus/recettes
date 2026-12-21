@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
   <title>Recettes familiales</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -44,7 +45,7 @@
   <script src="common.js"></script>
   <script>
     let recettes = [];
-    const TYPES = [["toutes", "Toutes"], ["entrée", "Entrées"], ["plat", "Plats"], ["dessert", "Desserts"], ["favoris", "★ Favoris"]];
+    const TYPES = [["toutes", "Toutes"], ["entrée", "Entrées"], ["plat", "Plats"], ["dessert", "Desserts"], ["goûter", "Goûters"], ["favoris", "★ Favoris"]];
     const NOMS_TYPES = TYPES.map(t => t[0]);
     let typeActif = store.get("type", "toutes");
     let tagActif = store.get("tag", null);

@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
   <title>Recette</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -106,6 +107,7 @@
               <div id="focus" class="focus" hidden>
                 <p class="focus-compteur" id="focus-compteur"></p>
                 <p class="focus-texte" id="focus-texte"></p>
+                <p class="qtes focus-qtes" id="focus-qtes"></p>
                 <div class="focus-nav">
                   <button id="prec" type="button">← Précédente</button>
                   <button id="suiv" type="button" class="principal">Suivante →</button>
@@ -125,7 +127,21 @@
       $("#fav").addEventListener("click", () => { basculerFavori(r.id); majFav(); });
       majFav();
 
+      let qtesPretes = false;
+      function qtesHtml(texte) {
+        const k = portions / r.portions;
+        return ingredientsDeLEtape(r, texte).map(i => {
+          const q = [formaterQuantite(i.quantite * k), i.unite].filter(Boolean).join(" ");
+          return `<span><strong>${echapper(q)}</strong> ${echapper(nomCourt(i.nom))}</span>`;
+        }).join("");
+      }
+      function majQtes() {
+        ol.querySelectorAll("li").forEach((li, i) => { li.querySelector(".qtes").innerHTML = qtesHtml(r.etapes[i]); });
+        $("#focus-qtes").innerHTML = qtesHtml(r.etapes[courante]);
+      }
+
       function majPortions() {
+        if (qtesPretes) majQtes();
         $("#nb").textContent = portions;
         $("#lib").textContent = portions > 1 ? "personnes" : "personne";
         $("#moins").disabled = portions <= 1;
@@ -147,7 +163,8 @@
       /* étapes */
       const ol = $("#liste-et");
       ol.innerHTML = r.etapes.map((e, i) => `
-        <li data-i="${i}"><label><input type="checkbox"><span class="num">${i + 1}</span><span class="texte">${echapper(e)}</span></label></li>`).join("");
+        <li data-i="${i}"><label><input type="checkbox"><span class="num">${i + 1}</span><span class="corps"><span class="texte">${echapper(e)}</span><span class="qtes"></span></span></label></li>`).join("");
+      qtesPretes = true;
       function majCoches() {
         ol.querySelectorAll("li").forEach((li, i) => {
           li.classList.toggle("fait", cochees.has(i));
@@ -161,6 +178,7 @@
         majCoches();
       });
       majCoches();
+      majQtes();
 
       /* mode une étape à la fois */
       function majFocus() {
@@ -168,6 +186,7 @@
         courante = Math.max(0, Math.min(n - 1, courante));
         $("#focus-compteur").textContent = "Étape " + (courante + 1) + " sur " + n;
         $("#focus-texte").textContent = r.etapes[courante];
+        $("#focus-qtes").innerHTML = qtesHtml(r.etapes[courante]);
         $("#prec").disabled = courante === 0;
         $("#suiv").textContent = courante === n - 1 ? "Terminé ✓" : "Suivante →";
       }
