@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Recettes familiales</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <h1>Recettes familiales</h1>
+    <input id="recherche" type="search" placeholder="Rechercher un plat ou un ingrédient…" aria-label="Rechercher" autocomplete="off">
+    <div id="filtres" class="filtres" role="group" aria-label="Catégories"></div>
+  </header>
+  <main>
+    <p id="compte" class="compte" aria-live="polite"></p>
+    <div id="grille" class="grille"></div>
+  </main>
+  <script src="common.js"></script>
+  <script>
+    let recettes = [];
+    let categorieActive = store.get("categorie", "toutes");
+    const grille = document.getElementById("grille");
+    const champ = document.getElementById("recherche");
+
+    function categories() {
+      const set = new Set();
+      recettes.forEach(r => r.categories.forEach(c => set.add(c)));
+      return [...set].sort((a, b) => a.localeCompare(b, "fr"));
+    }
+
+    function dessinerFiltres() {
+      const items = [["toutes", "Toutes"], ["favoris", "★ Favoris"], ...categories().map(c => [c, c.charAt(0).toUpperCase() + c.slice(1)])];
+      document.getElementById("filtres").innerHTML = items.map(([v, l]) =>
+        `<button class="chip" data-v="${echapper(v)}" aria-pressed="${v === categorieActive}">${echapper(l)}</button>`).join("");
+    }
+
+    function dessiner() {
+      const q = sansAccents(champ.value.trim());
+      const fav = favoris();
+      const liste = recettes.filter(r => {
+        if (categorieActive === "favoris" && !fav.has(r.id)) return false;
+        if (categorieActive !== "toutes" && categorieActive !== "favoris" && !r.categories.includes(categorieActive)) return false;
+        if (!q) return true;
+        const texte = sansAccents([r.titre, ...r.categories, ...r.ingredients.map(i => i.nom)].join(" "));
+        return q.split(/\s+/).every(m => texte.includes(m));
+      });
+      document.getElementById("compte").textContent = liste.length + (liste.length > 1 ? " recettes" : " recette");
+      grille.innerHTML = liste.length ? liste.map(r => `
+        <article class="carte">
+          <a class="carte-lien" href="recette.html#${encodeURIComponent(r.id)}">
+            <div class="carte-photo">
+              ${r.photo ? `<img src="${echapper(r.photo)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-vide',textContent:'${echapper(r.titre.charAt(0))}'}))">` : placeholderPhoto(r.titre)}
+            </div>
+            <div class="carte-corps">
+              <h2>${echapper(r.titre)}</h2>
+              <p class="meta">${formaterDuree(tempsTotal(r))} · <span class="diff diff-${echapper(r.difficulte)}">${echapper(r.difficulte)}</span></p>
+            </div>
+          </a>
+          <button class="fav" data-id="${echapper(r.id)}" aria-pressed="${fav.has(r.id)}" aria-label="Favori">${fav.has(r.id) ? "★" : "☆"}</button>
+        </article>`).join("") : '<p class="vide">Aucune recette trouvée.</p>';
+    }
+
+    document.getElementById("filtres").addEventListener("click", e => {
+      const b = e.target.closest(".chip");
+      if (!b) return;
+      categorieActive = b.dataset.v;
+      store.set("categorie", categorieActive);
+      dessinerFiltres();
+      dessiner();
+    });
+    grille.addEventListener("click", e => {
+      const b = e.target.closest(".fav");
+      if (!b) return;
+      const actif = basculerFavori(b.dataset.id);
+      b.textContent = actif ? "★" : "☆";
+      b.setAttribute("aria-pressed", actif);
+      if (categorieActive === "favoris") dessiner();
+    });
+    champ.addEventListener("input", dessiner);
+
+    chargerRecettes().then(d => {
+      recettes = d;
+      if (categorieActive !== "toutes" && categorieActive !== "favoris" && !categories().includes(categorieActive)) categorieActive = "toutes";
+      dessinerFiltres();
+      dessiner();
+    }).catch(err => { grille.innerHTML = `<p class="vide">${echapper(err.message)}</p>`; });
+  </script>
+</body>
+</html>

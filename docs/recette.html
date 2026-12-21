@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Recette</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-recette">
+  <nav class="barre">
+    <a href="index.html" class="retour">← Recettes</a>
+    <button id="wake" class="wake" type="button" hidden aria-live="polite"><span class="point"></span><span id="wake-texte">Écran actif</span></button>
+  </nav>
+  <main id="contenu"><p class="vide">Chargement…</p></main>
+  <script src="common.js"></script>
+  <script>
+    const id = decodeURIComponent(location.hash.slice(1));
+    const contenu = document.getElementById("contenu");
+
+    /* ---------- Wake Lock ---------- */
+    const wakeBtn = document.getElementById("wake");
+    const wakeTexte = document.getElementById("wake-texte");
+    let sentinelle = null;
+    let wakeVoulu = store.get("wake", true);
+
+    function majWake() {
+      wakeBtn.classList.toggle("actif", !!sentinelle);
+      wakeTexte.textContent = sentinelle ? "Écran actif" : "Écran libre";
+    }
+    async function demanderWake() {
+      if (!wakeVoulu || sentinelle || document.visibilityState !== "visible") return;
+      try {
+        sentinelle = await navigator.wakeLock.request("screen");
+        sentinelle.addEventListener("release", () => { sentinelle = null; majWake(); });
+      } catch (e) { sentinelle = null; }
+      majWake();
+    }
+    async function libererWake() {
+      if (sentinelle) { try { await sentinelle.release(); } catch (e) {} }
+      sentinelle = null;
+      majWake();
+    }
+    if ("wakeLock" in navigator) {
+      wakeBtn.hidden = false;
+      wakeBtn.addEventListener("click", () => {
+        wakeVoulu = !wakeVoulu;
+        store.set("wake", wakeVoulu);
+        wakeVoulu ? demanderWake() : libererWake();
+      });
+      document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") demanderWake(); });
+      window.addEventListener("pagehide", libererWake);
+      demanderWake();
+      // le premier geste utilisateur relance la demande si le navigateur l'a refusée
+      document.addEventListener("pointerdown", demanderWake, { once: true });
+    }
+
+    /* ---------- Recette ---------- */
+    chargerRecettes().then(afficher).catch(err => { contenu.innerHTML = `<p class="vide">${echapper(err.message)}</p>`; });
+    window.addEventListener("hashchange", () => location.reload());
+
+    function afficher(recettes) {
+      const r = recettes.find(x => x.id === id);
+      if (!r) { contenu.innerHTML = '<p class="vide">Recette introuvable. <a href="index.html">Retour à la liste</a></p>'; return; }
+      document.title = r.titre + " – Recettes familiales";
+
+      const cleP = "portions:" + r.id, cleE = "etapes:" + r.id;
+      let portions = store.get(cleP, r.portions);
+      let cochees = new Set(store.get(cleE, []));
+      let modeUne = store.get("modeUneEtape", false);
+      let courante = 0;
+
+      contenu.innerHTML = `
+        <div class="hero">
+          ${r.photo ? `<img src="${echapper(r.photo)}" alt="">` : ""}
+          <div class="photo-vide hero-vide" aria-hidden="true">${echapper(r.titre.charAt(0))}</div>
+        </div>
+        <div class="recette">
+          <header class="recette-tete">
+            <h1>${echapper(r.titre)}</h1>
+            <button id="fav" class="fav fav-grand" type="button" aria-label="Favori"></button>
+            <p class="meta">Préparation ${formaterDuree(r.temps_prep)} · Cuisson ${formaterDuree(r.temps_cuisson)} · <span class="diff diff-${echapper(r.difficulte)}">${echapper(r.difficulte)}</span></p>
+          </header>
+          <div class="colonnes">
+            <section class="ingredients" aria-labelledby="h-ing">
+              <h2 id="h-ing">Ingrédients</h2>
+              <div class="portions" role="group" aria-label="Nombre de personnes">
+                <button id="moins" type="button" aria-label="Moins de personnes">−</button>
+                <span><strong id="nb"></strong> <span id="lib"></span></span>
+                <button id="plus" type="button" aria-label="Plus de personnes">+</button>
+              </div>
+              <button id="reset" class="lien" type="button" hidden>Revenir à ${r.portions} personnes</button>
+              <ul id="liste-ing"></ul>
+            </section>
+            <section class="etapes" aria-labelledby="h-et">
+              <div class="etapes-tete">
+                <h2 id="h-et">Préparation</h2>
+                <label class="interrupteur"><input type="checkbox" id="mode"> Une étape à la fois</label>
+              </div>
+              <ol id="liste-et"></ol>
+              <div id="focus" class="focus" hidden>
+                <p class="focus-compteur" id="focus-compteur"></p>
+                <p class="focus-texte" id="focus-texte"></p>
+                <div class="focus-nav">
+                  <button id="prec" type="button">← Précédente</button>
+                  <button id="suiv" type="button" class="principal">Suivante →</button>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>`;
+
+      const $ = s => contenu.querySelector(s);
+      const img = $(".hero img");
+      if (img) img.addEventListener("error", () => img.remove());
+      else $(".hero").classList.add("sans-photo");
+      if (img) img.addEventListener("load", () => $(".hero-vide").remove());
+
+      function majFav() { const a = favoris().has(r.id); $("#fav").textContent = a ? "★" : "☆"; $("#fav").setAttribute("aria-pressed", a); }
+      $("#fav").addEventListener("click", () => { basculerFavori(r.id); majFav(); });
+      majFav();
+
+      function majPortions() {
+        $("#nb").textContent = portions;
+        $("#lib").textContent = portions > 1 ? "personnes" : "personne";
+        $("#moins").disabled = portions <= 1;
+        $("#reset").hidden = portions === r.portions;
+        const k = portions / r.portions;
+        $("#liste-ing").innerHTML = r.ingredients.map(i => {
+          const q = i.quantite === null || i.quantite === undefined ? "" : formaterQuantite(i.quantite * k);
+          const quant = [q, i.unite].filter(Boolean).join(" ");
+          const liaison = i.unite && /^[aeiouyhéèàâœ]/i.test(i.nom) && !/^d['e ]/i.test(i.nom) ? "" : "";
+          return `<li>${quant ? `<strong>${echapper(quant)}</strong> ` : ""}${echapper(i.nom)}${liaison}</li>`;
+        }).join("");
+        store.set(cleP, portions);
+      }
+      $("#moins").addEventListener("click", () => { if (portions > 1) { portions--; majPortions(); } });
+      $("#plus").addEventListener("click", () => { if (portions < 99) { portions++; majPortions(); } });
+      $("#reset").addEventListener("click", () => { portions = r.portions; majPortions(); });
+      majPortions();
+
+      /* étapes */
+      const ol = $("#liste-et");
+      ol.innerHTML = r.etapes.map((e, i) => `
+        <li data-i="${i}"><label><input type="checkbox"><span class="num">${i + 1}</span><span class="texte">${echapper(e)}</span></label></li>`).join("");
+      function majCoches() {
+        ol.querySelectorAll("li").forEach((li, i) => {
+          li.classList.toggle("fait", cochees.has(i));
+          li.querySelector("input").checked = cochees.has(i);
+        });
+        store.set(cleE, [...cochees]);
+      }
+      ol.addEventListener("change", e => {
+        const i = +e.target.closest("li").dataset.i;
+        e.target.checked ? cochees.add(i) : cochees.delete(i);
+        majCoches();
+      });
+      majCoches();
+
+      /* mode une étape à la fois */
+      function majFocus() {
+        const n = r.etapes.length;
+        courante = Math.max(0, Math.min(n - 1, courante));
+        $("#focus-compteur").textContent = "Étape " + (courante + 1) + " sur " + n;
+        $("#focus-texte").textContent = r.etapes[courante];
+        $("#prec").disabled = courante === 0;
+        $("#suiv").textContent = courante === n - 1 ? "Terminé ✓" : "Suivante →";
+      }
+      function majMode() {
+        $("#mode").checked = modeUne;
+        ol.hidden = modeUne;
+        $("#focus").hidden = !modeUne;
+        store.set("modeUneEtape", modeUne);
+        if (modeUne) majFocus();
+      }
+      function suivante() {
+        if (courante === r.etapes.length - 1) { cochees.add(courante); majCoches(); return; }
+        cochees.add(courante); majCoches();
+        courante++; majFocus();
+      }
+      function precedente() { courante--; majFocus(); }
+      $("#mode").addEventListener("change", e => { modeUne = e.target.checked; majMode(); });
+      $("#suiv").addEventListener("click", suivante);
+      $("#prec").addEventListener("click", precedente);
+
+      // swipe
+      let x0 = null, y0 = null;
+      const zone = $("#focus");
+      zone.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+      zone.addEventListener("touchend", e => {
+        if (x0 === null) return;
+        const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+        x0 = null;
+        if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+        dx < 0 ? (courante < r.etapes.length - 1 && suivante()) : (courante > 0 && precedente());
+      }, { passive: true });
+      document.addEventListener("keydown", e => {
+        if (!modeUne) return;
+        if (e.key === "ArrowRight" && courante < r.etapes.length - 1) suivante();
+        if (e.key === "ArrowLeft" && courante > 0) precedente();
+      });
+      majMode();
+    }
+  </script>
+</body>
+</html>

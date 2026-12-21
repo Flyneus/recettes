@@ -1,0 +1,105 @@
+[
+  {
+    "id": "boeuf-bourguignon",
+    "titre": "Bœuf Bourguignon",
+    "photo": "assets/photos/boeuf.webp",
+    "portions": 4,
+    "temps_prep": 30,
+    "temps_cuisson": 180,
+    "difficulte": "moyen",
+    "categories": ["plat", "viande", "mijoté"],
+    "ingredients": [
+      { "quantite": 800, "unite": "g", "nom": "bœuf à braiser" },
+      { "quantite": 2, "unite": "verres", "nom": "vin rouge" },
+      { "quantite": 200, "unite": "g", "nom": "lardons" },
+      { "quantite": 3, "unite": "", "nom": "carottes" },
+      { "quantite": 2, "unite": "", "nom": "oignons" },
+      { "quantite": 2, "unite": "gousses", "nom": "d'ail" },
+      { "quantite": 2, "unite": "c. à soupe", "nom": "de farine" },
+      { "quantite": 2, "unite": "c. à soupe", "nom": "d'huile" },
+      { "quantite": null, "unite": "", "nom": "bouquet garni, sel, poivre" }
+    ],
+    "etapes": [
+      "Couper le bœuf en gros cubes.",
+      "Faire revenir dans une cocotte avec l'huile à feu vif, puis réserver.",
+      "Faire dorer les lardons, les oignons émincés et les carottes en rondelles.",
+      "Remettre la viande, saupoudrer de farine et mélanger une minute.",
+      "Verser le vin rouge, ajouter l'ail et le bouquet garni. Saler, poivrer.",
+      "Couvrir et laisser mijoter à feu doux pendant 3 heures en remuant de temps en temps."
+    ]
+  },
+  {
+    "id": "soupe-potiron",
+    "titre": "Velouté de potiron",
+    "photo": "assets/photos/potiron.webp",
+    "portions": 4,
+    "temps_prep": 15,
+    "temps_cuisson": 30,
+    "difficulte": "facile",
+    "categories": ["entrée", "végétarien", "soupe"],
+    "ingredients": [
+      { "quantite": 800, "unite": "g", "nom": "potiron" },
+      { "quantite": 1, "unite": "", "nom": "oignon" },
+      { "quantite": 1, "unite": "", "nom": "pomme de terre" },
+      { "quantite": 75, "unite": "cl", "nom": "de bouillon de légumes" },
+      { "quantite": 10, "unite": "cl", "nom": "de crème liquide" },
+      { "quantite": null, "unite": "", "nom": "sel, poivre, noix de muscade" }
+    ],
+    "etapes": [
+      "Éplucher et couper le potiron, la pomme de terre et l'oignon en morceaux.",
+      "Faire suer l'oignon dans une casserole avec un peu de beurre.",
+      "Ajouter les légumes et le bouillon. Cuire 25 minutes.",
+      "Mixer, ajouter la crème, la muscade, saler et poivrer.",
+      "Servir bien chaud."
+    ]
+  },
+  {
+    "id": "tarte-citron",
+    "titre": "Tarte au citron",
+    "photo": "assets/photos/citron.webp",
+    "portions": 6,
+    "temps_prep": 40,
+    "temps_cuisson": 35,
+    "difficulte": "moyen",
+    "categories": ["dessert", "végétarien", "tarte"],
+    "ingredients": [
+      { "quantite": 250, "unite": "g", "nom": "de farine" },
+      { "quantite": 125, "unite": "g", "nom": "de beurre" },
+      { "quantite": 3, "unite": "", "nom": "citrons" },
+      { "quantite": 3, "unite": "", "nom": "œufs" },
+      { "quantite": 150, "unite": "g", "nom": "de sucre" },
+      { "quantite": 10, "unite": "cl", "nom": "de crème fraîche" }
+    ],
+    "etapes": [
+      "Sabler la farine et le beurre froid, ajouter un peu d'eau et former une pâte. Reposer 30 minutes.",
+      "Étaler la pâte et foncer un moule. Précuire 15 minutes à 180 °C.",
+      "Fouetter les œufs avec le sucre, ajouter le jus et le zeste des citrons, puis la crème.",
+      "Verser sur le fond de tarte et cuire 20 minutes à 160 °C.",
+      "Laisser refroidir avant de servir."
+    ]
+  },
+  {
+    "id": "pates-pesto",
+    "titre": "Pâtes au pesto maison",
+    "photo": "assets/photos/pesto.webp",
+    "portions": 2,
+    "temps_prep": 10,
+    "temps_cuisson": 10,
+    "difficulte": "facile",
+    "categories": ["plat", "végétarien", "rapide"],
+    "ingredients": [
+      { "quantite": 200, "unite": "g", "nom": "de pâtes" },
+      { "quantite": 1, "unite": "bouquet", "nom": "de basilic" },
+      { "quantite": 40, "unite": "g", "nom": "de parmesan râpé" },
+      { "quantite": 30, "unite": "g", "nom": "de pignons de pin" },
+      { "quantite": 1, "unite": "gousse", "nom": "d'ail" },
+      { "quantite": 10, "unite": "cl", "nom": "d'huile d'olive" }
+    ],
+    "etapes": [
+      "Cuire les pâtes dans une grande casserole d'eau salée.",
+      "Mixer le basilic, l'ail, les pignons, le parmesan et l'huile d'olive.",
+      "Égoutter les pâtes en gardant un peu d'eau de cuisson.",
+      "Mélanger les pâtes avec le pesto, détendre avec l'eau de cuisson."
+    ]
+  }
+]
