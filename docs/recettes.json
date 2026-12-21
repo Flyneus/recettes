@@ -751,7 +751,7 @@
     "titre": "Pad Thaï",
     "photo": "assets/photos/pad-thai.webp",
     "portions": 4,
-    "temps_prep": 25,
+    "temps_prep": 30,
     "temps_cuisson": 10,
     "difficulte": "moyen",
     "categories": [
@@ -766,14 +766,39 @@
         "nom": "de nouilles de riz moyennes"
       },
       {
+        "quantite": 300,
+        "unite": "g",
+        "nom": "de crevettes décortiquées (ou de blanc de poulet émincé)"
+      },
+      {
         "quantite": 3,
         "unite": "",
         "nom": "œufs"
       },
       {
+        "quantite": 2,
+        "unite": "",
+        "nom": "échalotes émincées"
+      },
+      {
+        "quantite": 3,
+        "unite": "gousses",
+        "nom": "d'ail hachées"
+      },
+      {
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "nom": "d'huile neutre"
+      },
+      {
         "quantite": 175,
         "unite": "g",
         "nom": "de pousses de soja"
+      },
+      {
+        "quantite": 1,
+        "unite": "bouquet",
+        "nom": "de ciboulette thaïe (ou de ciboulette ordinaire)"
       },
       {
         "quantite": 60,
@@ -804,26 +829,23 @@
         "quantite": 1,
         "unite": "c. à soupe",
         "nom": "de sauce soja (sauce)"
-      },
-      {
-        "quantite": null,
-        "unite": "",
-        "nom": "ciboulette thaïe, garniture au choix"
       }
     ],
     "etapes": [
-      "Mélanger les ingrédients de la sauce avant d'allumer le feu.",
+      "Mélanger les ingrédients de la sauce (tamarin, sucre de palme, sauce poisson, sauce soja) avant d'allumer le feu.",
       "Réhydrater les nouilles dans de l'eau tiède jusqu'à ce qu'elles soient souples mais encore fermes, puis égoutter.",
-      "Saisir très fort au wok la garniture choisie, la pousser sur le côté et brouiller les œufs.",
-      "Ajouter les nouilles et la sauce, enrober 1 à 2 minutes à feu vif en ajoutant un trait d'eau si besoin. Terminer avec les pousses de soja, la ciboulette, les cacahuètes et le citron vert."
+      "Chauffer l'huile dans un wok très chaud. Saisir l'ail et les échalotes 30 secondes, ajouter les crevettes (ou le poulet) et cuire 2 à 3 minutes jusqu'à coloration. Pousser sur le côté.",
+      "Casser les œufs dans le wok et les brouiller.",
+      "Ajouter les nouilles et la sauce, enrober 1 à 2 minutes à feu vif en ajoutant un trait d'eau si besoin.",
+      "Terminer avec les pousses de soja, la ciboulette, les cacahuètes et le jus d'un citron vert. Servir avec l'autre citron en quartiers."
     ]
   },
   {
     "id": "ramen-chashu",
-    "titre": "Ramen : chashu & ajitsuke tamago",
+    "titre": "Ramen chashu & ajitsuke tamago",
     "photo": "assets/photos/ramen-chashu.webp",
     "portions": 4,
-    "temps_prep": 30,
+    "temps_prep": 40,
     "temps_cuisson": 190,
     "difficulte": "difficile",
     "categories": [
@@ -831,54 +853,103 @@
       "asiatique",
       "viande"
     ],
-    "astuce": "Le secret : une cuisson lente pour un porc fondant, et des œufs mollets saisis 6 min 30 puis plongés tout de suite dans l'eau glacée. Prévoir 6 à 24 h de marinade pour les œufs.",
+    "astuce": "Le secret : une cuisson lente pour un porc fondant, et des œufs mollets saisis 6 min 30 puis plongés tout de suite dans l'eau glacée. Le chashu et les œufs se préparent la veille (6 à 24 h de marinade) ; le bouillon, les nouilles et le dressage se font au dernier moment. Bouillon shoyu simple, assaisonné avec le liquide de braisage du chashu.",
     "ingredients": [
       {
         "quantite": 750,
         "unite": "g",
-        "nom": "de poitrine de porc sans os, ficelée ou roulée"
+        "nom": "de poitrine de porc sans os, ficelée ou roulée (chashu)"
       },
       {
         "quantite": 120,
         "unite": "ml",
-        "nom": "de sauce soja"
+        "nom": "de sauce soja (braisage)"
       },
       {
         "quantite": 80,
         "unite": "ml",
-        "nom": "de mirin"
+        "nom": "de mirin (braisage)"
       },
       {
         "quantite": 40,
         "unite": "ml",
-        "nom": "de saké"
+        "nom": "de saké (braisage)"
       },
       {
         "quantite": 30,
         "unite": "g",
-        "nom": "de sucre"
+        "nom": "de sucre (braisage)"
       },
       {
-        "quantite": null,
-        "unite": "",
-        "nom": "eau, gingembre, ail"
+        "quantite": 600,
+        "unite": "ml",
+        "nom": "d'eau (braisage)"
+      },
+      {
+        "quantite": 1,
+        "unite": "morceau",
+        "nom": "de gingembre (braisage)"
+      },
+      {
+        "quantite": 2,
+        "unite": "gousses",
+        "nom": "d'ail (braisage)"
       },
       {
         "quantite": 4,
         "unite": "",
-        "nom": "œufs (sortis du frigo)"
+        "nom": "œufs sortis du frigo (ajitsuke tamago)"
+      },
+      {
+        "quantite": 1.5,
+        "unite": "L",
+        "nom": "de bouillon de volaille (ou de porc) chaud"
+      },
+      {
+        "quantite": 4,
+        "unite": "c. à soupe",
+        "nom": "de liquide de braisage du chashu (tare)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "d'huile de sésame"
+      },
+      {
+        "quantite": 480,
+        "unite": "g",
+        "nom": "de nouilles ramen fraîches (ou 360 g de sèches)"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "de pousses de soja"
+      },
+      {
+        "quantite": 4,
+        "unite": "",
+        "nom": "oignons nouveaux ou ciboules, émincés"
+      },
+      {
+        "quantite": 4,
+        "unite": "",
+        "nom": "feuilles de nori"
       }
     ],
     "etapes": [
-      "Chashu : braiser doucement la poitrine pendant 2 h 30 à 3 h dans de l'eau avec la sauce soja, le mirin, le saké, le sucre, le gingembre et l'ail.",
-      "Laisser refroidir dans le liquide de braisage. Trancher froid, puis saisir au chalumeau ou à la poêle au moment de servir.",
-      "Ajitsuke tamago : plonger les œufs (sortis du frigo) 6 min 30 dans l'eau bouillante, puis les mettre immédiatement dans l'eau glacée et les écaler délicatement.",
-      "Mariner les œufs 6 à 24 h au frais dans la marinade du chashu refroidie (ou un mélange soja, mirin et eau à parts égales)."
+      "Chashu : dans une cocotte, porter à frémissement l'eau, la sauce soja, le mirin, le saké, le sucre, le gingembre et l'ail. Y mettre la poitrine et braiser à couvert, très doucement, 2 h 30 à 3 h en la retournant à mi-cuisson.",
+      "Laisser refroidir la viande dans son liquide, puis la réserver au frais (elle se tranche beaucoup mieux froide). Garder le liquide de braisage : il sert de marinade et d'assaisonnement.",
+      "Ajitsuke tamago : plonger les œufs sortis du frigo 6 min 30 dans l'eau bouillante, puis les mettre immédiatement dans l'eau glacée et les écaler délicatement.",
+      "Mariner les œufs 6 à 24 h au frais dans du liquide de braisage refroidi (ou dans un mélange soja, mirin et eau à parts égales).",
+      "Au moment de servir, chauffer le bouillon avec 4 cuillères à soupe de liquide de braisage et l'huile de sésame. Goûter et ajuster avec un peu de sauce soja.",
+      "Trancher le chashu et le saisir au chalumeau ou à la poêle. Blanchir les pousses de soja 30 secondes.",
+      "Cuire les nouilles à l'eau bouillante non salée selon le temps indiqué sur le paquet, bien égoutter.",
+      "Dresser : nouilles dans des bols, bouillon bien chaud, tranches de chashu, œufs coupés en deux, pousses de soja, oignons nouveaux et nori."
     ]
   },
   {
     "id": "curry",
-    "titre": "Curry (base aromatique & émulsion)",
+    "titre": "Curry de patate douce et pois chiches",
     "photo": "assets/photos/curry.webp",
     "portions": 4,
     "temps_prep": 20,
@@ -889,43 +960,95 @@
       "asiatique",
       "végétarien"
     ],
-    "astuce": "Le secret : faire « fleurir » les épices entières ou torréfiées dans la matière grasse avant d'ajouter les liquides. Pour 4 à 5 personnes.",
+    "astuce": "Le secret : faire « fleurir » les épices dans la matière grasse avant d'ajouter les liquides. Pour 4 à 5 personnes. Avec une pâte de curry (verte ou rouge), remplacer les 4 épices par 2 c. à soupe de pâte. On peut remplacer le lait de coco par 400 g de tomates concassées.",
     "ingredients": [
       {
         "quantite": 2,
+        "unite": "c. à soupe",
+        "nom": "d'huile neutre ou de ghee"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de cumin moulu"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de coriandre moulue"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de curcuma"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de garam masala"
+      },
+      {
+        "quantite": 2,
         "unite": "",
-        "nom": "oignons"
+        "nom": "oignons émincés"
       },
       {
         "quantite": 4,
         "unite": "gousses",
-        "nom": "d'ail"
+        "nom": "d'ail hachées"
       },
       {
         "quantite": 30,
         "unite": "g",
-        "nom": "de gingembre"
+        "nom": "de gingembre râpé"
       },
       {
-        "quantite": 1.5,
-        "unite": "c. à soupe",
-        "nom": "d'épices (cumin, coriandre, curcuma, garam masala) ou de pâte de curry"
+        "quantite": 400,
+        "unite": "ml",
+        "nom": "de lait de coco"
+      },
+      {
+        "quantite": 200,
+        "unite": "ml",
+        "nom": "d'eau"
+      },
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "de patates douces en dés"
       },
       {
         "quantite": 400,
         "unite": "g",
-        "nom": "de tomates concassées, ou 400 ml de lait de coco"
+        "nom": "de pois chiches cuits, égouttés"
+      },
+      {
+        "quantite": 200,
+        "unite": "g",
+        "nom": "d'épinards frais"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "citron (jus)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de sel"
       },
       {
         "quantite": null,
         "unite": "",
-        "nom": "légumes de saison et/ou légumineuses, huile ou ghee, citron ou tamarin, sel"
+        "nom": "coriandre fraîche et riz basmati pour servir"
       }
     ],
     "etapes": [
-      "Faire revenir les épices 30 à 60 secondes dans l'huile ou le ghee, puis ajouter l'oignon, l'ail et le gingembre.",
-      "Déglacer avec les tomates ou le lait de coco, assaisonner, puis laisser mijoter à couvert 20 à 35 minutes.",
-      "Ajouter les légumes à cuisson courte en fin de cuisson et rectifier l'acidité (citron ou tamarin) et le sel."
+      "Chauffer l'huile ou le ghee, y faire revenir les épices 30 à 60 secondes en remuant, puis ajouter les oignons, l'ail et le gingembre. Cuire 5 minutes, jusqu'à ce que les oignons soient fondants.",
+      "Verser le lait de coco et l'eau, ajouter les patates douces et le sel. Porter à frémissement et laisser mijoter à couvert 15 à 20 minutes.",
+      "Ajouter les pois chiches et cuire encore 10 minutes.",
+      "Incorporer les épinards en fin de cuisson et laisser tomber 2 minutes.",
+      "Rectifier l'acidité avec le jus de citron et le sel. Servir avec du riz basmati et de la coriandre fraîche."
     ]
   },
   {
@@ -1012,10 +1135,10 @@
   },
   {
     "id": "tartes-fines",
-    "titre": "Tartes fines",
+    "titre": "Tartes fines aux oignons confits et moutarde",
     "photo": "assets/photos/tartes-fines.webp",
     "portions": 4,
-    "temps_prep": 20,
+    "temps_prep": 40,
     "temps_cuisson": 22,
     "difficulte": "facile",
     "categories": [
@@ -1024,28 +1147,56 @@
       "végétarien",
       "tarte"
     ],
-    "astuce": "Le secret : une abaisse très fine (2–3 mm) et une garniture peu aqueuse, pour éviter le fond détrempé.",
+    "astuce": "Le secret : une abaisse très fine (2–3 mm) et une garniture peu aqueuse, pour éviter le fond détrempé. Variantes pour 2 tartes à la place des oignons : poireaux (3 poireaux fondus au beurre + 150 g de chèvre), pommes (3 pommes en lamelles + 30 g de beurre salé), tomates rôties (500 g de tomates + 2 c. à soupe de moutarde).",
     "ingredients": [
       {
-        "quantite": null,
+        "quantite": 2,
         "unite": "",
-        "nom": "pâte brisée ou feuilletée pur beurre, bien froide"
+        "nom": "pâtes feuilletées pur beurre bien froides (environ 500 g)"
+      },
+      {
+        "quantite": 700,
+        "unite": "g",
+        "nom": "d'oignons émincés"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de beurre"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "nom": "de sucre"
+      },
+      {
+        "quantite": 3,
+        "unite": "c. à soupe",
+        "nom": "de moutarde"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de thym"
+      },
+      {
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "nom": "d'huile d'olive"
       },
       {
         "quantite": null,
         "unite": "",
-        "nom": "garniture fine au choix : oignons confits et moutarde, poireaux et chèvre, pommes et beurre salé, tomates rôties"
-      },
-      {
-        "quantite": null,
-        "unite": "",
-        "nom": "huile d'olive ou herbes fraîches pour la finition"
+        "nom": "sel, poivre, herbes fraîches"
       }
     ],
     "etapes": [
-      "Foncer ou étaler finement la pâte sur une plaque chaude ou du papier cuisson, puis la piquer légèrement.",
-      "Garnir avec la garniture choisie.",
-      "Cuire à 200–210 °C pendant 18 à 25 minutes, jusqu'à une coloration franche des bords. Terminer par un filet d'huile ou des herbes fraîches."
+      "Oignons confits : faire fondre le beurre, ajouter les oignons, le sucre et le sel. Cuire à feu doux 25 à 30 minutes en remuant, jusqu'à ce qu'ils soient fondants et colorés. Laisser refroidir.",
+      "Préchauffer le four à 200–210 °C avec une plaque dedans.",
+      "Étaler finement les pâtes (2–3 mm) sur du papier cuisson et les piquer légèrement à la fourchette.",
+      "Tartiner de moutarde en laissant 1 cm de bord, répartir les oignons confits et parsemer de thym.",
+      "Glisser les tartes, avec leur papier, sur la plaque chaude et cuire 18 à 25 minutes, jusqu'à coloration franche des bords.",
+      "Terminer par un filet d'huile d'olive et des herbes fraîches."
     ]
   }
 ]
