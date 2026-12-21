@@ -7,19 +7,64 @@
     "temps_prep": 25,
     "temps_cuisson": 25,
     "difficulte": "moyen",
-    "categories": ["dessert", "végétarien", "gâteau", "chocolat"],
+    "categories": [
+      "dessert",
+      "végétarien",
+      "gâteau",
+      "chocolat"
+    ],
     "astuce": "Le secret : l'émulsion à chaud et une cuisson arrêtée à cœur fondant, sans levure. Moule carré 20 × 20 cm.",
     "ingredients": [
-      { "quantite": 200, "unite": "g", "nom": "de chocolat noir de couverture (64 % à 70 %)" },
-      { "quantite": 180, "unite": "g", "nom": "de beurre doux (ou demi-sel)" },
-      { "quantite": 3, "unite": "", "nom": "œufs entiers (température ambiante)" },
-      { "quantite": 140, "unite": "g", "nom": "de cassonade" },
-      { "quantite": 80, "unite": "g", "nom": "de sucre blanc (pour la croûte craquelée)" },
-      { "quantite": 1, "unite": "c. à café", "nom": "d'extrait de vanille liquide" },
-      { "quantite": 95, "unite": "g", "nom": "de farine T45 ou T55" },
-      { "quantite": 30, "unite": "g", "nom": "de cacao en poudre non sucré" },
-      { "quantite": 1, "unite": "pincée", "nom": "de fleur de sel" },
-      { "quantite": 100, "unite": "g", "nom": "de noix de pécan torréfiées et concassées" }
+      {
+        "quantite": 200,
+        "unite": "g",
+        "nom": "de chocolat noir de couverture (64 % à 70 %)"
+      },
+      {
+        "quantite": 180,
+        "unite": "g",
+        "nom": "de beurre doux (ou demi-sel)"
+      },
+      {
+        "quantite": 3,
+        "unite": "",
+        "nom": "œufs entiers (température ambiante)"
+      },
+      {
+        "quantite": 140,
+        "unite": "g",
+        "nom": "de cassonade"
+      },
+      {
+        "quantite": 80,
+        "unite": "g",
+        "nom": "de sucre blanc (pour la croûte craquelée)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "d'extrait de vanille liquide"
+      },
+      {
+        "quantite": 95,
+        "unite": "g",
+        "nom": "de farine T45 ou T55"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de cacao en poudre non sucré"
+      },
+      {
+        "quantite": 1,
+        "unite": "pincée",
+        "nom": "de fleur de sel"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "de noix de pécan torréfiées et concassées"
+      }
     ],
     "etapes": [
       "Préchauffer le four à 175 °C (chaleur statique). Chemiser le moule de papier cuisson.",
@@ -39,17 +84,54 @@
     "temps_prep": 40,
     "temps_cuisson": 30,
     "difficulte": "moyen",
-    "categories": ["dessert", "végétarien", "pâtisserie", "goûter"],
+    "categories": [
+      "dessert",
+      "végétarien",
+      "pâtisserie",
+      "goûter"
+    ],
     "astuce": "Le secret : le dessèchement parfait de la panade et une cuisson qui évacue toute l'humidité. Pour environ 35 à 40 chouquettes.",
     "ingredients": [
-      { "quantite": 125, "unite": "g", "nom": "d'eau" },
-      { "quantite": 125, "unite": "g", "nom": "de lait entier" },
-      { "quantite": 110, "unite": "g", "nom": "de beurre doux" },
-      { "quantite": 5, "unite": "g", "nom": "de sel fin" },
-      { "quantite": 10, "unite": "g", "nom": "de sucre en poudre" },
-      { "quantite": 150, "unite": "g", "nom": "de farine T55 (riche en gluten)" },
-      { "quantite": 250, "unite": "g", "nom": "d'œufs entiers battus en omelette (environ 5 œufs moyens)" },
-      { "quantite": null, "unite": "", "nom": "sucre en grains (perlé)" }
+      {
+        "quantite": 125,
+        "unite": "g",
+        "nom": "d'eau"
+      },
+      {
+        "quantite": 125,
+        "unite": "g",
+        "nom": "de lait entier"
+      },
+      {
+        "quantite": 110,
+        "unite": "g",
+        "nom": "de beurre doux"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de sel fin"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de sucre en poudre"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de farine T55 (riche en gluten)"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "d'œufs entiers battus en omelette (environ 5 œufs moyens)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "sucre en grains (perlé)"
+      }
     ],
     "etapes": [
       "Préchauffer le four à 180 °C (chaleur statique de préférence).",
@@ -71,15 +153,44 @@
     "temps_prep": 30,
     "temps_cuisson": 18,
     "difficulte": "moyen",
-    "categories": ["dessert", "végétarien", "biscuit", "goûter"],
+    "categories": [
+      "dessert",
+      "végétarien",
+      "biscuit",
+      "goûter"
+    ],
     "astuce": "Le secret : le sablage au beurre pommade et la cuisson impérative en cercles individuels. Prévoir 2 h de repos au frais. Environ 10 à 12 palets de 8 cm.",
     "ingredients": [
-      { "quantite": 4, "unite": "", "nom": "jaunes d'œufs (environ 75–80 g)" },
-      { "quantite": 160, "unite": "g", "nom": "de sucre en poudre" },
-      { "quantite": 160, "unite": "g", "nom": "de beurre demi-sel très mou (pommade), idéalement de baratte" },
-      { "quantite": 225, "unite": "g", "nom": "de farine T55" },
-      { "quantite": 10, "unite": "g", "nom": "de levure chimique" },
-      { "quantite": null, "unite": "", "nom": "en option : 1 c. à soupe de rhum ambré ou les graines d'une demi-gousse de vanille" }
+      {
+        "quantite": 4,
+        "unite": "",
+        "nom": "jaunes d'œufs (environ 75–80 g)"
+      },
+      {
+        "quantite": 160,
+        "unite": "g",
+        "nom": "de sucre en poudre"
+      },
+      {
+        "quantite": 160,
+        "unite": "g",
+        "nom": "de beurre demi-sel très mou (pommade), idéalement de baratte"
+      },
+      {
+        "quantite": 225,
+        "unite": "g",
+        "nom": "de farine T55"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de levure chimique"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "en option : 1 c. à soupe de rhum ambré ou les graines d'une demi-gousse de vanille"
+      }
     ],
     "etapes": [
       "Fouetter longuement les jaunes d'œufs et le sucre jusqu'à ce que le mélange blanchisse et triple presque de volume.",
@@ -100,23 +211,84 @@
     "temps_prep": 20,
     "temps_cuisson": 55,
     "difficulte": "facile",
-    "categories": ["dessert", "végétarien", "gâteau", "goûter"],
+    "categories": [
+      "dessert",
+      "végétarien",
+      "gâteau",
+      "goûter"
+    ],
     "astuce": "Le secret : le beurre noisette, les bananes très mûres (tigrées ou noires) et la crème aigre ou le yaourt. Moule à cake de 22–24 cm.",
     "ingredients": [
-      { "quantite": 3, "unite": "", "nom": "bananes très mûres (320–350 g de chair)" },
-      { "quantite": 1, "unite": "", "nom": "banane ferme pour le décor" },
-      { "quantite": 100, "unite": "g", "nom": "de beurre doux" },
-      { "quantite": 130, "unite": "g", "nom": "de vergeoise brune ou cassonade" },
-      { "quantite": 2, "unite": "", "nom": "œufs" },
-      { "quantite": 60, "unite": "g", "nom": "de yaourt grec ou de crème fraîche épaisse" },
-      { "quantite": 1, "unite": "c. à café", "nom": "d'extrait de vanille" },
-      { "quantite": 200, "unite": "g", "nom": "de farine T45 ou T55" },
-      { "quantite": 1, "unite": "c. à café", "nom": "de bicarbonate de soude" },
-      { "quantite": 0.5, "unite": "c. à café", "nom": "de levure chimique" },
-      { "quantite": 1, "unite": "c. à café", "nom": "de cannelle moulue" },
-      { "quantite": 1, "unite": "pincée", "nom": "de noix de muscade" },
-      { "quantite": 0.5, "unite": "c. à café", "nom": "de fleur de sel" },
-      { "quantite": 80, "unite": "g", "nom": "de noix ou de pépites de chocolat noir" }
+      {
+        "quantite": 3,
+        "unite": "",
+        "nom": "bananes très mûres (320–350 g de chair)"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "banane ferme pour le décor"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "de beurre doux"
+      },
+      {
+        "quantite": 130,
+        "unite": "g",
+        "nom": "de vergeoise brune ou cassonade"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "œufs"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "de yaourt grec ou de crème fraîche épaisse"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "d'extrait de vanille"
+      },
+      {
+        "quantite": 200,
+        "unite": "g",
+        "nom": "de farine T45 ou T55"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de bicarbonate de soude"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "c. à café",
+        "nom": "de levure chimique"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de cannelle moulue"
+      },
+      {
+        "quantite": 1,
+        "unite": "pincée",
+        "nom": "de noix de muscade"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "c. à café",
+        "nom": "de fleur de sel"
+      },
+      {
+        "quantite": 80,
+        "unite": "g",
+        "nom": "de noix ou de pépites de chocolat noir"
+      }
     ],
     "etapes": [
       "Réaliser un beurre noisette : faire fondre le beurre à feu moyen jusqu'à ce qu'il chante, mousse, sente la noisette et prenne une couleur ambrée. Filtrer dans un bol et laisser tiédir.",
@@ -136,20 +308,70 @@
     "temps_prep": 20,
     "temps_cuisson": 12,
     "difficulte": "facile",
-    "categories": ["dessert", "végétarien", "biscuit", "chocolat", "goûter"],
+    "categories": [
+      "dessert",
+      "végétarien",
+      "biscuit",
+      "chocolat",
+      "goûter"
+    ],
     "astuce": "Le secret : le repos de la pâte 12 à 24 h au froid, le ratio de sucres et les éclats de chocolat coupés au couteau. Bords croustillants, cœur chewy. Environ 10–12 gros cookies.",
     "ingredients": [
-      { "quantite": 125, "unite": "g", "nom": "de beurre doux (sorti 15 min avant, encore un peu ferme)" },
-      { "quantite": 130, "unite": "g", "nom": "de cassonade ou vergeoise brune" },
-      { "quantite": 70, "unite": "g", "nom": "de sucre blanc" },
-      { "quantite": 1, "unite": "", "nom": "œuf entier" },
-      { "quantite": 1, "unite": "", "nom": "jaune d'œuf (pour le moelleux)" },
-      { "quantite": 1, "unite": "c. à café", "nom": "de vanille liquide" },
-      { "quantite": 240, "unite": "g", "nom": "de farine T55" },
-      { "quantite": 0.5, "unite": "c. à café", "nom": "de bicarbonate de soude" },
-      { "quantite": 0.5, "unite": "c. à café", "nom": "de levure chimique" },
-      { "quantite": 0.5, "unite": "c. à café", "nom": "de fleur de sel" },
-      { "quantite": 220, "unite": "g", "nom": "de chocolat noir en tablette, concassé grossièrement au couteau" }
+      {
+        "quantite": 125,
+        "unite": "g",
+        "nom": "de beurre doux (sorti 15 min avant, encore un peu ferme)"
+      },
+      {
+        "quantite": 130,
+        "unite": "g",
+        "nom": "de cassonade ou vergeoise brune"
+      },
+      {
+        "quantite": 70,
+        "unite": "g",
+        "nom": "de sucre blanc"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "œuf entier"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "jaune d'œuf (pour le moelleux)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de vanille liquide"
+      },
+      {
+        "quantite": 240,
+        "unite": "g",
+        "nom": "de farine T55"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "c. à café",
+        "nom": "de bicarbonate de soude"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "c. à café",
+        "nom": "de levure chimique"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "c. à café",
+        "nom": "de fleur de sel"
+      },
+      {
+        "quantite": 220,
+        "unite": "g",
+        "nom": "de chocolat noir en tablette, concassé grossièrement au couteau"
+      }
     ],
     "etapes": [
       "Crémer le beurre et les deux sucres à la feuille ou à la spatule pendant 2 minutes.",
@@ -169,20 +391,69 @@
     "temps_prep": 15,
     "temps_cuisson": 23,
     "difficulte": "facile",
-    "categories": ["dessert", "végétarien", "gâteau", "goûter"],
+    "categories": [
+      "dessert",
+      "végétarien",
+      "gâteau",
+      "goûter"
+    ],
     "astuce": "Le secret : le repos court, le remplissage à ras bord et le choc thermique au début de la cuisson. Pour 6 à 8 très gros muffins.",
     "ingredients": [
-      { "quantite": 250, "unite": "g", "nom": "de farine T45" },
-      { "quantite": 2, "unite": "c. à café", "nom": "de levure chimique" },
-      { "quantite": 0.5, "unite": "c. à café", "nom": "de bicarbonate de soude" },
-      { "quantite": 0.5, "unite": "c. à café", "nom": "de sel fin" },
-      { "quantite": 100, "unite": "g", "nom": "de beurre fondu refroidi (ou 60 g de beurre + 40 g d'huile neutre)" },
-      { "quantite": 150, "unite": "g", "nom": "de sucre blanc" },
-      { "quantite": 2, "unite": "", "nom": "œufs" },
-      { "quantite": 180, "unite": "g", "nom": "de lait ribot (ou yaourt brassé détendu avec un peu de lait)" },
-      { "quantite": 1, "unite": "c. à café", "nom": "d'extrait de vanille" },
-      { "quantite": 180, "unite": "g", "nom": "de myrtilles fraîches ou surgelées (ou pépites de chocolat)" },
-      { "quantite": null, "unite": "", "nom": "cassonade ou crumble pour le dessus" }
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "de farine T45"
+      },
+      {
+        "quantite": 2,
+        "unite": "c. à café",
+        "nom": "de levure chimique"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "c. à café",
+        "nom": "de bicarbonate de soude"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "c. à café",
+        "nom": "de sel fin"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "de beurre fondu refroidi (ou 60 g de beurre + 40 g d'huile neutre)"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de sucre blanc"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "œufs"
+      },
+      {
+        "quantite": 180,
+        "unite": "g",
+        "nom": "de lait ribot (ou yaourt brassé détendu avec un peu de lait)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "d'extrait de vanille"
+      },
+      {
+        "quantite": 180,
+        "unite": "g",
+        "nom": "de myrtilles fraîches ou surgelées (ou pépites de chocolat)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "cassonade ou crumble pour le dessus"
+      }
     ],
     "etapes": [
       "Fouetter les œufs, le sucre, le beurre fondu, le lait ribot et la vanille.",
@@ -201,16 +472,49 @@
     "temps_prep": 25,
     "temps_cuisson": 15,
     "difficulte": "moyen",
-    "categories": ["dessert", "végétarien", "pâtisserie", "goûter"],
+    "categories": [
+      "dessert",
+      "végétarien",
+      "pâtisserie",
+      "goûter"
+    ],
     "astuce": "Le secret : le beurre noisette très ambré et les blancs d'œufs simplement détendus, jamais montés en neige. Prévoir 2 h de repos au frais. Environ 12 à 14 financiers.",
     "ingredients": [
-      { "quantite": 150, "unite": "g", "nom": "de beurre doux" },
-      { "quantite": 100, "unite": "g", "nom": "de poudre d'amande brute (plus aromatique que la blanchie)" },
-      { "quantite": 180, "unite": "g", "nom": "de sucre glace" },
-      { "quantite": 65, "unite": "g", "nom": "de farine T45" },
-      { "quantite": 1, "unite": "pincée", "nom": "de fleur de sel" },
-      { "quantite": 150, "unite": "g", "nom": "de blancs d'œufs (environ 5 blancs, non montés, à température ambiante)" },
-      { "quantite": null, "unite": "", "nom": "en option : 1 c. à café d'extrait d'amande amère ou de fève tonka râpée" }
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de beurre doux"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "de poudre d'amande brute (plus aromatique que la blanchie)"
+      },
+      {
+        "quantite": 180,
+        "unite": "g",
+        "nom": "de sucre glace"
+      },
+      {
+        "quantite": 65,
+        "unite": "g",
+        "nom": "de farine T45"
+      },
+      {
+        "quantite": 1,
+        "unite": "pincée",
+        "nom": "de fleur de sel"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de blancs d'œufs (environ 5 blancs, non montés, à température ambiante)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "en option : 1 c. à café d'extrait d'amande amère ou de fève tonka râpée"
+      }
     ],
     "etapes": [
       "Étaler la poudre d'amande sur une plaque et la faire torréfier 8 à 10 minutes à 160 °C (elle doit juste embaumer). Laisser refroidir.",
@@ -221,6 +525,527 @@
       "Filmer la pâte au contact et laisser reposer au moins 2 heures au frais (ou une nuit) : cela donne une mie serrée, humide et des bords parfaitement caramélisés.",
       "Préchauffer le four à 190 °C (chaleur statique) avec une plaque métallique à l'intérieur. Beurrer généreusement les moules à financiers.",
       "Remplir les moules aux 3/4, les poser directement sur la plaque chaude et enfourner 12 à 15 minutes, jusqu'à obtenir une croûte bien brune sur les bords. Démouler aussitôt sur une grille."
+    ]
+  },
+  {
+    "id": "pizza-napolitaine",
+    "titre": "Pizza napolitaine",
+    "photo": "assets/photos/pizza-napolitaine.webp",
+    "portions": 4,
+    "temps_prep": 45,
+    "temps_cuisson": 5,
+    "difficulte": "difficile",
+    "categories": [
+      "plat",
+      "végétarien",
+      "italien",
+      "pizza"
+    ],
+    "astuce": "Farine Caputo, hydratation 65 %, repos de 24 à 72 h à 4 °C pour une pâte digeste et un cornicione alvéolé. Pour 4 pâtons d'environ 250 g.",
+    "ingredients": [
+      {
+        "quantite": 600,
+        "unite": "g",
+        "nom": "de farine Caputo Pizzeria (ou Cuoco)"
+      },
+      {
+        "quantite": 390,
+        "unite": "g",
+        "nom": "d'eau fraîche"
+      },
+      {
+        "quantite": 18,
+        "unite": "g",
+        "nom": "de sel fin (3 %)"
+      },
+      {
+        "quantite": 2,
+        "unite": "g",
+        "nom": "de levure fraîche (ou 0,6 g de levure sèche)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "garniture : tomate San Marzano concassée, fior di latte égouttée, basilic, huile d'olive"
+      }
+    ],
+    "etapes": [
+      "Délayer la levure dans une fraction de l'eau, incorporer la farine, puis le reste de l'eau et le sel en pétrissant 10 à 12 minutes jusqu'à obtenir une pâte lisse.",
+      "Laisser reposer 30 minutes à température ambiante, puis diviser en pâtons bouclés serrés.",
+      "Maturation à froid de 24 à 72 h à 4 °C en bac hermétique, puis sortir les pâtons 2 à 3 h avant la cuisson.",
+      "Abaisser du centre vers l'extérieur en laissant un bord intact. Garniture sobre : tomate San Marzano concassée, fior di latte égouttée, basilic, huile d'olive.",
+      "Cuire à la puissance maximale du four (pierre ou acier préchauffé 45 à 60 minutes, grill actif si four domestique) pendant 3 à 6 minutes selon la puissance."
+    ]
+  },
+  {
+    "id": "focaccia-ligure",
+    "titre": "Focaccia ligure",
+    "photo": "assets/photos/focaccia-ligure.webp",
+    "portions": 8,
+    "temps_prep": 30,
+    "temps_cuisson": 20,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "végétarien",
+      "italien",
+      "pain"
+    ],
+    "astuce": "Le secret : l'émulsion eau/huile d'olive (salamoia) versée avant cuisson, pour créer des cratères dorés sans dessécher la mie. Plaque d'environ 30 × 40 cm. Prévoir environ 3 h de pousse.",
+    "ingredients": [
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "de farine T55 ou T65"
+      },
+      {
+        "quantite": 340,
+        "unite": "g",
+        "nom": "d'eau"
+      },
+      {
+        "quantite": 12,
+        "unite": "g",
+        "nom": "de sel"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de levure fraîche (ou 4 g de levure sèche)"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "d'huile d'olive (dans la pâte)"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "d'eau (salamoia)"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "d'huile d'olive (salamoia)"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de sel (salamoia)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "romarin ou gros sel"
+      }
+    ],
+    "etapes": [
+      "Pétrir jusqu'au décollement de la pâte, ajouter l'huile en fin de pétrissage. Laisser pousser 1 h 30, puis étaler sur une plaque huilée.",
+      "Laisser pousser 1 h à 1 h 30, jusqu'au doublement.",
+      "Fouetter la salamoia et la verser sur la pâte. Marquer profondément avec la pulpe des doigts (sans percer le fond) et ajouter romarin ou gros sel.",
+      "Cuire à 220–230 °C pendant 18 à 22 minutes. Arroser d'un filet d'huile d'olive à la sortie du four."
+    ]
+  },
+  {
+    "id": "gnocchis-maison",
+    "titre": "Gnocchis maison",
+    "photo": "assets/photos/gnocchis-maison.webp",
+    "portions": 4,
+    "temps_prep": 45,
+    "temps_cuisson": 50,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "végétarien",
+      "italien",
+      "pâtes"
+    ],
+    "astuce": "Le secret : cuire les pommes de terre entières (sans les noyer d'eau), les presser à chaud et limiter la farine au strict nécessaire. Pour 4 à 5 personnes.",
+    "ingredients": [
+      {
+        "quantite": 1000,
+        "unite": "g",
+        "nom": "de pommes de terre farineuses (type Bintje ou Agria)"
+      },
+      {
+        "quantite": 225,
+        "unite": "g",
+        "nom": "de farine T45 ou T55 (à ajuster selon l'humidité)"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "jaune d'œuf (facultatif)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "sel"
+      }
+    ],
+    "etapes": [
+      "Cuire les pommes de terre entières avec la peau (à la vapeur, ou au four sur un lit de gros sel), les peler et les passer au presse-purée.",
+      "Étaler la purée pour évaporer la vapeur, puis incorporer le sel, le jaune et la farine en formant un boudin souple, sans pétrir.",
+      "Détailler en tronçons, les marquer légèrement et les pocher dans de l'eau frémissante salée : les récupérer dès qu'ils remontent, puis les saisir dans la sauce (beurre et sauge, tomate, etc.)."
+    ]
+  },
+  {
+    "id": "orzetto",
+    "titre": "Orzetto (risotto d'orge perlé)",
+    "photo": "assets/photos/orzetto.webp",
+    "portions": 4,
+    "temps_prep": 10,
+    "temps_cuisson": 35,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "végétarien",
+      "italien"
+    ],
+    "astuce": "Le secret : nacrer l'orge puis le mouiller progressivement au bouillon chaud, pour libérer l'amidon sans détremper le grain. Pour 4 à 5 personnes.",
+    "ingredients": [
+      {
+        "quantite": 375,
+        "unite": "g",
+        "nom": "d'orge perlé"
+      },
+      {
+        "quantite": 1.2,
+        "unite": "L",
+        "nom": "de bouillon de légumes chaud"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "échalote ciselée"
+      },
+      {
+        "quantite": 12,
+        "unite": "cl",
+        "nom": "de vin blanc sec"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "de beurre froid"
+      },
+      {
+        "quantite": 70,
+        "unite": "g",
+        "nom": "de parmesan râpé"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "poivre"
+      }
+    ],
+    "etapes": [
+      "Faire suer l'échalote, ajouter l'orge et nacrer 2 minutes. Déglacer au vin blanc.",
+      "Ajouter le bouillon louche par louche en remuant régulièrement pendant 25 à 35 minutes (l'orge reste ferme à cœur).",
+      "Hors du feu, mantecatura : incorporer le beurre froid et le parmesan, couvrir 2 minutes avant de servir."
+    ]
+  },
+  {
+    "id": "pad-thai",
+    "titre": "Pad Thaï",
+    "photo": "assets/photos/pad-thai.webp",
+    "portions": 4,
+    "temps_prep": 25,
+    "temps_cuisson": 10,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "asiatique"
+    ],
+    "astuce": "Le secret : tremper les nouilles à l'eau tiède (jamais les bouillir) et préparer la sauce avant d'allumer le feu. Équilibre aigre-doux-salé-umami.",
+    "ingredients": [
+      {
+        "quantite": 300,
+        "unite": "g",
+        "nom": "de nouilles de riz moyennes"
+      },
+      {
+        "quantite": 3,
+        "unite": "",
+        "nom": "œufs"
+      },
+      {
+        "quantite": 175,
+        "unite": "g",
+        "nom": "de pousses de soja"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "de cacahuètes grillées concassées"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "citrons verts"
+      },
+      {
+        "quantite": 3,
+        "unite": "c. à soupe",
+        "nom": "de pâte de tamarin (sauce)"
+      },
+      {
+        "quantite": 2.5,
+        "unite": "c. à soupe",
+        "nom": "de sucre de palme ou de cassonade (sauce)"
+      },
+      {
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "nom": "de sauce poisson ou de tamari (sauce)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "nom": "de sauce soja (sauce)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "ciboulette thaïe, garniture au choix"
+      }
+    ],
+    "etapes": [
+      "Mélanger les ingrédients de la sauce avant d'allumer le feu.",
+      "Réhydrater les nouilles dans de l'eau tiède jusqu'à ce qu'elles soient souples mais encore fermes, puis égoutter.",
+      "Saisir très fort au wok la garniture choisie, la pousser sur le côté et brouiller les œufs.",
+      "Ajouter les nouilles et la sauce, enrober 1 à 2 minutes à feu vif en ajoutant un trait d'eau si besoin. Terminer avec les pousses de soja, la ciboulette, les cacahuètes et le citron vert."
+    ]
+  },
+  {
+    "id": "ramen-chashu",
+    "titre": "Ramen : chashu & ajitsuke tamago",
+    "photo": "assets/photos/ramen-chashu.webp",
+    "portions": 4,
+    "temps_prep": 30,
+    "temps_cuisson": 190,
+    "difficulte": "difficile",
+    "categories": [
+      "plat",
+      "asiatique",
+      "viande"
+    ],
+    "astuce": "Le secret : une cuisson lente pour un porc fondant, et des œufs mollets saisis 6 min 30 puis plongés tout de suite dans l'eau glacée. Prévoir 6 à 24 h de marinade pour les œufs.",
+    "ingredients": [
+      {
+        "quantite": 750,
+        "unite": "g",
+        "nom": "de poitrine de porc sans os, ficelée ou roulée"
+      },
+      {
+        "quantite": 120,
+        "unite": "ml",
+        "nom": "de sauce soja"
+      },
+      {
+        "quantite": 80,
+        "unite": "ml",
+        "nom": "de mirin"
+      },
+      {
+        "quantite": 40,
+        "unite": "ml",
+        "nom": "de saké"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de sucre"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "eau, gingembre, ail"
+      },
+      {
+        "quantite": 4,
+        "unite": "",
+        "nom": "œufs (sortis du frigo)"
+      }
+    ],
+    "etapes": [
+      "Chashu : braiser doucement la poitrine pendant 2 h 30 à 3 h dans de l'eau avec la sauce soja, le mirin, le saké, le sucre, le gingembre et l'ail.",
+      "Laisser refroidir dans le liquide de braisage. Trancher froid, puis saisir au chalumeau ou à la poêle au moment de servir.",
+      "Ajitsuke tamago : plonger les œufs (sortis du frigo) 6 min 30 dans l'eau bouillante, puis les mettre immédiatement dans l'eau glacée et les écaler délicatement.",
+      "Mariner les œufs 6 à 24 h au frais dans la marinade du chashu refroidie (ou un mélange soja, mirin et eau à parts égales)."
+    ]
+  },
+  {
+    "id": "curry",
+    "titre": "Curry (base aromatique & émulsion)",
+    "photo": "assets/photos/curry.webp",
+    "portions": 4,
+    "temps_prep": 20,
+    "temps_cuisson": 35,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "asiatique",
+      "végétarien"
+    ],
+    "astuce": "Le secret : faire « fleurir » les épices entières ou torréfiées dans la matière grasse avant d'ajouter les liquides. Pour 4 à 5 personnes.",
+    "ingredients": [
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "oignons"
+      },
+      {
+        "quantite": 4,
+        "unite": "gousses",
+        "nom": "d'ail"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de gingembre"
+      },
+      {
+        "quantite": 1.5,
+        "unite": "c. à soupe",
+        "nom": "d'épices (cumin, coriandre, curcuma, garam masala) ou de pâte de curry"
+      },
+      {
+        "quantite": 400,
+        "unite": "g",
+        "nom": "de tomates concassées, ou 400 ml de lait de coco"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "légumes de saison et/ou légumineuses, huile ou ghee, citron ou tamarin, sel"
+      }
+    ],
+    "etapes": [
+      "Faire revenir les épices 30 à 60 secondes dans l'huile ou le ghee, puis ajouter l'oignon, l'ail et le gingembre.",
+      "Déglacer avec les tomates ou le lait de coco, assaisonner, puis laisser mijoter à couvert 20 à 35 minutes.",
+      "Ajouter les légumes à cuisson courte en fin de cuisson et rectifier l'acidité (citron ou tamarin) et le sel."
+    ]
+  },
+  {
+    "id": "tortillas-mais",
+    "titre": "Tortillas de maïs maison",
+    "photo": "assets/photos/tortillas-mais.webp",
+    "portions": 12,
+    "temps_prep": 30,
+    "temps_cuisson": 15,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "mexicain",
+      "végétarien",
+      "pain"
+    ],
+    "astuce": "Le secret : laisser reposer la pâte pour hydrater l'amidon, et cuire dans une poêle en fonte très chaude. Pour environ 12 pièces.",
+    "ingredients": [
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "de farine de maïs masa harina"
+      },
+      {
+        "quantite": 375,
+        "unite": "ml",
+        "nom": "d'eau tiède (à ajuster)"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de sel"
+      }
+    ],
+    "etapes": [
+      "Pétrir la masa harina avec l'eau tiède et le sel, puis laisser reposer 20 minutes.",
+      "Former des boules et les presser entre deux films.",
+      "Cuire 30 à 45 secondes par face dans une poêle en fonte très chaude."
+    ]
+  },
+  {
+    "id": "tortillas-ble",
+    "titre": "Tortillas de blé maison",
+    "photo": "assets/photos/tortillas-ble.webp",
+    "portions": 10,
+    "temps_prep": 60,
+    "temps_cuisson": 15,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "mexicain",
+      "végétarien",
+      "pain"
+    ],
+    "astuce": "Le secret : laisser reposer la pâte pour détendre le gluten, et cuire dans une poêle en fonte très chaude. Pour environ 10 pièces.",
+    "ingredients": [
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "de farine T55"
+      },
+      {
+        "quantite": 290,
+        "unite": "ml",
+        "nom": "d'eau tiède"
+      },
+      {
+        "quantite": 75,
+        "unite": "g",
+        "nom": "de saindoux, de beurre ou d'huile neutre"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de sel"
+      }
+    ],
+    "etapes": [
+      "Pétrir tous les ingrédients pendant 8 minutes, puis laisser reposer 30 minutes.",
+      "Former des boules et laisser reposer encore 15 minutes.",
+      "Abaisser finement chaque boule.",
+      "Cuire à feu vif 20 à 30 secondes par face dans une poêle en fonte très chaude."
+    ]
+  },
+  {
+    "id": "tartes-fines",
+    "titre": "Tartes fines",
+    "photo": "assets/photos/tartes-fines.webp",
+    "portions": 4,
+    "temps_prep": 20,
+    "temps_cuisson": 22,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "entrée",
+      "végétarien",
+      "tarte"
+    ],
+    "astuce": "Le secret : une abaisse très fine (2–3 mm) et une garniture peu aqueuse, pour éviter le fond détrempé.",
+    "ingredients": [
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "pâte brisée ou feuilletée pur beurre, bien froide"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "garniture fine au choix : oignons confits et moutarde, poireaux et chèvre, pommes et beurre salé, tomates rôties"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "huile d'olive ou herbes fraîches pour la finition"
+      }
+    ],
+    "etapes": [
+      "Foncer ou étaler finement la pâte sur une plaque chaude ou du papier cuisson, puis la piquer légèrement.",
+      "Garnir avec la garniture choisie.",
+      "Cuire à 200–210 °C pendant 18 à 25 minutes, jusqu'à une coloration franche des bords. Terminer par un filet d'huile ou des herbes fraîches."
     ]
   }
 ]

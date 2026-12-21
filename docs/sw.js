@@ -1,6 +1,6 @@
 ﻿"use strict";
 // Incrémenter VERSION pour forcer la mise à jour du cache après modification du site.
-const VERSION = "recettes-v2";
+const VERSION = "recettes-v3";
 const BASE = ["./", "index.html", "recette.html", "style.css", "common.js", "recettes.json"];
 
 self.addEventListener("install", e => {
