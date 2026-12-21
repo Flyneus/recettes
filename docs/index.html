@@ -11,7 +11,8 @@
   <header class="entete">
     <h1>Recettes familiales</h1>
     <input id="recherche" type="search" placeholder="Rechercher un plat ou un ingrédient…" aria-label="Rechercher" autocomplete="off">
-    <div id="filtres" class="filtres" role="group" aria-label="Catégories"></div>
+    <div id="types" class="types" role="group" aria-label="Type de plat"></div>
+    <div id="tags" class="filtres" role="group" aria-label="Thèmes"></div>
   </header>
   <main>
     <p id="compte" class="compte" aria-live="polite"></p>
@@ -20,32 +21,53 @@
   <script src="common.js"></script>
   <script>
     let recettes = [];
-    let categorieActive = store.get("categorie", "toutes");
+    const TYPES = [["toutes", "Toutes"], ["entrée", "Entrées"], ["plat", "Plats"], ["dessert", "Desserts"], ["favoris", "★ Favoris"]];
+    const NOMS_TYPES = TYPES.map(t => t[0]);
+    let typeActif = store.get("type", "toutes");
+    let tagActif = store.get("tag", null);
     const grille = document.getElementById("grille");
     const champ = document.getElementById("recherche");
+    const maj = s => s.charAt(0).toUpperCase() + s.slice(1);
 
-    function categories() {
-      const set = new Set();
-      recettes.forEach(r => r.categories.forEach(c => set.add(c)));
-      return [...set].sort((a, b) => a.localeCompare(b, "fr"));
+    function correspond(r, type, tag, q, fav) {
+      if (type === "favoris" && !fav.has(r.id)) return false;
+      if (NOMS_TYPES.includes(type) && type !== "toutes" && type !== "favoris" && !r.categories.includes(type)) return false;
+      if (tag && !r.categories.includes(tag)) return false;
+      if (!q) return true;
+      const texte = sansAccents([r.titre, ...r.categories, ...r.ingredients.map(i => i.nom)].join(" "));
+      return q.split(/\s+/).every(m => texte.includes(m));
+    }
+
+    // Thèmes : toutes les catégories qui ne sont pas un type, utilisées par au moins 2 recettes.
+    function tagsDisponibles() {
+      const total = new Map();
+      recettes.forEach(r => r.categories.forEach(c => { if (!NOMS_TYPES.includes(c)) total.set(c, (total.get(c) || 0) + 1); }));
+      const fav = favoris();
+      const q = sansAccents(champ.value.trim());
+      const compte = new Map();
+      recettes.filter(r => correspond(r, typeActif, null, q, fav)).forEach(r => r.categories.forEach(c => {
+        if (total.has(c)) compte.set(c, (compte.get(c) || 0) + 1);
+      }));
+      return [...total.keys()]
+        .filter(c => total.get(c) >= 2 && (compte.get(c) || 0) > 0 || c === tagActif)
+        .map(c => [c, compte.get(c) || 0])
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "fr"));
     }
 
     function dessinerFiltres() {
-      const items = [["toutes", "Toutes"], ["favoris", "★ Favoris"], ...categories().map(c => [c, c.charAt(0).toUpperCase() + c.slice(1)])];
-      document.getElementById("filtres").innerHTML = items.map(([v, l]) =>
-        `<button class="chip" data-v="${echapper(v)}" aria-pressed="${v === categorieActive}">${echapper(l)}</button>`).join("");
+      const fav = favoris(), q = sansAccents(champ.value.trim());
+      document.getElementById("types").innerHTML = TYPES.map(([v, l]) => {
+        const n = recettes.filter(r => correspond(r, v, tagActif, q, fav)).length;
+        return `<button class="seg" data-type="${echapper(v)}" aria-pressed="${v === typeActif}">${echapper(l)} <span class="n">${n}</span></button>`;
+      }).join("");
+      document.getElementById("tags").innerHTML = tagsDisponibles().map(([c, n]) =>
+        `<button class="chip" data-tag="${echapper(c)}" aria-pressed="${c === tagActif}">${echapper(maj(c))} <span class="n">${n}</span></button>`).join("");
     }
 
     function dessiner() {
       const q = sansAccents(champ.value.trim());
       const fav = favoris();
-      const liste = recettes.filter(r => {
-        if (categorieActive === "favoris" && !fav.has(r.id)) return false;
-        if (categorieActive !== "toutes" && categorieActive !== "favoris" && !r.categories.includes(categorieActive)) return false;
-        if (!q) return true;
-        const texte = sansAccents([r.titre, ...r.categories, ...r.ingredients.map(i => i.nom)].join(" "));
-        return q.split(/\s+/).every(m => texte.includes(m));
-      });
+      const liste = recettes.filter(r => correspond(r, typeActif, tagActif, q, fav));
       document.getElementById("compte").textContent = liste.length + (liste.length > 1 ? " recettes" : " recette");
       grille.innerHTML = liste.length ? liste.map(r => `
         <article class="carte">
@@ -62,13 +84,20 @@
         </article>`).join("") : '<p class="vide">Aucune recette trouvée.</p>';
     }
 
-    document.getElementById("filtres").addEventListener("click", e => {
+    function rafraichir() { dessinerFiltres(); dessiner(); }
+    document.getElementById("types").addEventListener("click", e => {
+      const b = e.target.closest(".seg");
+      if (!b) return;
+      typeActif = b.dataset.type;
+      store.set("type", typeActif);
+      rafraichir();
+    });
+    document.getElementById("tags").addEventListener("click", e => {
       const b = e.target.closest(".chip");
       if (!b) return;
-      categorieActive = b.dataset.v;
-      store.set("categorie", categorieActive);
-      dessinerFiltres();
-      dessiner();
+      tagActif = tagActif === b.dataset.tag ? null : b.dataset.tag;
+      store.set("tag", tagActif);
+      rafraichir();
     });
     grille.addEventListener("click", e => {
       const b = e.target.closest(".fav");
@@ -76,15 +105,15 @@
       const actif = basculerFavori(b.dataset.id);
       b.textContent = actif ? "★" : "☆";
       b.setAttribute("aria-pressed", actif);
-      if (categorieActive === "favoris") dessiner();
+      rafraichir();
     });
-    champ.addEventListener("input", dessiner);
+    champ.addEventListener("input", rafraichir);
 
     chargerRecettes().then(d => {
       recettes = d;
-      if (categorieActive !== "toutes" && categorieActive !== "favoris" && !categories().includes(categorieActive)) categorieActive = "toutes";
-      dessinerFiltres();
-      dessiner();
+      if (!NOMS_TYPES.includes(typeActif)) typeActif = "toutes";
+      if (tagActif && !recettes.some(r => r.categories.includes(tagActif))) tagActif = null;
+      rafraichir();
     }).catch(err => { grille.innerHTML = `<p class="vide">${echapper(err.message)}</p>`; });
   </script>
 </body>

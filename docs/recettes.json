@@ -2,7 +2,7 @@
   {
     "id": "brownies-fudgy",
     "titre": "Brownies fudgy chocolat noir & noix de pécan",
-    "photo": "assets/photos/brownies-fudgy.webp",
+    "photo": "assets/photos/brownies-fudgy.svg",
     "portions": 9,
     "temps_prep": 25,
     "temps_cuisson": 25,
@@ -79,7 +79,7 @@
   {
     "id": "chouquettes",
     "titre": "Chouquettes de boulanger",
-    "photo": "assets/photos/chouquettes.webp",
+    "photo": "assets/photos/chouquettes.svg",
     "portions": 8,
     "temps_prep": 40,
     "temps_cuisson": 30,
@@ -148,7 +148,7 @@
   {
     "id": "palets-bretons",
     "titre": "Palets bretons pur beurre",
-    "photo": "assets/photos/palets-bretons.webp",
+    "photo": "assets/photos/palets-bretons.svg",
     "portions": 11,
     "temps_prep": 30,
     "temps_cuisson": 18,
@@ -206,7 +206,7 @@
   {
     "id": "banana-bread",
     "titre": "Banana bread ultra-moelleux au beurre noisette",
-    "photo": "assets/photos/banana-bread.webp",
+    "photo": "assets/photos/banana-bread.svg",
     "portions": 8,
     "temps_prep": 20,
     "temps_cuisson": 55,
@@ -303,7 +303,7 @@
   {
     "id": "cookies-new-york",
     "titre": "Cookies New York style",
-    "photo": "assets/photos/cookies-new-york.webp",
+    "photo": "assets/photos/cookies-new-york.svg",
     "portions": 11,
     "temps_prep": 20,
     "temps_cuisson": 12,
@@ -386,7 +386,7 @@
   {
     "id": "muffins-bakery",
     "titre": "Muffins bakery style aux myrtilles",
-    "photo": "assets/photos/muffins-bakery.webp",
+    "photo": "assets/photos/muffins-bakery.svg",
     "portions": 6,
     "temps_prep": 15,
     "temps_cuisson": 23,
@@ -467,7 +467,7 @@
   {
     "id": "financiers-noisette",
     "titre": "Financiers au beurre noisette & amande torréfiée",
-    "photo": "assets/photos/financiers-noisette.webp",
+    "photo": "assets/photos/financiers-noisette.svg",
     "portions": 12,
     "temps_prep": 25,
     "temps_cuisson": 15,
@@ -530,7 +530,7 @@
   {
     "id": "pizza-napolitaine",
     "titre": "Pizza napolitaine",
-    "photo": "assets/photos/pizza-napolitaine.webp",
+    "photo": "assets/photos/pizza-napolitaine.svg",
     "portions": 4,
     "temps_prep": 45,
     "temps_cuisson": 5,
@@ -580,7 +580,7 @@
   {
     "id": "focaccia-ligure",
     "titre": "Focaccia ligure",
-    "photo": "assets/photos/focaccia-ligure.webp",
+    "photo": "assets/photos/focaccia-ligure.svg",
     "portions": 8,
     "temps_prep": 30,
     "temps_cuisson": 20,
@@ -649,7 +649,7 @@
   {
     "id": "gnocchis-maison",
     "titre": "Gnocchis maison",
-    "photo": "assets/photos/gnocchis-maison.webp",
+    "photo": "assets/photos/gnocchis-maison.svg",
     "portions": 4,
     "temps_prep": 45,
     "temps_cuisson": 50,
@@ -692,7 +692,7 @@
   {
     "id": "orzetto",
     "titre": "Orzetto (risotto d'orge perlé)",
-    "photo": "assets/photos/orzetto.webp",
+    "photo": "assets/photos/orzetto.svg",
     "portions": 4,
     "temps_prep": 10,
     "temps_cuisson": 35,
@@ -749,7 +749,7 @@
   {
     "id": "pad-thai",
     "titre": "Pad Thaï",
-    "photo": "assets/photos/pad-thai.webp",
+    "photo": "assets/photos/pad-thai.svg",
     "portions": 4,
     "temps_prep": 30,
     "temps_cuisson": 10,
@@ -843,7 +843,7 @@
   {
     "id": "ramen-chashu",
     "titre": "Ramen chashu & ajitsuke tamago",
-    "photo": "assets/photos/ramen-chashu.webp",
+    "photo": "assets/photos/ramen-chashu.svg",
     "portions": 4,
     "temps_prep": 40,
     "temps_cuisson": 190,
@@ -950,7 +950,7 @@
   {
     "id": "curry",
     "titre": "Curry de patate douce et pois chiches",
-    "photo": "assets/photos/curry.webp",
+    "photo": "assets/photos/curry.svg",
     "portions": 4,
     "temps_prep": 20,
     "temps_cuisson": 35,
@@ -1054,7 +1054,7 @@
   {
     "id": "tortillas-mais",
     "titre": "Tortillas de maïs maison",
-    "photo": "assets/photos/tortillas-mais.webp",
+    "photo": "assets/photos/tortillas-mais.svg",
     "portions": 12,
     "temps_prep": 30,
     "temps_cuisson": 15,
@@ -1092,7 +1092,7 @@
   {
     "id": "tortillas-ble",
     "titre": "Tortillas de blé maison",
-    "photo": "assets/photos/tortillas-ble.webp",
+    "photo": "assets/photos/tortillas-ble.svg",
     "portions": 10,
     "temps_prep": 60,
     "temps_cuisson": 15,
@@ -1136,7 +1136,7 @@
   {
     "id": "tartes-fines",
     "titre": "Tartes fines aux oignons confits et moutarde",
-    "photo": "assets/photos/tartes-fines.webp",
+    "photo": "assets/photos/tartes-fines.svg",
     "portions": 4,
     "temps_prep": 40,
     "temps_cuisson": 22,
