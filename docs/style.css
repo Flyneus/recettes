@@ -56,6 +56,7 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 16px 48px; }
 .recette-tete { position: relative; padding-right: 56px; margin-bottom: 20px; }
 .recette-tete h1 { font-size: 2.2rem; }
 .fav-grand { top: 0; right: 0; border: 1px solid var(--ligne); background: #fff; }
+.astuce { margin: 14px 0 0; padding: 12px 16px; background: var(--creme); border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; font-size: 17px; }
 .colonnes { display: grid; gap: 32px; }
 h2 { font-size: 1.5rem; }
 .ingredients h2, .etapes-tete h2 { margin-bottom: 12px; }

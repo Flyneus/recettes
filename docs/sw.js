@@ -1,6 +1,6 @@
-"use strict";
-// Incrémenter VERSION pour forcer la mise à jour du cache après modification du site.
-const VERSION = "recettes-v1";
+﻿"use strict";
+// IncrÃ©menter VERSION pour forcer la mise Ã  jour du cache aprÃ¨s modification du site.
+const VERSION = "recettes-v2";
 const BASE = ["./", "index.html", "recette.html", "style.css", "common.js", "recettes.json"];
 
 self.addEventListener("install", e => {
@@ -14,7 +14,7 @@ self.addEventListener("activate", e => {
   );
 });
 
-// Réseau d'abord (contenu à jour), cache en secours hors-ligne.
+// RÃ©seau d'abord (contenu Ã  jour), cache en secours hors-ligne.
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;

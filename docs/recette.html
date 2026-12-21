@@ -80,6 +80,7 @@
             <h1>${echapper(r.titre)}</h1>
             <button id="fav" class="fav fav-grand" type="button" aria-label="Favori"></button>
             <p class="meta">Préparation ${formaterDuree(r.temps_prep)} · Cuisson ${formaterDuree(r.temps_cuisson)} · <span class="diff diff-${echapper(r.difficulte)}">${echapper(r.difficulte)}</span></p>
+            ${r.astuce ? `<p class="astuce">${echapper(r.astuce)}</p>` : ""}
           </header>
           <div class="colonnes">
             <section class="ingredients" aria-labelledby="h-ing">
