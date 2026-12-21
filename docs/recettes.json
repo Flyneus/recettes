@@ -1198,5 +1198,268 @@
       "Glisser les tartes, avec leur papier, sur la plaque chaude et cuire 18 à 25 minutes, jusqu'à coloration franche des bords.",
       "Terminer par un filet d'huile d'olive et des herbes fraîches."
     ]
+  },
+  {
+    "id": "cake-olives",
+    "titre": "Cake aux olives moelleux & parfumé",
+    "photo": "assets/photos/cake-olives.svg",
+    "portions": 8,
+    "temps_prep": 20,
+    "temps_cuisson": 50,
+    "difficulte": "facile",
+    "categories": [
+      "entrée",
+      "végétarien",
+      "salé",
+      "gâteau"
+    ],
+    "astuce": "Le secret : l'émulsion à l'huile d'olive et au vin blanc sec, le blanchiment des œufs et l'enrobage des olives dans la farine pour qu'elles ne tombent pas au fond. Moule à cake de 22–24 cm.",
+    "ingredients": [
+      {
+        "quantite": 3,
+        "unite": "",
+        "nom": "œufs entiers (température ambiante)"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de farine T45 ou T55"
+      },
+      {
+        "quantite": 11,
+        "unite": "g",
+        "nom": "de levure chimique (1 sachet)"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "de vin blanc sec (ou de lait entier)"
+      },
+      {
+        "quantite": 80,
+        "unite": "g",
+        "nom": "d'huile d'olive vierge extra fruitée"
+      },
+      {
+        "quantite": 120,
+        "unite": "g",
+        "nom": "de comté ou d'emmental râpé (ou dés de feta)"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "d'olives vertes dénoyautées (et/ou noires de Nyons), bien égouttées et essuyées"
+      },
+      {
+        "quantite": 1,
+        "unite": "pincée",
+        "nom": "de sel"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "poivre, herbes de Provence ou romarin frais ciselé"
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 180 °C (chaleur statique). Chemiser le moule de papier cuisson.",
+      "Couper les olives en deux ou en rondelles, les sécher soigneusement dans du papier absorbant, puis les rouler dans 1 cuillère à soupe de farine (prélevée sur les 150 g).",
+      "Dans un saladier, fouetter les œufs avec le sel et le poivre jusqu'à ce qu'ils moussent. Incorporer la farine et la levure tamisées en une fois.",
+      "Délayer progressivement avec le vin blanc sec et l'huile d'olive tiédis ensemble (environ 35 °C) pour obtenir une pâte lisse et brillante.",
+      "Incorporer à la maryse le fromage râpé, les herbes et les olives farinées.",
+      "Verser dans le moule, tracer un trait de couteau beurré au centre dans la longueur (pour une bosse nette et régulière) et enfourner 45 à 50 minutes. Vérifier avec la pointe d'un couteau. Laisser tiédir 10 minutes avant de démouler sur une grille."
+    ]
+  },
+  {
+    "id": "madeleines",
+    "titre": "Madeleines de boulanger à la bosse parfaite",
+    "photo": "assets/photos/madeleines.svg",
+    "portions": 18,
+    "temps_prep": 25,
+    "temps_cuisson": 10,
+    "difficulte": "moyen",
+    "categories": [
+      "dessert",
+      "végétarien",
+      "pâtisserie",
+      "goûter"
+    ],
+    "astuce": "Le secret : le repos impératif au grand froid (minimum 4 h, idéalement une nuit) et le choc thermique à l'enfournement. Environ 18 à 20 madeleines.",
+    "ingredients": [
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "d'œufs entiers (3 œufs moyens)"
+      },
+      {
+        "quantite": 130,
+        "unite": "g",
+        "nom": "de sucre en poudre"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "de miel d'acacia ou de fleurs"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de farine T45"
+      },
+      {
+        "quantite": 6,
+        "unite": "g",
+        "nom": "de levure chimique"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de beurre doux fondu et refroidi (ou beurre noisette)"
+      },
+      {
+        "quantite": 1,
+        "unite": "pincée",
+        "nom": "de fleur de sel"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "citron non traité (zeste finement râpé), ou 1 c. à café de vanille liquide"
+      }
+    ],
+    "etapes": [
+      "Fouetter les œufs, le sucre et le miel pendant 2 minutes pour bien dissoudre le sucre (inutile de trop blanchir).",
+      "Incorporer la farine, la levure et le sel tamisés, puis le zeste de citron.",
+      "Ajouter le beurre fondu refroidi et mélanger juste pour lisser la pâte.",
+      "Filmer la pâte au contact et la placer au réfrigérateur au moins 4 heures (une nuit entière donne une bosse spectaculaire).",
+      "Beurrer et fariner soigneusement le moule à madeleines, puis placer le moule vide 15 minutes au réfrigérateur.",
+      "Préchauffer le four à 230 °C (chaleur statique).",
+      "Pocher ou déposer une noix de pâte bien froide dans chaque empreinte (remplies aux 3/4, sans étaler).",
+      "Enfourner 3 minutes à 230 °C, puis baisser immédiatement le four à 180 °C (sans ouvrir la porte !) et poursuivre la cuisson 6 à 7 minutes. La bosse se forme instantanément grâce au choc thermique. Démouler aussitôt sur une grille."
+    ]
+  },
+  {
+    "id": "quatre-quarts-breton",
+    "titre": "Quatre-quarts breton authentique",
+    "photo": "assets/photos/quatre-quarts-breton.svg",
+    "portions": 8,
+    "temps_prep": 25,
+    "temps_cuisson": 50,
+    "difficulte": "moyen",
+    "categories": [
+      "dessert",
+      "végétarien",
+      "gâteau",
+      "goûter"
+    ],
+    "astuce": "Le secret : l'exacte égalité de poids à partir des œufs pesés, et des blancs montés en neige ferme pour une texture à la fois dense, fondante et aérienne. Pour 4 œufs moyens (environ 220 g sans coquille) : pesez les œufs (poids P) et adaptez les 3 autres quantités à ce poids. Moule à cake de 22–24 cm.",
+    "ingredients": [
+      {
+        "quantite": 4,
+        "unite": "",
+        "nom": "œufs entiers (blancs et jaunes séparés)"
+      },
+      {
+        "quantite": 220,
+        "unite": "g",
+        "nom": "de beurre demi-sel breton, très mou (pommade)"
+      },
+      {
+        "quantite": 220,
+        "unite": "g",
+        "nom": "de sucre en poudre"
+      },
+      {
+        "quantite": 220,
+        "unite": "g",
+        "nom": "de farine T45 ou T55"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "c. à café",
+        "nom": "de levure chimique (optionnelle, pour une mie plus régulière)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "en option : 1 c. à soupe de rhum ambré ou les graines d'une demi-gousse de vanille"
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 175 °C (chaleur statique). Beurrer et fariner un moule à cake de 22–24 cm.",
+      "Travailler le beurre pommade à la spatule jusqu'à ce qu'il soit crémeux. Ajouter le sucre et fouetter vivement 3 minutes, jusqu'à blanchiment.",
+      "Incorporer les jaunes d'œufs un par un en fouettant bien entre chaque ajout, puis la farine tamisée (et la levure).",
+      "Dans un autre bol, monter les blancs d'œufs en neige ferme (bec d'oiseau).",
+      "Détendre la pâte en incorporant un tiers des blancs vivement à la maryse, puis ajouter le reste délicatement en soulevant la masse pour ne pas casser les bulles d'air.",
+      "Verser dans le moule, lisser le dessus et enfourner 45 à 50 minutes. Vérifier la cuisson au couteau, puis démouler tiède sur une grille."
+    ]
+  },
+  {
+    "id": "brioche-boulangere",
+    "titre": "Brioche boulangère filante au beurre",
+    "photo": "assets/photos/brioche-boulangere.svg",
+    "portions": 8,
+    "temps_prep": 60,
+    "temps_cuisson": 30,
+    "difficulte": "difficile",
+    "categories": [
+      "dessert",
+      "végétarien",
+      "pain",
+      "pâtisserie"
+    ],
+    "astuce": "Le secret : un pétrissage long pour développer le réseau de gluten (test du voile) et un pointage retardé au froid (12 h) qui fige le beurre et facilite le façonnage. Pour 2 petites brioches ou 1 grande tresse. Prévoir une nuit de repos au frais.",
+    "ingredients": [
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "de farine de gruau T45 (riche en protéines, indispensable pour la mie filante)"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de sel fin"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "de sucre en poudre"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "de levure fraîche de boulanger (ou 8 g de levure sèche)"
+      },
+      {
+        "quantite": 300,
+        "unite": "g",
+        "nom": "d'œufs entiers sortis du frigo (environ 6 œufs moyens)"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "de beurre doux froid, coupé en dés"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "en option : 1 c. à soupe d'eau de fleur d'oranger ou de rhum"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "jaune d'œuf + 1 c. à soupe de lait (dorure)"
+      }
+    ],
+    "etapes": [
+      "Dans la cuve du robot (crochet), placer le sel et le sucre d'un côté, la levure émiettée de l'autre (ne jamais les mettre en contact direct), puis la farine.",
+      "Ajouter les œufs froids et pétrir à vitesse lente 4 minutes, puis à vitesse moyenne 10 à 12 minutes, jusqu'à ce que la pâte se décolle complètement des parois et claque contre le bol.",
+      "Ajouter le beurre froid en 3 ou 4 fois, en attendant l'incorporation complète avant chaque ajout. Pétrir encore 8 à 10 minutes jusqu'au test du voile (en étirant un bout de pâte entre les doigts, il doit devenir translucide sans se déchirer).",
+      "Former une boule, couvrir au contact et laisser pousser 1 heure à température ambiante.",
+      "Dégazer la pâte (l'écraser avec la main pour chasser le gaz), filmer et placer au réfrigérateur au moins 4 heures (l'idéal est une nuit entière à 4 °C).",
+      "Le lendemain, façonner la pâte bien froide (en boules pour une brioche Nanterre, ou en 3 brins pour une tresse) et déposer dans des moules beurrés.",
+      "Apprêt : laisser lever 1 h 30 à 2 h à température ambiante (25–28 °C maximum, jamais plus chaud sinon le beurre fond), jusqu'au doublement du volume.",
+      "Préchauffer le four à 175 °C. Dorer délicatement au pinceau (sans appuyer), saupoudrer éventuellement de sucre perlé et enfourner 25 à 30 minutes (15 minutes pour des briochettes individuelles). Démouler tiède sur une grille."
+    ]
   }
 ]

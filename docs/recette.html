@@ -10,7 +10,10 @@
 <body class="page-recette">
   <nav class="barre">
     <a href="index.html" class="retour">← Recettes</a>
-    <button id="wake" class="wake" type="button" hidden aria-live="polite"><span class="point"></span><span id="wake-texte">Écran actif</span></button>
+    <div class="barre-droite">
+      <a id="modifier" class="retour" href="edition.html">Modifier</a>
+      <button id="wake" class="wake" type="button" hidden aria-live="polite"><span class="point"></span><span id="wake-texte">Écran actif</span></button>
+    </div>
   </nav>
   <main id="contenu"><p class="vide">Chargement…</p></main>
   <script src="common.js"></script>
@@ -63,6 +66,7 @@
       const r = recettes.find(x => x.id === id);
       if (!r) { contenu.innerHTML = '<p class="vide">Recette introuvable. <a href="index.html">Retour à la liste</a></p>'; return; }
       document.title = r.titre + " – Recettes familiales";
+      document.getElementById("modifier").href = "edition.html#" + encodeURIComponent(r.id);
 
       const cleP = "portions:" + r.id, cleE = "etapes:" + r.id;
       let portions = store.get(cleP, r.portions);

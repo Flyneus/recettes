@@ -8,14 +8,61 @@ const store = {
     } catch (e) { return fallback; }
   },
   set(key, value) {
-    try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* stockage indisponible */ }
+    try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch (e) { return false; }
   }
 };
 
-async function chargerRecettes() {
+/* ---- Recettes : fichier du dépôt + modifications faites sur cet appareil ---- */
+async function chargerBase() {
   const r = await fetch("recettes.json");
   if (!r.ok) throw new Error("Impossible de charger recettes.json");
   return r.json();
+}
+
+function lirePerso() {
+  const p = store.get("perso", null) || {};
+  return { modifs: p.modifs || {}, supprimees: p.supprimees || [] };
+}
+function ecrirePerso(p) { return store.set("perso", p); }
+
+async function chargerRecettes() {
+  const base = await chargerBase();
+  const p = lirePerso();
+  const ids = new Set(base.map(r => r.id));
+  const fusion = base.filter(r => !p.supprimees.includes(r.id)).map(r => p.modifs[r.id] || r);
+  Object.values(p.modifs).forEach(r => { if (!ids.has(r.id)) fusion.push(r); });
+  return fusion;
+}
+
+// Prépare l'export : recettes.json + photos ajoutées sur l'appareil (data URL -> fichiers).
+async function construireExport() {
+  const liste = await chargerRecettes();
+  const photos = [];
+  const sortie = liste.map(r => {
+    if (r.photo && r.photo.startsWith("data:")) {
+      const nom = r.id + (r.photo.startsWith("data:image/webp") ? ".webp" : ".jpg");
+      photos.push({ nom, dataUrl: r.photo });
+      return { ...r, photo: "assets/photos/" + nom };
+    }
+    return r;
+  });
+  return { json: JSON.stringify(sortie, null, 2) + "\n", photos, total: sortie.length };
+}
+
+async function telecharger(nom, contenu) {
+  const blob = typeof contenu === "string" && contenu.startsWith("data:")
+    ? await (await fetch(contenu)).blob()
+    : new Blob([contenu], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = nom;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+
+function slug(s) {
+  return sansAccents(s).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "recette";
 }
 
 function echapper(s) {

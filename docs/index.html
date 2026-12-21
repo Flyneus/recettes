@@ -9,7 +9,13 @@
 </head>
 <body>
   <header class="entete">
-    <h1>Recettes familiales</h1>
+    <div class="titre-ligne">
+      <h1>Recettes familiales</h1>
+      <div class="actions">
+        <a class="bouton" href="edition.html#nouvelle">＋ Nouvelle recette</a>
+        <button id="btn-export" class="bouton sec" type="button">Exporter</button>
+      </div>
+    </div>
     <input id="recherche" type="search" placeholder="Rechercher un plat ou un ingrédient…" aria-label="Rechercher" autocomplete="off">
     <div id="types" class="types" role="group" aria-label="Type de plat"></div>
     <div id="tags" class="filtres" role="group" aria-label="Thèmes"></div>
@@ -18,6 +24,23 @@
     <p id="compte" class="compte" aria-live="polite"></p>
     <div id="grille" class="grille"></div>
   </main>
+  <dialog id="dlg-export">
+    <h2>Exporter mes modifications</h2>
+    <p id="export-resume"></p>
+    <ol class="aide-export">
+      <li>Téléchargez <strong>recettes.json</strong> et, s'il y en a, les photos.</li>
+      <li>Dans le dépôt GitHub, remplacez <code>docs/recettes.json</code> et ajoutez les photos dans <code>docs/assets/photos/</code>.</li>
+      <li>Une fois publié, réinitialisez les modifications de cet appareil.</li>
+    </ol>
+    <div class="barre-actions">
+      <button id="dl-json" class="bouton" type="button">Télécharger recettes.json</button>
+      <button id="dl-photos" class="bouton sec" type="button" hidden></button>
+    </div>
+    <div class="danger">
+      <button id="reinit" class="lien rouge" type="button">Réinitialiser les modifications de cet appareil</button>
+    </div>
+    <form method="dialog"><button class="bouton sec" style="margin-top:12px">Fermer</button></form>
+  </dialog>
   <script src="common.js"></script>
   <script>
     let recettes = [];
@@ -67,6 +90,7 @@
     function dessiner() {
       const q = sansAccents(champ.value.trim());
       const fav = favoris();
+      const perso = lirePerso();
       const liste = recettes.filter(r => correspond(r, typeActif, tagActif, q, fav));
       document.getElementById("compte").textContent = liste.length + (liste.length > 1 ? " recettes" : " recette");
       grille.innerHTML = liste.length ? liste.map(r => `
@@ -77,7 +101,7 @@
             </div>
             <div class="carte-corps">
               <h2>${echapper(r.titre)}</h2>
-              <p class="meta">${formaterDuree(tempsTotal(r))} · <span class="diff diff-${echapper(r.difficulte)}">${echapper(r.difficulte)}</span></p>
+              <p class="meta">${formaterDuree(tempsTotal(r))} · <span class="diff diff-${echapper(r.difficulte)}">${echapper(r.difficulte)}</span>${perso.modifs[r.id] ? ' <span class="badge">modifiée</span>' : ""}</p>
             </div>
           </a>
           <button class="fav" data-id="${echapper(r.id)}" aria-pressed="${fav.has(r.id)}" aria-label="Favori">${fav.has(r.id) ? "★" : "☆"}</button>
@@ -108,6 +132,43 @@
       rafraichir();
     });
     champ.addEventListener("input", rafraichir);
+
+    /* ---- export des modifications faites sur cet appareil ---- */
+    const dlg = document.getElementById("dlg-export");
+    let exportCourant = null;
+    function nbModifs() { const p = lirePerso(); return Object.keys(p.modifs).length + p.supprimees.length; }
+    function majBoutonExport() {
+      const n = nbModifs();
+      document.getElementById("btn-export").textContent = n ? "Exporter (" + n + ")" : "Exporter";
+    }
+    document.getElementById("btn-export").addEventListener("click", async () => {
+      exportCourant = await construireExport();
+      const p = lirePerso();
+      const parts = [];
+      const nm = Object.keys(p.modifs).length;
+      if (nm) parts.push(nm + (nm > 1 ? " recettes ajoutées ou modifiées" : " recette ajoutée ou modifiée"));
+      if (p.supprimees.length) parts.push(p.supprimees.length + (p.supprimees.length > 1 ? " supprimées" : " supprimée"));
+      document.getElementById("export-resume").textContent =
+        (parts.length ? "Sur cet appareil : " + parts.join(", ") + "." : "Aucune modification locale : le fichier correspond au site actuel.") +
+        " Le fichier contiendra " + exportCourant.total + " recettes.";
+      const bp = document.getElementById("dl-photos");
+      bp.hidden = !exportCourant.photos.length;
+      bp.textContent = "Télécharger les photos (" + exportCourant.photos.length + ")";
+      dlg.showModal();
+    });
+    document.getElementById("dl-json").addEventListener("click", () => telecharger("recettes.json", exportCourant.json));
+    document.getElementById("dl-photos").addEventListener("click", async () => {
+      for (const ph of exportCourant.photos) { await telecharger(ph.nom, ph.dataUrl); await new Promise(r => setTimeout(r, 400)); }
+    });
+    document.getElementById("reinit").addEventListener("click", async () => {
+      if (!confirm("Effacer toutes les modifications de cet appareil ? À faire seulement après avoir publié l'export (ou pour abandonner vos changements).")) return;
+      localStorage.removeItem("perso");
+      dlg.close();
+      recettes = await chargerRecettes();
+      majBoutonExport();
+      rafraichir();
+    });
+    majBoutonExport();
 
     chargerRecettes().then(d => {
       recettes = d;
