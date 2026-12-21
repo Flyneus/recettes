@@ -2463,5 +2463,121 @@
       "Cuisson douce : verser dans le moule, parsemer des cerneaux de noix réservés. Enfourner 38 à 45 minutes à 180 °C : la pointe d'un couteau doit ressortir tout juste sèche (légère humidité sur la lame, pas de pâte liquide).",
       "Astuce anti-séchage : à la sortie du four, attendre 10 minutes, démouler sur une grille et filmer encore tiède (ou envelopper dans un torchon propre) si on le mange plus tard : la vapeur piégée garantit un moelleux incroyable le lendemain."
     ]
+  },
+  {
+    "id": "pot-au-feu",
+    "titre": "Pot-au-feu de grand chef",
+    "photo": "assets/photos/pot-au-feu.svg",
+    "portions": 6,
+    "temps_prep": 60,
+    "temps_cuisson": 210,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "viande",
+      "mijoté"
+    ],
+    "astuce": "Bouillon limpide et viandes fondantes : le trio de viandes (maigre, gélatineux, persillé), le départ à l'eau froide et un bouillon qui frémit à peine. Si vous avez le temps, préparez-le la veille : laissez refroidir, mettez au frais toute la nuit, retirez la fine croûte de gras figée (en gardant un peu de gras pour le goût), puis réchauffez tout doucement viandes et légumes dans le bouillon. Le résultat est encore plus net et plus profond.",
+    "ingredients": [
+      {
+        "quantite": 600,
+        "unite": "g",
+        "nom": "de paleron ou de macreuse (viande fibreuse qui s'effiloche, ultra-goûteuse)"
+      },
+      {
+        "quantite": 600,
+        "unite": "g",
+        "nom": "de gîte à la noix ou de plat-de-côtes (pour le gras noble et l'os)"
+      },
+      {
+        "quantite": 600,
+        "unite": "g",
+        "nom": "de queue de bœuf ou de jarret avec os (pour le collagène qui donne du corps au bouillon)"
+      },
+      {
+        "quantite": 5,
+        "unite": "",
+        "nom": "tronçons d'os à moelle de 4–5 cm, bien frottés au gros sel sur les coupes"
+      },
+      {
+        "quantite": 5,
+        "unite": "",
+        "nom": "carottes moyennes"
+      },
+      {
+        "quantite": 4,
+        "unite": "",
+        "nom": "navets boule d'or ou violets"
+      },
+      {
+        "quantite": 4,
+        "unite": "",
+        "nom": "poireaux, ficelés en bottes"
+      },
+      {
+        "quantite": 2,
+        "unite": "branches",
+        "nom": "de céleri"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "",
+        "nom": "chou vert frisé, blanchi 3 min à part et ficelé en quartiers"
+      },
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "de pommes de terre à chair ferme (Charlotte ou Roseval), cuites à part"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "gros oignons jaunes (dont 1 brûlé et 1 piqué de 3 clous de girofle)"
+      },
+      {
+        "quantite": 1,
+        "unite": "tête",
+        "nom": "d'ail entière, coupée en deux dans la largeur"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "bouquet garni généreux (thym, laurier, tiges de persil plat, vert de poireau)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à café",
+        "nom": "de grains de poivre noir (dans une gaze ou une boule à thé)"
+      },
+      {
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "nom": "de gros sel gris de mer (Guérande)"
+      },
+      {
+        "quantite": 4.25,
+        "unite": "L",
+        "nom": "d'eau froide"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "pour le service : fleur de sel, cornichons extra-fins, moutarde forte de Dijon, raifort râpé (ou sauce gribiche, ou vinaigrette aux échalotes), pain grillé frotté à l'ail"
+      }
+    ],
+    "etapes": [
+      "Os à moelle (la veille ou 2 h avant) : plonger les os dans de l'eau froide très salée pendant 1 à 2 heures pour les dégorger et obtenir une moelle bien blanche et nette. Les égoutter.",
+      "Oignon brûlé (la signature ambrée) : couper un oignon en deux sans l'éplucher. Poser les faces coupées à sec dans une poêle en fonte, ou sur une plaque brûlante, jusqu'à ce qu'elles soient noires comme du charbon. C'est ce qui donne la couleur dorée et la note torréfiée du bouillon, sans amertume.",
+      "Départ à l'eau froide (la règle d'or) : placer les trois viandes (sans les os à moelle) dans une grande marmite et couvrir largement d'eau froide (environ 4 à 4,5 litres).",
+      "Porter très lentement à frémissement, sur 20 à 30 minutes. Dès qu'une écume grise remonte à la surface, écumer soigneusement à l'écumoire jusqu'à ce que le liquide soit parfaitement clair.",
+      "Infusion aromatique : ajouter le gros sel, l'oignon brûlé, l'oignon piqué de girofle, la tête d'ail, le bouquet garni et les grains de poivre.",
+      "Mijotage : baisser le feu au strict minimum, le bouillon doit à peine frémir (petites bulles rares, jamais de gros bouillons qui durcissent la viande et troublent le bouillon). Laisser cuire 2 h 30 à 3 h à découvert, ou couvercle très légèrement entrebâillé.",
+      "45 minutes avant la fin : plonger les carottes, les navets et le céleri.",
+      "25 minutes avant la fin : ajouter les bottes de poireaux et les quartiers de chou blanchis.",
+      "En parallèle : prélever 2 à 3 louches de bouillon dans une petite casserole et y cuire les pommes de terre à part (elles absorberont le goût du bœuf sans libérer leur amidon dans la marmite).",
+      "Os à moelle : 12 à 15 minutes avant de servir, déposer délicatement les os dans le bouillon frémissant. Ils doivent être chauds et tremblotants au centre, sans fondre dans l'eau.",
+      "Dressage : retirer délicatement les viandes, les légumes et les os. Filtrer le bouillon au chinois étamine (ou dans une passoire fine garnie d'un linge) et rectifier l'assaisonnement.",
+      "Service en deux temps : servir d'abord le bouillon brûlant en assiette creuse ou en bol, avec une tranche de pain grillé frottée à l'ail et un peu de moelle écrasée à la fleur de sel. Présenter ensuite le grand plat chaud avec les viandes tranchées épais, les légumes bien alignés et lustrés d'une louche de bouillon, accompagnés de fleur de sel, de cornichons, de moutarde et de raifort."
+    ]
   }
 ]

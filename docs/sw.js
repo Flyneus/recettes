@@ -1,7 +1,7 @@
 ﻿"use strict";
 // Incrémenter VERSION pour forcer la mise à jour du cache après modification du site.
-const VERSION = "recettes-v8";
-const BASE = ["./", "index.html", "recette.html", "edition.html", "icon.svg", "style.css", "common.js", "recettes.json"];
+const VERSION = "recettes-v9";
+const BASE = ["./", "index.html", "recette.html", "edition.html", "icon.svg", "icon-192.png", "icon-512.png", "manifest.webmanifest", "style.css", "common.js", "recettes.json"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(BASE)).then(() => self.skipWaiting()));
