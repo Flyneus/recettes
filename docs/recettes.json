@@ -2651,5 +2651,823 @@
       "Dresser : à la poche à douille ou avec deux cuillères, former des petits tas de la taille d'une noix, bien espacés sur les plaques, puis parsemer avec les {40 g} de comté râpé restants.",
       "Cuire 25 minutes à 200 °C sans ouvrir la porte du four pendant les 20 premières minutes. (Pour cuire les deux plaques en même temps, passer en chaleur tournante à 180–190 °C.)"
     ]
+  },
+  {
+    "id": "butter-chicken",
+    "titre": "Butter chicken (murgh makhani)",
+    "photo": "assets/photos/butter-chicken.svg",
+    "portions": 4,
+    "temps_prep": 20,
+    "temps_cuisson": 35,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "viande",
+      "indien",
+      "curry"
+    ],
+    "astuce": "Doux, beurré et velouté, idéal avec du riz basmati ou des naans. Prévoir 1 h de marinade (ou toute la nuit). Pas de ghee ? Beurre doux, ou moitié beurre, moitié huile neutre. Feuilles de fenugrec séchées (kasuri methi) introuvables ? Une petite pincée de graines de fenugrec ou de céleri séché (facultatif).",
+    "ingredients": [
+      {
+        "quantite": 750,
+        "unite": "g",
+        "nom": "de blancs ou de hauts de cuisse de poulet"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de yaourt grec"
+      },
+      {
+        "quantite": 25,
+        "unite": "g",
+        "nom": "d'ail râpé"
+      },
+      {
+        "quantite": 25,
+        "unite": "g",
+        "nom": "de gingembre frais râpé"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de garam masala"
+      },
+      {
+        "quantite": 16,
+        "unite": "g",
+        "nom": "de paprika doux"
+      },
+      {
+        "quantite": 4,
+        "unite": "g",
+        "nom": "de curcuma"
+      },
+      {
+        "quantite": 8,
+        "unite": "g",
+        "nom": "de sel"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de jus de citron"
+      },
+      {
+        "quantite": 90,
+        "unite": "g",
+        "nom": "de beurre (ou de ghee)"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "d'oignons émincés"
+      },
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "de pulpe de tomates (ou de tomates concassées)"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "de noix de cajou crues"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de sucre"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de crème liquide entière"
+      },
+      {
+        "quantite": 2,
+        "unite": "g",
+        "nom": "de feuilles de fenugrec séchées (facultatif)"
+      }
+    ],
+    "etapes": [
+      "Mariner : couper {750 g} de poulet en cubes. Mélanger avec {150 g} de yaourt grec, {15 g} d'ail râpé, {15 g} de gingembre râpé, {10 g} de garam masala, {8 g} de paprika doux, {4 g} de curcuma, {4 g} de sel et {15 g} de jus de citron. Couvrir et laisser mariner 1 h au frais (ou toute la nuit).",
+      "Saisir le poulet : faire fondre {20 g} de beurre dans une grande poêle chaude et saisir le poulet mariné 6 à 8 minutes, jusqu'à ce qu'il soit bien doré. Réserver.",
+      "Sauce : dans la même poêle, faire fondre {40 g} de beurre (ou de ghee). Ajouter {150 g} d'oignons émincés et faire revenir 5 minutes. Ajouter {10 g} d'ail et {10 g} de gingembre râpés, puis {500 g} de pulpe de tomates, {60 g} de noix de cajou, {8 g} de paprika doux, {5 g} de garam masala, {5 g} de sucre et {4 g} de sel. Laisser mijoter 15 minutes à feu doux.",
+      "Mixer la sauce au mixeur plongeant jusqu'à obtenir un velouté lisse.",
+      "Finir : remettre dans la poêle avec le poulet, {150 g} de crème liquide, {30 g} de beurre froid et, si vous en avez, {2 g} de feuilles de fenugrec frottées entre les mains. Mijoter encore 5 minutes à feu très doux."
+    ]
+  },
+  {
+    "id": "tikka-masala",
+    "titre": "Poulet tikka masala",
+    "photo": "assets/photos/tikka-masala.svg",
+    "portions": 4,
+    "temps_prep": 25,
+    "temps_cuisson": 45,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "viande",
+      "indien",
+      "curry"
+    ],
+    "astuce": "Plus épicé que le butter chicken, et marqué par la tomate et le poulet grillé. Prévoir au moins 1 h de marinade. Le piment Kashmiri peut se remplacer par du paprika doux et une pointe de Cayenne.",
+    "ingredients": [
+      {
+        "quantite": 750,
+        "unite": "g",
+        "nom": "de poulet en cubes"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de yaourt nature"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de gingembre râpé"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "d'ail râpé"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de cumin moulu"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de coriandre moulue"
+      },
+      {
+        "quantite": 13,
+        "unite": "g",
+        "nom": "de paprika"
+      },
+      {
+        "quantite": 2,
+        "unite": "g",
+        "nom": "de piment de Cayenne (facultatif)"
+      },
+      {
+        "quantite": 9,
+        "unite": "g",
+        "nom": "de sel"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "d'huile neutre"
+      },
+      {
+        "quantite": 200,
+        "unite": "g",
+        "nom": "d'oignons hachés"
+      },
+      {
+        "quantite": 8,
+        "unite": "g",
+        "nom": "de garam masala"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de curcuma"
+      },
+      {
+        "quantite": 40,
+        "unite": "g",
+        "nom": "de concentré de tomates"
+      },
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "de tomates concassées"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "d'eau"
+      },
+      {
+        "quantite": 120,
+        "unite": "g",
+        "nom": "de crème liquide entière"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de coriandre fraîche"
+      }
+    ],
+    "etapes": [
+      "Mariner : mélanger {750 g} de poulet en cubes avec {150 g} de yaourt nature, {15 g} de gingembre râpé, {15 g} d'ail râpé, {10 g} de cumin, {10 g} de coriandre moulue, {8 g} de paprika, {2 g} de piment de Cayenne (facultatif) et {4 g} de sel. Laisser mariner au moins 1 h.",
+      "Griller : disposer le poulet sur une plaque et cuire 12 à 15 minutes sous le gril du four (ou à 220 °C), jusqu'à ce que les bords commencent à brunir.",
+      "Sauce : chauffer {30 g} d'huile neutre dans une sauteuse. Faire revenir {200 g} d'oignons hachés 8 minutes, jusqu'à coloration. Ajouter {15 g} d'ail, {15 g} de gingembre, {8 g} de garam masala, {5 g} de curcuma, {5 g} de cumin, {5 g} de paprika et {40 g} de concentré de tomates. Mélanger 2 minutes.",
+      "Mijoter : verser {500 g} de tomates concassées et {100 g} d'eau. Laisser mijoter 15 minutes.",
+      "Ajouter {120 g} de crème liquide, le poulet grillé et {5 g} de sel. Poursuivre la cuisson 8 minutes et parsemer de {15 g} de coriandre fraîche ciselée."
+    ]
+  },
+  {
+    "id": "poulet-korma",
+    "titre": "Poulet korma",
+    "photo": "assets/photos/poulet-korma.svg",
+    "portions": 4,
+    "temps_prep": 20,
+    "temps_cuisson": 40,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "viande",
+      "indien",
+      "curry"
+    ],
+    "astuce": "Très doux, crémeux et délicatement parfumé aux fruits secs. Pas de ghee ? Beurre doux, ou moitié beurre, moitié huile neutre.",
+    "ingredients": [
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "de poudre d'amandes (ou de noix de cajou trempées 15 min)"
+      },
+      {
+        "quantite": 210,
+        "unite": "g",
+        "nom": "d'eau"
+      },
+      {
+        "quantite": 40,
+        "unite": "g",
+        "nom": "de beurre (ou de ghee)"
+      },
+      {
+        "quantite": 4,
+        "unite": "",
+        "nom": "gousses de cardamome"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "bâton de cannelle"
+      },
+      {
+        "quantite": 3,
+        "unite": "",
+        "nom": "clous de girofle"
+      },
+      {
+        "quantite": 200,
+        "unite": "g",
+        "nom": "d'oignons finement émincés"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "d'ail râpé"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de gingembre râpé"
+      },
+      {
+        "quantite": 8,
+        "unite": "g",
+        "nom": "de coriandre moulue"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de cumin moulu"
+      },
+      {
+        "quantite": 3,
+        "unite": "g",
+        "nom": "de curcuma"
+      },
+      {
+        "quantite": 750,
+        "unite": "g",
+        "nom": "de poulet en cubes"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de yaourt grec"
+      },
+      {
+        "quantite": 6,
+        "unite": "g",
+        "nom": "de sel"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "de crème liquide"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de garam masala"
+      }
+    ],
+    "etapes": [
+      "Pâte d'amandes : mixer {60 g} de poudre d'amandes (ou de noix de cajou trempées) avec {60 g} d'eau jusqu'à obtenir une crème lisse.",
+      "Aromates : dans une cocotte, faire fondre {40 g} de beurre (ou de ghee). Ajouter {4} gousses de cardamome écrasées, {1} bâton de cannelle et {3} clous de girofle. Laisser infuser 1 minute, puis ajouter {200 g} d'oignons et les faire fondre 10 minutes sans trop colorer.",
+      "Saisir : ajouter {15 g} d'ail et {15 g} de gingembre râpés, {8 g} de coriandre moulue, {5 g} de cumin, {3 g} de curcuma, puis {750 g} de poulet en cubes. Saisir 5 minutes.",
+      "Hors du feu (pour que le yaourt ne tranche pas), verser {150 g} de yaourt grec battu, puis la pâte d'amandes et {150 g} d'eau. Saler avec {6 g} de sel et laisser mijoter à couvert 20 minutes à feu très doux.",
+      "Terminer avec {100 g} de crème liquide et {5 g} de garam masala."
+    ]
+  },
+  {
+    "id": "poulet-tandoori",
+    "titre": "Poulet tandoori",
+    "photo": "assets/photos/poulet-tandoori.svg",
+    "portions": 5,
+    "temps_prep": 20,
+    "temps_cuisson": 35,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "viande",
+      "indien"
+    ],
+    "astuce": "À servir avec un raïta (yaourt, concombre, menthe) et du citron. Prévoir 4 h de marinade au minimum, idéalement 24 h. Le piment Kashmiri peut se remplacer par du paprika doux et une pointe de Cayenne.",
+    "ingredients": [
+      {
+        "quantite": 5,
+        "unite": "",
+        "nom": "cuisses de poulet entières, peau retirée (1 à 1,2 kg)"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de jus de citron"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de sel"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de paprika doux"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "de yaourt grec"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "d'ail râpé"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "de gingembre râpé"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de mélange tandoori (ou 6 g de cumin, 6 g de coriandre et 3 g de curcuma)"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de paprika fumé"
+      },
+      {
+        "quantite": 2,
+        "unite": "g",
+        "nom": "de piment doux"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "d'huile neutre"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de beurre fondu"
+      }
+    ],
+    "etapes": [
+      "Préparer : inciser légèrement {5} cuisses de poulet, peau retirée, jusqu'à l'os pour que la marinade pénètre.",
+      "Première marinade : frotter le poulet avec {30 g} de jus de citron, {5 g} de sel et {5 g} de paprika doux. Laisser reposer 20 minutes.",
+      "Deuxième marinade : mélanger {250 g} de yaourt grec, {20 g} d'ail râpé, {20 g} de gingembre râpé, {15 g} de mélange tandoori, {10 g} de paprika fumé (pour la couleur et le goût grillé), {2 g} de piment doux et {20 g} d'huile neutre. Enrober les cuisses et laisser mariner 4 h minimum (idéalement 24 h) au réfrigérateur.",
+      "Préchauffer le four à 220 °C. Disposer les cuisses sur une grille au-dessus d'une plaque contenant un fond d'eau (pour éviter la fumée).",
+      "Cuire 30 à 35 minutes en badigeonnant à mi-cuisson avec {30 g} de beurre fondu."
+    ]
+  },
+  {
+    "id": "samoussas-legumes",
+    "titre": "Samoussas aux légumes",
+    "photo": "assets/photos/samoussas-legumes.svg",
+    "portions": 5,
+    "temps_prep": 45,
+    "temps_cuisson": 35,
+    "difficulte": "moyen",
+    "categories": [
+      "entrée",
+      "végétarien",
+      "indien",
+      "apéritif"
+    ],
+    "astuce": "Croustillants, parfaits en entrée ou à l'apéritif. Environ 20 pièces. La feuille de brick remplace très bien la pâte traditionnelle.",
+    "ingredients": [
+      {
+        "quantite": 400,
+        "unite": "g",
+        "nom": "de pommes de terre"
+      },
+      {
+        "quantite": 120,
+        "unite": "g",
+        "nom": "de petits pois (surgelés ou frais)"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "d'huile neutre (plus un peu pour badigeonner)"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de graines de cumin"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "d'oignons finement hachés"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de gingembre râpé"
+      },
+      {
+        "quantite": 8,
+        "unite": "g",
+        "nom": "de garam masala"
+      },
+      {
+        "quantite": 4,
+        "unite": "g",
+        "nom": "de curcuma"
+      },
+      {
+        "quantite": 4,
+        "unite": "g",
+        "nom": "de coriandre moulue"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de sel"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de jus de citron"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de coriandre fraîche"
+      },
+      {
+        "quantite": 10,
+        "unite": "",
+        "nom": "feuilles de brick"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de farine"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "d'eau"
+      }
+    ],
+    "etapes": [
+      "Légumes : couper {400 g} de pommes de terre en petits dés, les cuire 12 minutes à l'eau bouillante salée, égoutter et écraser grossièrement à la fourchette. Cuire {120 g} de petits pois 5 minutes à l'eau bouillante et égoutter.",
+      "Farce : chauffer {30 g} d'huile neutre dans une poêle. Ajouter {5 g} de graines de cumin et les laisser crépiter 30 secondes.",
+      "Ajouter {100 g} d'oignons, {10 g} de gingembre, {8 g} de garam masala, {4 g} de curcuma, {4 g} de coriandre moulue, {5 g} de sel et {15 g} de jus de citron. Ajouter les pommes de terre, les petits pois et {15 g} de coriandre fraîche. Mélanger 3 minutes et laisser refroidir complètement.",
+      "Façonner : couper {10} feuilles de brick en deux. Rabattre le bord arrondi vers le bord droit pour former une bande, déposer environ 30 g de farce à une extrémité et plier en triangle jusqu'au bout. Sceller avec un mélange de {15 g} de farine et {20 g} d'eau.",
+      "Cuire : badigeonner légèrement chaque samoussa d'huile et cuire au four à 200 °C pendant 15 à 18 minutes, en les retournant à mi-cuisson, jusqu'à ce qu'ils soient dorés et croustillants."
+    ]
+  },
+  {
+    "id": "palak-paneer",
+    "titre": "Palak paneer",
+    "photo": "assets/photos/palak-paneer.svg",
+    "portions": 4,
+    "temps_prep": 20,
+    "temps_cuisson": 25,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "végétarien",
+      "indien",
+      "curry"
+    ],
+    "astuce": "Doux, végétarien et très équilibré. Pas de paneer ? Halloumi (ne fond pas à la cuisson) ou feta ferme, dessalée quelques minutes dans l'eau. Pas de ghee ? Beurre doux, ou moitié beurre, moitié huile neutre.",
+    "ingredients": [
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "d'épinards frais (ou surgelés décongelés)"
+      },
+      {
+        "quantite": 50,
+        "unite": "g",
+        "nom": "d'eau"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "de paneer (ou d'halloumi)"
+      },
+      {
+        "quantite": 40,
+        "unite": "g",
+        "nom": "de beurre (ou d'huile)"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de graines de cumin"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "d'oignons finement hachés"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "d'ail râpé"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de gingembre râpé"
+      },
+      {
+        "quantite": 100,
+        "unite": "g",
+        "nom": "de tomates concassées"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de garam masala"
+      },
+      {
+        "quantite": 4,
+        "unite": "g",
+        "nom": "de curcuma"
+      },
+      {
+        "quantite": 4,
+        "unite": "g",
+        "nom": "de sel"
+      },
+      {
+        "quantite": 80,
+        "unite": "g",
+        "nom": "de crème liquide entière"
+      }
+    ],
+    "etapes": [
+      "Blanchir : plonger {500 g} d'épinards 2 minutes dans l'eau bouillante, puis immédiatement dans l'eau froide pour garder la couleur verte. Égoutter et mixer finement avec {50 g} d'eau.",
+      "Fromage : couper {250 g} de paneer (ou d'halloumi) en cubes de 2 cm et les faire dorer 3 minutes dans {20 g} de beurre sur toutes les faces. Réserver.",
+      "Base : dans la même poêle, chauffer {20 g} de beurre. Ajouter {5 g} de graines de cumin, puis {150 g} d'oignons et faire revenir 6 minutes.",
+      "Ajouter {15 g} d'ail râpé, {10 g} de gingembre râpé, {100 g} de tomates concassées, {5 g} de garam masala, {4 g} de curcuma et {4 g} de sel. Cuire 5 minutes.",
+      "Assembler : verser la purée d'épinards et laisser mijoter 5 minutes à feu doux. Ajouter le fromage et {80 g} de crème liquide. Réchauffer 3 minutes sans faire bouillir."
+    ]
+  },
+  {
+    "id": "biryani-poulet",
+    "titre": "Biryani au poulet",
+    "photo": "assets/photos/biryani-poulet.svg",
+    "portions": 4,
+    "temps_prep": 30,
+    "temps_cuisson": 45,
+    "difficulte": "difficile",
+    "categories": [
+      "plat",
+      "viande",
+      "indien"
+    ],
+    "astuce": "Plat complet, parfumé et festif, traditionnellement cuit à l'étouffée. Prévoir 1 h de marinade. Pas de ghee ? Beurre doux, ou moitié beurre, moitié huile neutre.",
+    "ingredients": [
+      {
+        "quantite": 650,
+        "unite": "g",
+        "nom": "de poulet en morceaux"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de yaourt nature"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de gingembre"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "d'ail"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de garam masala"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de curcuma"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de paprika"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "de menthe fraîche"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "de coriandre fraîche"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de jus de citron"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de sel"
+      },
+      {
+        "quantite": 350,
+        "unite": "g",
+        "nom": "de riz basmati"
+      },
+      {
+        "quantite": 4,
+        "unite": "",
+        "nom": "gousses de cardamome"
+      },
+      {
+        "quantite": 1,
+        "unite": "",
+        "nom": "bâton de cannelle"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "g",
+        "nom": "de filaments de safran (ou 1 pincée)"
+      },
+      {
+        "quantite": 50,
+        "unite": "g",
+        "nom": "de lait chaud"
+      },
+      {
+        "quantite": 200,
+        "unite": "g",
+        "nom": "d'oignons émincés"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "de beurre"
+      }
+    ],
+    "etapes": [
+      "Mariner : mélanger {650 g} de poulet avec {150 g} de yaourt nature, {15 g} de gingembre, {15 g} d'ail, {10 g} de garam masala, {5 g} de curcuma, {5 g} de paprika, {20 g} de menthe ciselée, {20 g} de coriandre fraîche, {15 g} de jus de citron et {5 g} de sel. Laisser mariner 1 h.",
+      "Précuire le riz : rincer {350 g} de riz basmati jusqu'à ce que l'eau soit claire. Le cuire 6 minutes exactement dans un grand volume d'eau bouillante salée avec {4} gousses de cardamome et {1} bâton de cannelle (il doit rester ferme au centre). Égoutter.",
+      "Safran : faire tremper {0,5 g} de filaments de safran dans {50 g} de lait chaud.",
+      "Oignons : dans une cocotte allant au four (ou à fond épais), faire frire {200 g} d'oignons émincés dans {40 g} de beurre jusqu'à ce qu'ils soient bien dorés. En réserver la moitié.",
+      "Monter : déposer le poulet mariné au fond de la cocotte, couvrir avec le riz, arroser du lait safrané, parsemer du reste d'oignons et de {20 g} de beurre en petits morceaux.",
+      "Cuire à l'étouffée : fermer hermétiquement (au besoin avec une feuille d'aluminium sous le couvercle) et cuire 25 minutes à feu très doux, ou 30 minutes au four à 180 °C."
+    ]
+  },
+  {
+    "id": "dahl-corail",
+    "titre": "Dahl de lentilles corail",
+    "photo": "assets/photos/dahl-corail.svg",
+    "portions": 4,
+    "temps_prep": 10,
+    "temps_cuisson": 30,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "végétarien",
+      "indien",
+      "rapide"
+    ],
+    "astuce": "Version quotidienne rapide et réconfortante, naturellement sans gluten. Pas de ghee ? Beurre doux, ou moitié beurre, moitié huile neutre.",
+    "ingredients": [
+      {
+        "quantite": 300,
+        "unite": "g",
+        "nom": "de lentilles corail"
+      },
+      {
+        "quantite": 750,
+        "unite": "g",
+        "nom": "d'eau"
+      },
+      {
+        "quantite": 8,
+        "unite": "g",
+        "nom": "de curcuma et de sel (4 g de chaque)"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de beurre (ou de ghee, ou d'huile de coco)"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de graines de cumin"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de graines de moutarde (facultatif)"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "d'oignons finement émincés"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "d'ail râpé"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de gingembre râpé"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "de tomates concassées"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de garam masala"
+      },
+      {
+        "quantite": 4,
+        "unite": "g",
+        "nom": "de coriandre moulue"
+      },
+      {
+        "quantite": 200,
+        "unite": "g",
+        "nom": "de lait de coco (ou d'eau)"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de jus de citron"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de coriandre fraîche"
+      }
+    ],
+    "etapes": [
+      "Lentilles : rincer {300 g} de lentilles corail et les mettre dans une casserole avec {750 g} d'eau, {4 g} de curcuma et {4 g} de sel. Porter à ébullition puis laisser mijoter à couvert 15 minutes à feu doux, jusqu'à ce qu'elles soient fondantes.",
+      "Tarka (tempérage d'épices) : dans une poêle à part, chauffer {30 g} de beurre (ou de ghee). Ajouter {5 g} de graines de cumin et {5 g} de graines de moutarde (facultatif) et laisser crépiter 30 secondes.",
+      "Aromates : ajouter {150 g} d'oignons et les faire fondre 6 minutes. Ajouter {10 g} d'ail, {10 g} de gingembre, {250 g} de tomates concassées, {5 g} de garam masala et {4 g} de coriandre moulue. Cuire 5 minutes.",
+      "Mélanger : verser la poêle sur les lentilles avec {200 g} de lait de coco (ou d'eau pour plus de légèreté). Mijoter 5 minutes, puis ajuster avec {15 g} de jus de citron et {15 g} de coriandre fraîche ciselée."
+    ]
   }
 ]
