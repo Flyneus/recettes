@@ -36,12 +36,11 @@ button:active{transform:scale(.96)}
 #home h1{margin:-34px 0 16px;position:relative}#home h1 svg{display:block;width:min(100%,430px);margin:auto}
 #home h2{font-size:23px;margin:26px 0 10px}
 .peek{animation:peek 3.6s ease-in-out infinite}@keyframes peek{0%,55%,100%{transform:none}70%{transform:translateY(9px)}82%{transform:translateY(-3px)}}
-#modes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-#modes button{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:0 6px;align-content:center;text-align:left;padding:12px 14px;border-radius:18px;min-height:98px;background:var(--deep);box-shadow:0 4px 0 #03323a;font-weight:500;font-size:14px;line-height:1.3;color:var(--soft)}
-#modes b{display:block;font:400 20px/1.1 "Lilita One",Figtree,sans-serif;color:var(--ink);margin-bottom:4px}
-#modes b,#modes span{grid-column:1}#modes svg{grid-area:1/2/3/3;width:44px;height:44px;align-self:center}
-#modes [aria-pressed=true]{background:var(--cream);box-shadow:0 4px 0 #c98a1a,inset 0 0 0 3px var(--carrot);color:#74452a}
-#modes [aria-pressed=true] b{color:var(--dark)}
+#modes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#modes button{display:flex;align-items:center;gap:9px;min-height:48px;padding:5px 10px;text-align:left;background:var(--deep);border-radius:14px;box-shadow:0 3px 0 #03323a;font:400 17px/1.05 "Lilita One",Figtree,sans-serif}
+#modes svg{width:32px;height:32px;flex:none}
+#modes [aria-pressed=true]{background:var(--cream);color:var(--dark);box-shadow:0 3px 0 #c98a1a,inset 0 0 0 3px var(--carrot)}
+#desc{margin:12px 0 0;text-align:center;color:var(--soft)}
 .opt{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 0}
 .seg{display:flex;background:var(--deep);border-radius:14px;padding:3px;flex:none}
 .seg button{background:none;padding:0 13px;border-radius:11px}
@@ -58,7 +57,8 @@ button:active{transform:scale(.96)}
   <svg id="hero" viewBox="-150 -140 300 244" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Un lapin sort d'un tonneau de rhum sur une plage, devant une cible qui se couche comme un soleil"></svg>
   <h1><svg viewBox="-16 6 370 192" role="img" aria-label="Pinou dans le mille"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff3d6"/><stop offset=".45" stop-color="#ffd36b"/><stop offset="1" stop-color="#ff9a2e"/></linearGradient></defs><g transform="translate(4.2 0)"><g fill="#2b140b" stroke="#2b140b" stroke-width="15" stroke-linejoin="round"><path d="M14.2 100.2Q4.8 100.2 4.8 98.1V30.7Q4.8 27.2 8 27.2H26.3Q41.7 27.2 48.5 33.5Q55.3 39.9 55.3 52Q55.3 61.9 48.9 70.3Q45.7 74.4 39.4 76.9Q33.2 79.4 24.9 79.4V98Q24.9 99.3 21 99.7Q17.1 100.2 14.2 100.2ZM24.9 45.3V61.7H26.2Q29.8 61.7 32.3 59.4Q34.8 57.2 34.8 53Q34.8 48.8 33.1 47.1Q31.4 45.3 27 45.3ZM74.3 82.1V45.1H67Q65.2 45.1 64.5 40.6Q64.2 38.4 64.2 36.1Q64.2 33.9 64.5 31.7Q65.2 27.2 67 27.2H101.9Q103.7 27.2 104.3 31.7Q104.7 33.9 104.7 36.1Q104.7 38.4 104.3 40.6Q103.7 45.1 101.9 45.1H94.9V82.1H102.2Q104 82.1 104.7 86.6Q105.1 88.8 105.1 91.1Q105.1 93.3 104.7 95.5Q104 100 102.2 100H67.2Q65.4 100 64.8 95.5Q64.4 93.3 64.4 91.1Q64.4 88.8 64.8 86.6Q65.4 82.1 67.2 82.1ZM172.1 97.7Q172.1 99.9 162.3 99.9Q152.5 99.9 151.7 98.3L134.3 65.9V98.2Q134.3 100.1 124.7 100.1Q115.1 100.1 115.1 98.2V28.7Q115.1 27.1 123.3 27.1Q126.5 27.1 130.9 27.7Q135.2 28.2 136.1 29.8L152.7 61.8V29.2Q152.7 27.2 162.4 27.2Q172.1 27.2 172.1 29.2ZM305.5 29.3Q305.5 27.2 316.8 27.2Q328.1 27.2 328.1 29.3V77Q328.1 87.6 320.5 94.3Q312.9 101 299.5 101Q286.2 101 277.8 94.1Q269.4 87.2 269.4 75.5V29.4Q269.4 27.3 280.7 27.3Q292 27.3 292 29.4V76.3Q292 78.4 294.2 79.6Q296.4 80.9 298.9 80.9Q301.4 80.9 303.5 79.7Q305.5 78.6 305.5 76.3Z"/><circle cx="221.3" cy="64" r="39"/><path transform="translate(0 6)" d="M14.2 100.2Q4.8 100.2 4.8 98.1V30.7Q4.8 27.2 8 27.2H26.3Q41.7 27.2 48.5 33.5Q55.3 39.9 55.3 52Q55.3 61.9 48.9 70.3Q45.7 74.4 39.4 76.9Q33.2 79.4 24.9 79.4V98Q24.9 99.3 21 99.7Q17.1 100.2 14.2 100.2ZM24.9 45.3V61.7H26.2Q29.8 61.7 32.3 59.4Q34.8 57.2 34.8 53Q34.8 48.8 33.1 47.1Q31.4 45.3 27 45.3ZM74.3 82.1V45.1H67Q65.2 45.1 64.5 40.6Q64.2 38.4 64.2 36.1Q64.2 33.9 64.5 31.7Q65.2 27.2 67 27.2H101.9Q103.7 27.2 104.3 31.7Q104.7 33.9 104.7 36.1Q104.7 38.4 104.3 40.6Q103.7 45.1 101.9 45.1H94.9V82.1H102.2Q104 82.1 104.7 86.6Q105.1 88.8 105.1 91.1Q105.1 93.3 104.7 95.5Q104 100 102.2 100H67.2Q65.4 100 64.8 95.5Q64.4 93.3 64.4 91.1Q64.4 88.8 64.8 86.6Q65.4 82.1 67.2 82.1ZM172.1 97.7Q172.1 99.9 162.3 99.9Q152.5 99.9 151.7 98.3L134.3 65.9V98.2Q134.3 100.1 124.7 100.1Q115.1 100.1 115.1 98.2V28.7Q115.1 27.1 123.3 27.1Q126.5 27.1 130.9 27.7Q135.2 28.2 136.1 29.8L152.7 61.8V29.2Q152.7 27.2 162.4 27.2Q172.1 27.2 172.1 29.2ZM305.5 29.3Q305.5 27.2 316.8 27.2Q328.1 27.2 328.1 29.3V77Q328.1 87.6 320.5 94.3Q312.9 101 299.5 101Q286.2 101 277.8 94.1Q269.4 87.2 269.4 75.5V29.4Q269.4 27.3 280.7 27.3Q292 27.3 292 29.4V76.3Q292 78.4 294.2 79.6Q296.4 80.9 298.9 80.9Q301.4 80.9 303.5 79.7Q305.5 78.6 305.5 76.3Z"/><circle cx="221.3" cy="70" r="39"/></g><path d="M14.2 100.2Q4.8 100.2 4.8 98.1V30.7Q4.8 27.2 8 27.2H26.3Q41.7 27.2 48.5 33.5Q55.3 39.9 55.3 52Q55.3 61.9 48.9 70.3Q45.7 74.4 39.4 76.9Q33.2 79.4 24.9 79.4V98Q24.9 99.3 21 99.7Q17.1 100.2 14.2 100.2ZM24.9 45.3V61.7H26.2Q29.8 61.7 32.3 59.4Q34.8 57.2 34.8 53Q34.8 48.8 33.1 47.1Q31.4 45.3 27 45.3ZM74.3 82.1V45.1H67Q65.2 45.1 64.5 40.6Q64.2 38.4 64.2 36.1Q64.2 33.9 64.5 31.7Q65.2 27.2 67 27.2H101.9Q103.7 27.2 104.3 31.7Q104.7 33.9 104.7 36.1Q104.7 38.4 104.3 40.6Q103.7 45.1 101.9 45.1H94.9V82.1H102.2Q104 82.1 104.7 86.6Q105.1 88.8 105.1 91.1Q105.1 93.3 104.7 95.5Q104 100 102.2 100H67.2Q65.4 100 64.8 95.5Q64.4 93.3 64.4 91.1Q64.4 88.8 64.8 86.6Q65.4 82.1 67.2 82.1ZM172.1 97.7Q172.1 99.9 162.3 99.9Q152.5 99.9 151.7 98.3L134.3 65.9V98.2Q134.3 100.1 124.7 100.1Q115.1 100.1 115.1 98.2V28.7Q115.1 27.1 123.3 27.1Q126.5 27.1 130.9 27.7Q135.2 28.2 136.1 29.8L152.7 61.8V29.2Q152.7 27.2 162.4 27.2Q172.1 27.2 172.1 29.2ZM305.5 29.3Q305.5 27.2 316.8 27.2Q328.1 27.2 328.1 29.3V77Q328.1 87.6 320.5 94.3Q312.9 101 299.5 101Q286.2 101 277.8 94.1Q269.4 87.2 269.4 75.5V29.4Q269.4 27.3 280.7 27.3Q292 27.3 292 29.4V76.3Q292 78.4 294.2 79.6Q296.4 80.9 298.9 80.9Q301.4 80.9 303.5 79.7Q305.5 78.6 305.5 76.3Z" fill="url(#lg)"/><g transform="translate(221.3 64)"><circle r="39" fill="#ef4056"/><circle r="31" fill="#fff3d6"/><circle r="22" fill="#12a5a0"/><circle r="13.500" fill="#fff3d6"/><circle r="7" fill="#ef4056"/></g></g><g transform="translate(0 10) rotate(-4 170 135)"><path d="M288 135H336M48 135H70" stroke="#2b140b" stroke-width="13" stroke-linecap="round"/><path d="M76 102H232C258 102 258 125 274 126H294V144H274C258 145 258 168 232 168H76Q64 168 64 156V114Q64 102 76 102ZM52 135L42 135L28 104H-2L11 135L-2 166H28L42 135Z" fill="#2b140b" stroke="#2b140b" stroke-width="10" stroke-linejoin="round"/><path d="M300 131L338 135L300 139Z" fill="#e9eef0" stroke="#e9eef0" stroke-width="1.5" stroke-linejoin="round"/><path d="M42 131H66V139H42Z" fill="#c9d3d6"/><path d="M-2 104H28L42 135H11Z" fill="#ef4056"/><path d="M-2 166H28L42 135H11Z" fill="#b8233f"/><path d="M8 112H23L29 125H14Z" fill="#ff8a95"/><path d="M76 102H232C258 102 258 125 274 126H294V144H274C258 145 258 168 232 168H76Q64 168 64 156V114Q64 102 76 102Z" fill="#e08a16"/><path d="M64 137H294V144H274C258 145 258 168 232 168H76Q64 168 64 156Z" fill="#a34d08"/><path d="M64 111H247V159H64Z" fill="#ef4056"/><path d="M64 137H247V159H64Z" fill="#cf2c48"/><path d="M64 115H247M64 155H247" stroke="#ffd36b" stroke-width="2.200"/><path transform="translate(0 2.500)" d="M72.7 140.9Q72.7 138.4 73.7 135.8Q74.7 133.1 76.6 131.2Q78.5 129.3 81.2 129.3Q82.6 129.3 83.2 129.8Q83.9 130.3 83.9 131V131.2L85.5 123.6L90.4 122.9L86.6 140.7Q86.5 141.2 86.5 141.8Q86.5 142.4 86.8 142.7Q87.1 143 87.8 143Q88.7 143 89.4 142.2Q90.1 141.4 90.5 140.1H91.9Q89.9 146 85.2 146Q83.9 146 83 145.3Q82.2 144.5 82 143.2Q81.1 144.5 79.9 145.3Q78.7 146.2 77.1 146.2Q75.2 146.2 74 144.9Q72.7 143.6 72.7 140.9ZM82 140.3V140.1L83.6 132.5Q83.3 131.4 82.2 131.4Q80.9 131.4 79.9 132.9Q78.8 134.4 78.2 136.6Q77.6 138.8 77.6 140.4Q77.6 142.1 78.1 142.5Q78.6 143 79.3 143Q80.1 143 80.9 142.3Q81.7 141.5 82 140.3ZM90.1 140.9Q90.1 138.4 91 135.8Q92 133.1 93.9 131.2Q95.9 129.3 98.5 129.3Q99.9 129.3 100.5 129.8Q101.2 130.3 101.2 131V131.2L101.6 129.5H106.3L103.9 140.7Q103.8 141.2 103.8 141.8Q103.8 143.2 105.2 143.2Q106.1 143.2 106.8 142.3Q107.4 141.5 107.8 140.1H109.2Q108 143.7 106.2 144.9Q104.4 146.2 102.6 146.2Q101.2 146.2 100.4 145.4Q99.5 144.6 99.4 143.2Q98.4 144.5 97.2 145.4Q96.1 146.2 94.4 146.2Q92.6 146.2 91.3 144.9Q90.1 143.6 90.1 140.9ZM99.3 140.1 100.9 132.6Q100.9 132.2 100.6 131.8Q100.3 131.4 99.6 131.4Q98.2 131.4 97.2 132.9Q96.1 134.4 95.5 136.6Q94.9 138.8 94.9 140.4Q94.9 142.1 95.4 142.5Q95.9 143 96.6 143Q97.4 143 98.2 142.2Q99 141.4 99.3 140.1ZM115.9 142.5Q115.9 141.8 116 140.9Q116.2 140 116.4 139.2Q116.6 138.4 116.6 138.1Q116.9 137 117.1 135.9Q117.3 134.7 117.3 134.1Q117.3 132.4 116.2 132.4Q115.3 132.4 114.6 133.2Q114 134.1 113.6 135.4L111.3 146H106.6L110.1 129.5H114.8L114.5 131.2Q116.1 129.4 118.3 129.4Q120 129.4 121 130.3Q122 131.2 122 133.1Q122 134.1 121.8 135.2Q121.5 136.4 121.1 138.1Q120.8 139.1 120.6 140.1Q120.4 141.1 120.4 141.6Q120.4 142.3 120.7 142.6Q121 143 121.7 143Q122.7 143 123.3 142.3Q123.9 141.6 124.5 140.1H125.9Q124.7 143.7 123.1 145Q121.5 146.2 119.8 146.2Q117.7 146.2 116.8 145.1Q115.9 144.1 115.9 142.5ZM123.5 142Q123.5 140.9 124 140.1Q124.5 139.3 125.2 138.9Q126.5 136.6 127.4 134.2Q128.4 131.9 129.3 129.1L134.1 128.5Q134.3 132.7 134.7 137.6Q134.9 139.6 134.9 140.5Q134.9 141.2 134.7 141.7Q136.3 140.9 137.1 140.1H138.5Q136.4 142.5 133.5 144.2Q132.5 145.2 131.1 145.7Q129.7 146.2 128.3 146.2Q126.7 146.2 125.6 145.6Q124.5 145 124 144Q123.5 143 123.5 142ZM130.1 140.5Q130.1 139.5 129.9 137.8Q129.6 134 129.5 132.7Q128.7 135.3 126.8 138.9Q127.5 139.3 127.5 140.1Q127.5 140.7 127.1 141.2Q126.7 141.7 126.1 141.7Q125.4 141.7 125.2 141.3Q125.2 142.5 125.7 143Q126.2 143.6 127.2 143.6Q128.4 143.6 129.3 142.9Q130.1 142.1 130.1 140.5ZM144 142.2Q144 141.4 144.3 140.1L147.8 123.6L152.7 122.9L148.9 140.7Q148.8 141.2 148.8 141.8Q148.8 142.4 149.1 142.7Q149.4 143 150.1 143Q151.1 143 151.9 142.2Q152.7 141.4 153.1 140.1H154.5Q153.3 143.7 151.3 144.9Q149.4 146.2 147.5 146.2Q146 146.2 145 145.2Q144 144.2 144 142.2ZM152.7 141Q152.7 138.7 153.5 135.9Q154.4 133.2 156.5 131.2Q158.5 129.2 161.6 129.2Q165.2 129.2 165.2 132.4Q165.2 134.2 164.1 135.8Q163.1 137.3 161.3 138.3Q159.6 139.2 157.6 139.3Q157.5 140.3 157.5 140.7Q157.5 142.3 158.1 142.8Q158.7 143.4 159.9 143.4Q161.7 143.4 163 142.6Q164.2 141.8 165.8 140.1H166.9Q163.2 146.2 157.8 146.2Q155.4 146.2 154 144.9Q152.7 143.7 152.7 141ZM162.7 132.3Q162.7 131 161.8 131Q160.6 131 159.5 133Q158.4 135.1 157.9 137.8Q159.1 137.7 160.2 136.9Q161.3 136.1 162 134.9Q162.7 133.7 162.7 132.3ZM189.1 142.5Q189.1 141.8 189.3 140.9Q189.4 140 189.6 139.2Q189.8 138.4 189.8 138.1Q190.1 137 190.3 135.9Q190.6 134.7 190.6 134.1Q190.6 132.4 189.4 132.4Q188.5 132.4 187.9 133.2Q187.2 134.1 186.8 135.4L184.6 146H179.8L182.2 134.6Q182.3 134.2 182.3 133.8Q182.3 132.3 181.3 132.3Q180.4 132.3 179.7 133.2Q179.1 134 178.7 135.4L176.4 146H171.7L175.2 129.5H179.9L179.6 131.2Q181.2 129.3 183.6 129.3Q186.5 129.3 187 132.2Q188.8 129.4 191.6 129.4Q193.2 129.4 194.2 130.3Q195.2 131.2 195.2 133.1Q195.2 134.1 195 135.2Q194.8 136.4 194.3 138.1Q194.1 139.1 193.9 140.1Q193.6 141.1 193.6 141.6Q193.6 142.3 193.9 142.6Q194.2 143 195 143Q196 143 196.5 142.3Q197.1 141.6 197.7 140.1H199.1Q197.9 143.7 196.3 145Q194.7 146.2 193 146.2Q191 146.2 190 145.1Q189.1 144.1 189.1 142.5ZM200.6 125.1Q200.6 124 201.4 123.2Q202.2 122.5 203.2 122.5Q204.3 122.5 205.1 123.2Q205.9 124 205.9 125.1Q205.9 126.2 205.1 127Q204.3 127.7 203.2 127.7Q202.2 127.7 201.4 127Q200.6 126.2 200.6 125.1ZM197.5 142.2Q197.5 141.4 197.7 140.1L200 129.5H204.7L202.4 140.7Q202.2 141.2 202.2 141.8Q202.2 142.4 202.5 142.7Q202.9 143 203.6 143Q204.5 143 205.4 142.2Q206.2 141.4 206.5 140.1H207.9Q206.7 143.7 204.8 144.9Q202.9 146.2 201 146.2Q199.4 146.2 198.4 145.2Q197.5 144.2 197.5 142.2ZM206.3 142.2Q206.3 141.4 206.5 140.1L210.1 123.6L215 122.9L211.2 140.7Q211 141.2 211 141.8Q211 142.4 211.3 142.7Q211.7 143 212.4 143Q213.3 143 214.2 142.2Q215 141.4 215.4 140.1H216.7Q215.5 143.7 213.6 144.9Q211.7 146.2 209.8 146.2Q208.2 146.2 207.3 145.2Q206.3 144.2 206.3 142.2ZM215.1 142.2Q215.1 141.4 215.4 140.1L218.9 123.6L223.8 122.9L220 140.7Q219.8 141.2 219.8 141.8Q219.8 142.4 220.2 142.7Q220.5 143 221.2 143Q222.2 143 223 142.2Q223.8 141.4 224.2 140.1H225.6Q224.3 143.7 222.4 144.9Q220.5 146.2 218.6 146.2Q217 146.2 216.1 145.2Q215.1 144.2 215.1 142.2ZM223.7 141Q223.7 138.7 224.6 135.9Q225.5 133.2 227.5 131.2Q229.5 129.2 232.6 129.2Q236.3 129.2 236.3 132.4Q236.3 134.2 235.2 135.8Q234.2 137.3 232.4 138.3Q230.7 139.2 228.7 139.3Q228.6 140.3 228.6 140.7Q228.6 142.3 229.2 142.8Q229.7 143.4 231 143.4Q232.8 143.4 234.1 142.6Q235.3 141.8 236.8 140.1H238Q234.3 146.2 228.9 146.2Q226.4 146.2 225.1 144.9Q223.7 143.7 223.7 141ZM233.7 132.3Q233.7 131 232.9 131Q231.7 131 230.6 133Q229.4 135.1 229 137.8Q230.2 137.7 231.3 136.9Q232.4 136.1 233.1 134.9Q233.7 133.7 233.7 132.3Z" fill="#2b140b" stroke="#2b140b" stroke-width="3" stroke-linejoin="round"/><path d="M72.7 140.9Q72.7 138.4 73.7 135.8Q74.7 133.1 76.6 131.2Q78.5 129.3 81.2 129.3Q82.6 129.3 83.2 129.8Q83.9 130.3 83.9 131V131.2L85.5 123.6L90.4 122.9L86.6 140.7Q86.5 141.2 86.5 141.8Q86.5 142.4 86.8 142.7Q87.1 143 87.8 143Q88.7 143 89.4 142.2Q90.1 141.4 90.5 140.1H91.9Q89.9 146 85.2 146Q83.9 146 83 145.3Q82.2 144.5 82 143.2Q81.1 144.5 79.9 145.3Q78.7 146.2 77.1 146.2Q75.2 146.2 74 144.9Q72.7 143.6 72.7 140.9ZM82 140.3V140.1L83.6 132.5Q83.3 131.4 82.2 131.4Q80.9 131.4 79.9 132.9Q78.8 134.4 78.2 136.6Q77.6 138.8 77.6 140.4Q77.6 142.1 78.1 142.5Q78.6 143 79.3 143Q80.1 143 80.9 142.3Q81.7 141.5 82 140.3ZM90.1 140.9Q90.1 138.4 91 135.8Q92 133.1 93.9 131.2Q95.9 129.3 98.5 129.3Q99.9 129.3 100.5 129.8Q101.2 130.3 101.2 131V131.2L101.6 129.5H106.3L103.9 140.7Q103.8 141.2 103.8 141.8Q103.8 143.2 105.2 143.2Q106.1 143.2 106.8 142.3Q107.4 141.5 107.8 140.1H109.2Q108 143.7 106.2 144.9Q104.4 146.2 102.6 146.2Q101.2 146.2 100.4 145.4Q99.5 144.6 99.4 143.2Q98.4 144.5 97.2 145.4Q96.1 146.2 94.4 146.2Q92.6 146.2 91.3 144.9Q90.1 143.6 90.1 140.9ZM99.3 140.1 100.9 132.6Q100.9 132.2 100.6 131.8Q100.3 131.4 99.6 131.4Q98.2 131.4 97.2 132.9Q96.1 134.4 95.5 136.6Q94.9 138.8 94.9 140.4Q94.9 142.1 95.4 142.5Q95.9 143 96.6 143Q97.4 143 98.2 142.2Q99 141.4 99.3 140.1ZM115.9 142.5Q115.9 141.8 116 140.9Q116.2 140 116.4 139.2Q116.6 138.4 116.6 138.1Q116.9 137 117.1 135.9Q117.3 134.7 117.3 134.1Q117.3 132.4 116.2 132.4Q115.3 132.4 114.6 133.2Q114 134.1 113.6 135.4L111.3 146H106.6L110.1 129.5H114.8L114.5 131.2Q116.1 129.4 118.3 129.4Q120 129.4 121 130.3Q122 131.2 122 133.1Q122 134.1 121.8 135.2Q121.5 136.4 121.1 138.1Q120.8 139.1 120.6 140.1Q120.4 141.1 120.4 141.6Q120.4 142.3 120.7 142.6Q121 143 121.7 143Q122.7 143 123.3 142.3Q123.9 141.6 124.5 140.1H125.9Q124.7 143.7 123.1 145Q121.5 146.2 119.8 146.2Q117.7 146.2 116.8 145.1Q115.9 144.1 115.9 142.5ZM123.5 142Q123.5 140.9 124 140.1Q124.5 139.3 125.2 138.9Q126.5 136.6 127.4 134.2Q128.4 131.9 129.3 129.1L134.1 128.5Q134.3 132.7 134.7 137.6Q134.9 139.6 134.9 140.5Q134.9 141.2 134.7 141.7Q136.3 140.9 137.1 140.1H138.5Q136.4 142.5 133.5 144.2Q132.5 145.2 131.1 145.7Q129.7 146.2 128.3 146.2Q126.7 146.2 125.6 145.6Q124.5 145 124 144Q123.5 143 123.5 142ZM130.1 140.5Q130.1 139.5 129.9 137.8Q129.6 134 129.5 132.7Q128.7 135.3 126.8 138.9Q127.5 139.3 127.5 140.1Q127.5 140.7 127.1 141.2Q126.7 141.7 126.1 141.7Q125.4 141.7 125.2 141.3Q125.2 142.5 125.7 143Q126.2 143.6 127.2 143.6Q128.4 143.6 129.3 142.9Q130.1 142.1 130.1 140.5ZM144 142.2Q144 141.4 144.3 140.1L147.8 123.6L152.7 122.9L148.9 140.7Q148.8 141.2 148.8 141.8Q148.8 142.4 149.1 142.7Q149.4 143 150.1 143Q151.1 143 151.9 142.2Q152.7 141.4 153.1 140.1H154.5Q153.3 143.7 151.3 144.9Q149.4 146.2 147.5 146.2Q146 146.2 145 145.2Q144 144.2 144 142.2ZM152.7 141Q152.7 138.7 153.5 135.9Q154.4 133.2 156.5 131.2Q158.5 129.2 161.6 129.2Q165.2 129.2 165.2 132.4Q165.2 134.2 164.1 135.8Q163.1 137.3 161.3 138.3Q159.6 139.2 157.6 139.3Q157.5 140.3 157.5 140.7Q157.5 142.3 158.1 142.8Q158.7 143.4 159.9 143.4Q161.7 143.4 163 142.6Q164.2 141.8 165.8 140.1H166.9Q163.2 146.2 157.8 146.2Q155.4 146.2 154 144.9Q152.7 143.7 152.7 141ZM162.7 132.3Q162.7 131 161.8 131Q160.6 131 159.5 133Q158.4 135.1 157.9 137.8Q159.1 137.7 160.2 136.9Q161.3 136.1 162 134.9Q162.7 133.7 162.7 132.3ZM189.1 142.5Q189.1 141.8 189.3 140.9Q189.4 140 189.6 139.2Q189.8 138.4 189.8 138.1Q190.1 137 190.3 135.9Q190.6 134.7 190.6 134.1Q190.6 132.4 189.4 132.4Q188.5 132.4 187.9 133.2Q187.2 134.1 186.8 135.4L184.6 146H179.8L182.2 134.6Q182.3 134.2 182.3 133.8Q182.3 132.3 181.3 132.3Q180.4 132.3 179.7 133.2Q179.1 134 178.7 135.4L176.4 146H171.7L175.2 129.5H179.9L179.6 131.2Q181.2 129.3 183.6 129.3Q186.5 129.3 187 132.2Q188.8 129.4 191.6 129.4Q193.2 129.4 194.2 130.3Q195.2 131.2 195.2 133.1Q195.2 134.1 195 135.2Q194.8 136.4 194.3 138.1Q194.1 139.1 193.9 140.1Q193.6 141.1 193.6 141.6Q193.6 142.3 193.9 142.6Q194.2 143 195 143Q196 143 196.5 142.3Q197.1 141.6 197.7 140.1H199.1Q197.9 143.7 196.3 145Q194.7 146.2 193 146.2Q191 146.2 190 145.1Q189.1 144.1 189.1 142.5ZM200.6 125.1Q200.6 124 201.4 123.2Q202.2 122.5 203.2 122.5Q204.3 122.5 205.1 123.2Q205.9 124 205.9 125.1Q205.9 126.2 205.1 127Q204.3 127.7 203.2 127.7Q202.2 127.7 201.4 127Q200.6 126.2 200.6 125.1ZM197.5 142.2Q197.5 141.4 197.7 140.1L200 129.5H204.7L202.4 140.7Q202.2 141.2 202.2 141.8Q202.2 142.4 202.5 142.7Q202.9 143 203.6 143Q204.5 143 205.4 142.2Q206.2 141.4 206.5 140.1H207.9Q206.7 143.7 204.8 144.9Q202.9 146.2 201 146.2Q199.4 146.2 198.4 145.2Q197.5 144.2 197.5 142.2ZM206.3 142.2Q206.3 141.4 206.5 140.1L210.1 123.6L215 122.9L211.2 140.7Q211 141.2 211 141.8Q211 142.4 211.3 142.7Q211.7 143 212.4 143Q213.3 143 214.2 142.2Q215 141.4 215.4 140.1H216.7Q215.5 143.7 213.6 144.9Q211.7 146.2 209.8 146.2Q208.2 146.2 207.3 145.2Q206.3 144.2 206.3 142.2ZM215.1 142.2Q215.1 141.4 215.4 140.1L218.9 123.6L223.8 122.9L220 140.7Q219.8 141.2 219.8 141.8Q219.8 142.4 220.2 142.7Q220.5 143 221.2 143Q222.2 143 223 142.2Q223.8 141.4 224.2 140.1H225.6Q224.3 143.7 222.4 144.9Q220.5 146.2 218.6 146.2Q217 146.2 216.1 145.2Q215.1 144.2 215.1 142.2ZM223.7 141Q223.7 138.7 224.6 135.9Q225.5 133.2 227.5 131.2Q229.5 129.2 232.6 129.2Q236.3 129.2 236.3 132.4Q236.3 134.2 235.2 135.8Q234.2 137.3 232.4 138.3Q230.7 139.2 228.7 139.3Q228.6 140.3 228.6 140.7Q228.6 142.3 229.2 142.8Q229.7 143.4 231 143.4Q232.8 143.4 234.1 142.6Q235.3 141.8 236.8 140.1H238Q234.3 146.2 228.9 146.2Q226.4 146.2 225.1 144.9Q223.7 143.7 223.7 141ZM233.7 132.3Q233.7 131 232.9 131Q231.7 131 230.6 133Q229.4 135.1 229 137.8Q230.2 137.7 231.3 136.9Q232.4 136.1 233.1 134.9Q233.7 133.7 233.7 132.3Z" fill="#fff3d6"/><path d="M76 106.500H228Q240 107 246 114" stroke="#ffe3a0" stroke-width="3.500" stroke-linecap="round" fill="none"/><path d="M286 122H303V148H286Z" fill="#f2c566"/><path d="M286 137H303V148H286Z" fill="#d99b38"/></g></svg></h1>
   <div id="tip" hidden><b>Installe Pinou sur ton iPhone</b>Dans Safari, touche le bouton Partager, puis « Sur l'écran d'accueil ».<br><button id="tipx">Plus tard</button></div>
-  <div id="modes"></div>
+  <div id="modes"></div><p id="desc"></p>
+  <button class="alt" id="rules">Règles des jeux</button>
   <div id="opts"></div>
   <h2>Qui joue ?</h2>
   <div id="pls"></div>
@@ -92,13 +92,23 @@ button:active{transform:scale(.96)}
 #vol .done{background:var(--cream);color:var(--dark)}#vol .aim{background:var(--carrot);color:var(--dark)}
 #vol .next{box-shadow:inset 0 0 0 2px var(--soft)}
 #vol .sum{background:var(--dark);color:#ffd36b;font-size:25px}#vol .sum:empty{background:none}
-#pad{flex:1;min-height:200px;position:relative;display:flex}
+#pad{flex:1;min-height:200px;position:relative;display:flex;margin-inline:-12px}
 #board{width:100%;height:100%;position:absolute;inset:0;touch-action:none;cursor:crosshair;user-select:none;-webkit-user-select:none}
-#keys{flex:1;display:grid;grid-template-columns:repeat(30,1fr);gap:5px}
+#keys{padding-inline:12px;flex:1;display:grid;grid-template-columns:repeat(30,1fr);gap:5px}
 #keys button{grid-column:span 6;background:var(--deep);min-height:34px;font-size:19px;padding:0}
 #keys .w{grid-column:span 10}
 #keys .m{font-size:16px}#keys .m[aria-pressed=true]{background:var(--carrot);color:var(--dark)}
 #keys .hot{background:var(--cream);color:var(--dark)}
+#fuse{flex:none;display:flex;align-items:center;gap:12px;background:var(--dark);border-radius:14px;padding:4px 14px;height:44px}
+#fuse>div{flex:1;height:10px;border-radius:5px;background:#5a2f16;position:relative}
+#fuse i{position:absolute;inset:0 auto 0 0;border-radius:5px;background:repeating-linear-gradient(115deg,#f2c566 0 7px,#c98a3a 7px 12px)}
+#fuse i::after{content:"";position:absolute;right:-11px;top:-7px;width:24px;height:24px;border-radius:50%;background:radial-gradient(#fff6c9 18%,#ffae1c 40%,#ef4056 62%,transparent 68%);animation:flick .16s infinite alternate}
+@keyframes flick{to{transform:scale(1.35)}}
+#fuse b{font-size:27px;color:#ffd36b;min-width:1.4em;text-align:right}
+#fuse.hurry{background:#b3202f;animation:beat .5s infinite}#fuse.hurry b{color:#fff3d6}
+@keyframes beat{50%{transform:scale(1.03)}}
+#light{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;background:#04454fcc;border-radius:24px;padding:20px;text-align:center}
+#light p{margin:0;font-weight:700;font-size:18px;max-width:18em}#light .go{padding:0 28px}#light svg{width:120px;height:120px}
 #act{display:grid;grid-template-columns:1.2fr 1fr 1.2fr 1fr;gap:7px;flex:none}
 #act button,#top button{background:linear-gradient(#a85a24 0 48%,#8d4719 48%);box-shadow:inset 0 0 0 2px #43230f,0 3px 0 #43230f;text-shadow:0 1px #43230f}#act button{padding:0 2px;font-size:15px}
 #toast{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;pointer-events:none;opacity:0}
@@ -113,7 +123,8 @@ button:active{transform:scale(.96)}
   <div id="top"><button id="menu">Menu</button><span id="info"></span><button id="snd"></button></div>
   <div id="card"></div><div id="chips"></div><div id="ck"></div>
   <div id="vol" aria-live="polite"></div>
-  <div id="pad"><svg id="board" viewBox="-129 -129 258 258" aria-label="Cible : touchez une zone pour noter la fléchette"></svg><div id="keys"></div><div id="toast"></div></div>
+  <div id="fuse" hidden><div><i id="rope"></i></div><b class="num" id="sec"></b></div>
+  <div id="pad"><svg id="board" viewBox="-124 -124 248 248" aria-label="Cible : touchez une zone pour noter la fléchette"></svg><div id="keys"></div><div id="light" hidden><svg viewBox="-24 -24 48 48" id="keg" aria-hidden="true"></svg><p id="lt"></p><button class="go" id="fire">Allumer la mèche</button></div><div id="toast"></div></div>
   <div id="act"><button id="undo">Annuler</button><button id="miss">Raté</button><button id="pass">Fin de volée</button><button id="swap"></button></div>
 </main>
 
@@ -129,6 +140,27 @@ dialog{border:0;border-radius:26px;background:var(--cream);color:var(--dark);wid
 dialog::backdrop{background:#2b140bcc}
 dialog h2{font-size:26px}dialog p{margin:10px 0 18px}
 dialog button{width:100%;margin-top:8px}dialog .alt{color:var(--ink)}
+#rx{margin:12px 0 16px}
+#rx details{border-top:2px solid #e2b266}#rx details:last-child{border-bottom:2px solid #e2b266}
+#rx summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;min-height:56px;font:400 20px/1.1 "Lilita One",Figtree,sans-serif}
+#rx summary::-webkit-details-marker{display:none}#rx summary svg{width:38px;height:38px;flex:none}
+#rx ul{margin:0 0 14px;padding-left:20px}#rx li{margin:5px 0}#rx li b{color:#b3202f}
+#rules{width:100%;margin-top:12px}
+@media(min-width:700px) and (min-height:600px){
+#home,#end{max-width:700px}#home h1 svg{width:min(100%,540px)}#hero,#champ{height:min(46vh,520px)}
+#modes{gap:10px}#modes button{min-height:58px;font-size:22px;padding:6px 16px;gap:14px}#modes svg{width:42px;height:42px}#desc{font-size:19px}
+#home h2{font-size:30px}.opt{font-size:19px}.seg button{min-height:52px;padding:0 20px}.pl input,.pl button{height:58px}
+#game{max-width:760px;gap:12px;padding-inline:20px}#top{font-size:18px}#top button{min-height:52px;padding:0 20px}
+#card{padding:14px 26px}#card h2{font-size:38px}#card p{font-size:19px}#card .fin{font-size:23px}#card .num{font-size:112px}
+#chips div{padding:10px 18px;font-size:19px}#chips .num{font-size:29px}
+#ck{padding:8px 14px}#ck div{grid-template-columns:minmax(0,1fr) repeat(7,minmax(28px,52px)) 64px;min-height:46px;font-size:19px}#ck .num{font-size:29px}#ck svg{width:28px;height:28px}
+#vol{gap:12px}#vol div{height:60px;font-size:31px}#vol .sum{font-size:36px}
+#act{gap:12px}#act button{min-height:60px;font-size:20px}#keys{gap:8px}#keys button{font-size:27px}#keys .m{font-size:22px}
+#fuse{height:58px}#fuse b{font-size:36px}#toast .num{font-size:84px}#toast p{font-size:21px}dialog{width:min(92vw,620px);padding:30px;font-size:18px}}
+@media(min-width:640px) and (orientation:landscape){
+#game{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);grid-template-rows:auto auto auto auto auto minmax(0,1fr) auto;column-gap:26px}
+#info{color:var(--ink)}#game>*{grid-column:1}#top{grid-row:1}#card,#ck{grid-row:2}#chips{grid-row:3;flex-wrap:wrap}#vol{grid-row:4}#fuse{grid-row:5}#act{grid-row:7}#ck{max-height:none}
+#game>#pad{grid-column:2;grid-row:1/-1;margin:0;min-height:0}#keys{padding:0}}
 #fx{position:fixed;inset:0;overflow:hidden;pointer-events:none}
 #fx svg{position:absolute;top:-50px;width:30px;height:44px;animation:fall 2.6s ease-in both}
 @keyframes fall{to{transform:translateY(115vh) rotate(var(--r))}}
@@ -139,14 +171,14 @@ dialog button{width:100%;margin-top:8px}dialog .alt{color:var(--ink)}
   <button class="go" id="again">Revanche</button>
   <div class="two"><button class="alt" id="back">Annuler le dernier jet</button><button class="alt" id="toHome">Nouvelle partie</button></div>
 </main>
-<dialog id="dlg"><h2 id="rt"></h2><p id="rx"></p><button class="go" id="res">Reprendre</button><button class="alt" id="redo">Recommencer la partie</button><button class="alt" id="quit">Quitter la partie</button></dialog>
+<dialog id="dlg"><h2 id="rt"></h2><div id="rx"></div><button class="go" id="res">Reprendre</button><button class="alt" id="redo">Recommencer la partie</button><button class="alt" id="quit">Quitter la partie</button></dialog>
 <div id="fx"></div>
 
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const O=[20,1,18,4,13,6,10,15,2,17,3,19,7,16,8,11,14,9,12,5],CK=[20,19,18,17,16,15,25];
-const R={bull:12,out:24,ti:50,to:64,di:86,do:100};
+const R={bull:13,out:26,ti:53,to:67.5,di:90,do:105};
 const MODES={
  x01:['501','Le classique : pile à zéro',"Chaque joueur part de 301, 501 ou 701 et retranche ses points. Il faut tomber exactement à zéro. Si tu dépasses, ou si tu ne finis pas comme prévu (sur un double, par exemple), la volée est annulée."],
  cricket:['Cricket','Fermer 15 à 20 et le centre',"Touche trois fois chaque numéro de 15 à 20, plus le centre, pour le fermer. Un double compte pour deux, un triple pour trois. Une fois fermé, le numéro te rapporte des points tant qu'un adversaire ne l'a pas fermé. Pour gagner : tout fermer et avoir au moins autant de points que les autres."],
@@ -154,9 +186,24 @@ const MODES={
  hunt:['Chasse au Pinou','Le lapin saute, vise-le',"Pinou se cache sur un numéro. Touche-le pour gagner des carottes : 1 pour un simple, 2 pour un double, 3 pour un triple. Dès qu'il est touché, il saute ailleurs. Le plus de carottes à la fin gagne ; en cas d'égalité, on rejoue un tour."],
  shanghai:['Shanghai','Un numéro par tour',"Au premier tour on vise le 1, au deuxième le 2, et ainsi de suite. Seul le numéro du tour rapporte des points. Un simple, un double et un triple dans la même volée font un Shanghai : victoire immédiate !"],
  killer:['Killer','Trois vies, pas de pitié',"Chacun reçoit un numéro et trois vies. Touche d'abord ta propre case pour devenir killer, puis touche celle des autres pour leur retirer une vie. Attention : un killer qui retouche sa case perd une vie. Le dernier en vie gagne."],
- barrel:['Tonneau percé','Rate tout, perds la moitié',"Ton tonneau contient 40 litres de rhum. Chaque tour a sa cible : 20, 19, un double, 18, 17, un triple, 16, 15, puis le centre. Ce que tu touches remplit le tonneau. Si tes trois fléchettes ratent la cible, il se vide de moitié. Le plus de litres après neuf tours gagne."]};
+ barrel:['Tonneau percé','Rate tout, perds la moitié',"Ton tonneau contient 40 litres de rhum. Chaque tour a sa cible : 20, 19, un double, 18, 17, un triple, 16, 15, puis le centre. Ce que tu touches remplit le tonneau. Si tes trois fléchettes ratent la cible, il se vide de moitié. Le plus de litres après neuf tours gagne."],
+ powder:['Baril de poudre','La mèche brûle, vite !'],
+ shark:['Le Requin',"Bats l'autre ou il te croque"]};
+const LIVES=c=>['killer','powder','shark'].includes(c.mode);
+const RULES={
+ base:['Les bases',['<b>Volée :</b> chacun lance trois fléchettes, puis passe la main.','<b>Points :</b> la case vaut son numéro. L\'anneau extérieur compte double (D), l\'anneau du milieu compte triple (T).','<b>Centre :</b> 25 points pour l\'anneau, 50 pour le Bull, qui compte comme un double.','<b>Distance :</b> centre de la cible à 1,73 m du sol, ligne de tir à 2,37 m de la cible.']],
+ x01:['501, 301 et 701',['<b>But :</b> descendre exactement à zéro le premier.','Chaque volée se retranche de ton total.','<b>Pour finir :</b> la dernière fléchette doit être un double, sauf si tu as choisi « Tout » ou « D ou T ».','<b>Trop !</b> Si tu dépasses, s\'il te reste 1 quand il faut un double, ou si tu finis sur la mauvaise zone, la volée est annulée.','L\'appli te conseille un finish dès que c\'est possible.']],
+ cricket:['Cricket',['<b>But :</b> fermer 15, 16, 17, 18, 19, 20 et le centre.','Il faut trois touches pour fermer. Un double en vaut deux, un triple trois.','Un numéro que tu as fermé te rapporte ses points tant qu\'un adversaire ne l\'a pas fermé aussi.','<b>Victoire :</b> tout fermer, avec au moins autant de points que les autres.']],
+ clock:["Tour d'horloge",['<b>But :</b> toucher 1, 2, 3... jusqu\'à 20, puis le centre.','La case à viser est allumée sur la cible.','<b>Bonds :</b> un double avance de deux cases, un triple de trois. Réglable avant la partie.','<b>Victoire :</b> le premier au centre.']],
+ hunt:['Chasse au Pinou',['<b>But :</b> récolter le plus de carottes.','Pinou est posé sur une case. Simple : 1 carotte, double : 2, triple : 3.','Dès qu\'il est touché, il saute ailleurs.','<b>Victoire :</b> le plus de carottes à la fin des tours. En cas d\'égalité, on rejoue un tour.']],
+ shanghai:['Shanghai',['<b>But :</b> marquer sur le numéro du tour : le 1 au tour 1, le 2 au tour 2...','Les autres cases ne rapportent rien.','<b>Shanghai :</b> un simple, un double et un triple du numéro dans la même volée, et tu gagnes sur-le-champ.','<b>Sinon :</b> le plus de points à la fin gagne.']],
+ killer:['Killer',['À deux joueurs ou plus. Chacun a trois vies et un numéro tiré au sort.','Touche d\'abord ta case pour devenir killer.','Ensuite, touche celle des autres pour leur prendre une vie.','<b>Attention :</b> un killer qui retouche sa case perd une vie.','<b>Victoire :</b> le dernier en vie.']],
+ barrel:['Tonneau percé',['Ton tonneau contient 40 litres.','<b>Cibles, tour par tour :</b> 20, 19, un double, 18, 17, un triple, 16, 15, le centre.','Ce que tu touches remplit le tonneau.','<b>Percé !</b> Trois ratés, et tu perds la moitié.','<b>Victoire :</b> le plus de litres après neuf tours.']],
+ powder:['Baril de poudre',['À deux joueurs ou plus. Chacun a trois vies.','Prends tes fléchettes, touche « Allumer la mèche » et lance !','<b>But :</b> toucher une des cases allumées avant la fin de la mèche. Le centre marche toujours.','Touché : le baril passe au suivant, et sa mèche dure 3 secondes de moins (jamais moins de 10).','<b>Boum !</b> Mèche finie ou trois ratés : tu perds une vie, et la mèche retrouve sa longueur.','Note tes jets tout de suite, ou demande à un autre joueur de tenir le téléphone : seul le jet noté compte.','<b>Victoire :</b> le dernier en vie.']],
+ shark:['Le Requin',['À deux joueurs ou plus. Chacun a trois vies.','Le premier joueur fixe un score avec sa volée.','<b>But :</b> faire au moins autant que le joueur juste avant toi.','<b>Croc !</b> Si tu fais moins, tu perds une vie.','Dans tous les cas, ta volée devient le score à battre : marque beaucoup pour coincer le suivant.','<b>Victoire :</b> le dernier en vie.']]};
+const zone=(b,w)=>{const k=(w-1)/2;return Array.from({length:w},(_,j)=>O[(b+j-k+20)%20])};
 const BT=[20,19,'D',18,17,'T',16,15,25],LIM=c=>({hunt:c.rounds,shanghai:c.sr,barrel:9})[c.mode];
-let S={view:'home',cfg:{mode:'x01',start:501,out:'double',din:false,legs:1,fast:true,rounds:8,sr:7,kz:'double',players:['Pinou 1','Pinou 2']},th:[],seed:1,keys:false,snd:true,pal:{}},G,mul=1,aim=null;
+let S={view:'home',cfg:{mode:'x01',start:501,out:'double',din:false,legs:1,fast:true,rounds:8,sr:7,kz:'double',bt:30,bz:3,players:['Pinou 1','Pinou 2']},th:[],seed:1,keys:false,snd:true,pal:{}},G,mul=1,aim=null;
 const KEY='pinou-mille-1',save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 
 /* moteur : la partie est rejouée depuis la liste des jets, donc annuler = retirer un jet */
@@ -165,15 +212,15 @@ function sim(c,th,seed){
  const N=c.players.length,P=c.players.map(n=>({n,legs:0,val:0,darts:0,best:0,c180:0}));
  let r=seed%2147483647||1;const rnd=()=>r=r*48271%2147483647;
  let leg=0,turn=0,vol=[],vs=0,g={P,count:0,last:null,over:false,rab:rnd()%20};
- const reset=()=>{turn=0;const no=O.map((_,i)=>i+1);if(c.mode=='killer')for(let i=19;i;i--){const j=rnd()%(i+1);[no[i],no[j]]=[no[j],no[i]]}
-  P.forEach((p,i)=>{p.no=no[i];p.kil=false;p.sc=c.mode=='x01'?c.start:c.mode=='killer'?3:c.mode=='barrel'?40:0;p.open=!c.din;p.mk={};p.vp=0})};
+ const reset=()=>{turn=0;if(c.mode=='powder'){g.bi=rnd()%20;g.step=0}g.mark=null;const no=O.map((_,i)=>i+1);if(c.mode=='killer')for(let i=19;i;i--){const j=rnd()%(i+1);[no[i],no[j]]=[no[j],no[i]]}
+  P.forEach((p,i)=>{p.no=no[i];p.kil=false;p.sc=c.mode=='x01'?c.start:LIVES(c)?3:c.mode=='barrel'?40:0;p.open=!c.din;p.mk={};p.vp=0})};
  const cur=()=>(leg+turn)%N;
  reset();vs=P[0].sc;
  for(const t of th){
   if(g.over)break;
   const i=cur(),p=P[i],oth=P.filter(q=>q!=p);let got=0,bust=false,win=-1;
   if(!vol.length){vs=p.sc;p.vp=0}
-  vol.push(t);p.darts++;const rn=Math.floor(turn/N)+1;
+  vol.push(t);if(!t.boom)p.darts++;let stop=false;const rn=Math.floor(turn/N)+1;
   if(c.mode=='x01'){
    if(!p.open&&t.m==2)p.open=true;
    if(p.open){
@@ -197,19 +244,26 @@ function sim(c,th,seed){
   }else if(c.mode=='barrel'){
    const b=BT[Math.min(rn,9)-1];if(t.m&&(b=='D'?t.m==2:b=='T'?t.m==3:t.n==b)){got=pts(t);p.sc+=got;p.val++}
    if(vol.length==3&&!p.vp&&!got){p.sc=Math.floor(p.sc/2);bust=true}
+  }else if(c.mode=='powder'||c.mode=='shark'){
+   if(c.mode=='powder'){
+    if(t.m&&(t.n==25||zone(g.bi,c.bz).includes(t.n))){got=1;p.val++;stop=true;g.step++}
+    else if(t.boom||vol.length==3){bust=true;g.step=0}
+    if(stop||bust)g.bi=(g.bi+3+rnd()%15)%20;
+   }else{got=pts(t);p.val+=got;if(vol.length==3){bust=g.mark!=null&&p.vp+got<g.mark;g.mark=p.vp+got}}
+   if(bust)p.sc--;const al=P.filter(q=>q.sc>0);if(al.length==1)win=P.indexOf(al[0]);
   }else if(c.mode=='killer'){
    const q=t.m&&(c.kz=='all'||t.m==2)&&P.find(q=>q.no==t.n&&q.sc>0);
    if(q==p){p.val++;if(p.kil)p.sc--;else p.kil=true}else if(q&&p.kil){q.sc--;got=1;p.val++}
    const al=P.filter(q=>q.sc>0);if(al.length==1)win=P.indexOf(al[0]);
   }else if(t.m&&t.n==O[g.rab]){got=t.m;p.sc+=got;p.val++;g.rab=(g.rab+1+rnd()%19)%20}
   p.vp+=got;
-  if(vol.length==3||bust||win>=0||(c.mode=='killer'&&p.sc<1)){
+  if(vol.length==3||stop||bust||win>=0||(c.mode=='killer'&&p.sc<1)){
    p.best=Math.max(p.best,p.vp);if(c.mode=='x01'&&p.vp==180)p.c180++;
    if(win<0&&LIM(c)&&(turn+1)%N==0&&(turn+1)/N>=LIM(c)){
     const m=Math.max(...P.map(q=>q.sc)),b=P.filter(q=>q.sc==m);if(b.length==1)win=P.indexOf(b[0]);
    }
    g.count++;g.last={p,pts:p.vp,bust,win:win>=0?P[win]:null};
-   vol=[];turn++;if(c.mode=='killer'&&win<0)while(P[cur()].sc<1)turn++;
+   vol=[];turn++;if(LIVES(c)&&win<0)while(P[cur()].sc<1)turn++;
    if(win>=0){P[win].legs++;if(P[win].legs>=c.legs){g.over=true;g.winner=win}else{leg++;reset()}}
    vs=P[cur()].sc;
   }
@@ -234,10 +288,10 @@ const xy=(r,a)=>[r*Math.sin(a),-r*Math.cos(a)].map(v=>v.toFixed(2)).join(' ');
 const arc=(i,a,b)=>{const s=(i-.5)*Math.PI/10,e=(i+.5)*Math.PI/10;return`M${xy(b,s)}A${b} ${b} 0 0 1 ${xy(b,e)}L${xy(a,e)}A${a} ${a} 0 0 0 ${xy(a,s)}Z`};
 const RING=[[R.out,R.ti,1],[R.ti,R.to,3],[R.to,R.di,1],[R.di,R.do,2]];
 function boardSvg(lit,ring){
- let h=`<circle r="128" fill="#43230f"/><circle r="126" fill="#a85a24"/><path d="M-126 0A126 126 0 0 0 126 0Z" fill="#7d3d14"/>${Array.from({length:12},(_,i)=>`<circle cx="${123*Math.sin(i*Math.PI/6+.26)}" cy="${123*Math.cos(i*Math.PI/6+.26)}" r="1.500" fill="#f2c566"/>`).join("")}<circle r="120" fill="#2b140b"/><circle r="119" fill="none" stroke="#6b3d1c" stroke-width="1.5"/>`;
+ let h=`<circle r="123.500" fill="#43230f"/><circle r="122" fill="#a85a24"/><path d="M-122 0A122 122 0 0 0 122 0Z" fill="#7d3d14"/>${Array.from({length:12},(_,i)=>`<circle cx="${120*Math.sin(i*Math.PI/6+.26)}" cy="${120*Math.cos(i*Math.PI/6+.26)}" r="1.500" fill="#f2c566"/>`).join("")}<circle r="118" fill="#2b140b"/><circle r="117.500" fill="none" stroke="#6b3d1c" stroke-width="1.5"/>`;
  O.forEach((n,i)=>{const off=lit&&!lit.includes(n);
   h+=`<g opacity="${off?.32:1}">`+RING.map(([a,b,m])=>`<path opacity="${ring&&m!=ring?.3:1}" d="${arc(i,a,b)}" fill="${m>1?(i%2?'#118d8b':'#ef4056'):(i%2?'#fbe6c8':'#43230f')}" stroke="#c9b8a4" stroke-width=".6"/>`).join('')+`</g>`;
-  const[x,y]=xy(110,i*Math.PI/10).split(' ');h+=`<text x="${x}" y="${y}" dy="4.6" text-anchor="middle" font-family="Lilita One,sans-serif" font-size="13" fill="${off?'#9a7355':'#fff1dc'}">${n}</text>`});
+  const[x,y]=xy(111.6,i*Math.PI/10).split(' ');h+=`<text x="${x}" y="${y}" dy="4.6" text-anchor="middle" font-family="Lilita One,sans-serif" font-size="12.500" fill="${off?'#9a7355':'#fff1dc'}">${n}</text>`});
  return h+`<g opacity="${(lit&&!lit.includes(25))||ring==3?.32:1}"><circle r="${R.out}" fill="#118d8b" stroke="#c9b8a4" stroke-width=".6"/><circle r="${R.bull}" fill="#ef4056" stroke="#c9b8a4" stroke-width=".6"/></g>`;
 }
 const bunny=(mood='wink')=>`<g stroke-linejoin="round" stroke-linecap="round">
@@ -278,14 +332,18 @@ clock:'<circle r="21" fill="#2b140b"/><circle r="17" fill="#fff3d6"/><path d="M0
 hunt:`<g transform="translate(-1 9) scale(.38)">${bunny('wink')}</g>`,
 shanghai:'<path d="M-15-19Q0-25 15-19L2 21H-2Z" fill="#fff3d6" stroke="#2b140b" stroke-width="2.500" stroke-linejoin="round"/><path d="M-15-19Q0-25 15-19L13-12Q0-17-13-12ZM-8.500 0Q0-3 8.500 0L6.500 6Q0 4-6.500 6Z" fill="#ef4056"/>',
 killer:'<path d="M0 20C-34-2-14-26 0-11C14-26 34-2 0 20Z" fill="#ef4056"/><path d="M0 20C34-2 14-26 0-11L-5-1L5 5Z" fill="#b8233f"/><path d="M0-11L-5-1L5 5L0 20" fill="none" stroke="#2b140b" stroke-width="2.500"/>',
-barrel:`<g transform="translate(-3 -19) scale(.56)">${barrel.replace(/<text.*<\/text>/,'').replace(/<ellipse[^>]*>/,'')}</g><path d="M17-1Q25 3 23 12" stroke="#ffae1c" stroke-width="3.500" fill="none" stroke-linecap="round"/><circle cx="22" cy="19" r="2.500" fill="#ffae1c"/>`};
+barrel:`<g transform="translate(-3 -19) scale(.56)">${barrel.replace(/<text.*<\/text>/,'').replace(/<ellipse[^>]*>/,'')}</g><path d="M17-1Q25 3 23 12" stroke="#ffae1c" stroke-width="3.500" fill="none" stroke-linecap="round"/><circle cx="22" cy="19" r="2.500" fill="#ffae1c"/>`,
+powder:`<g transform="translate(-3 -15) scale(.56)">${barrel.replace(/<text.*<\/text>/,'').replace(/<ellipse[^>]*>/,'')}</g><path d="M-3-14Q-1-22 7-19T17-17" stroke="#f2c566" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M18-24L20-19L25-18L21-14L22-9L17-12L13-9L14-15L10-18L16-19Z" fill="#ffae1c"/><circle cx="17.500" cy="-16" r="2.500" fill="#fff3d6"/>`,
+shark:'<circle r="22" fill="#12a5a0"/><path d="M-13 9C-11-6-2-16 13-18C8-10 8 0 12 9Z" fill="#c3d3da"/><path d="M13-18C8-10 8 0 12 9H4C1-1 4-12 13-18Z" fill="#8ea6b1"/><path d="M-21 8Q-16 4-11 8T0 8T11 8T21 8A22 22 0 0 1-21 8Z" fill="#04454f"/><path d="M-21 8Q-16 4-11 8T0 8T11 8T21 8" fill="none" stroke="#fff3d6" stroke-width="2"/>'};
+$('keg').innerHTML=ICO.powder;
 const seg=(k,l,v)=>`<div class="opt"><span>${l}</span><div class="seg">${v.map(([a,b])=>`<button data-k="${k}" data-v='${JSON.stringify(a)}' aria-pressed="${S.cfg[k]===a}">${b}</button>`).join('')}</div></div>`;
 function home(){
  const c=S.cfg;
- $('modes').innerHTML=[['x01',MODES.x01,501],['x01',['301','Plus court, plus nerveux'],301],...Object.entries(MODES).slice(1)].map(([k,m,st])=>`<button data-m="${k}" data-st="${st||''}" aria-pressed="${c.mode==k&&(!st||(st==301)==(c.start==301))}"><b>${m[0]}</b><span>${m[1]}</span><svg viewBox="-24 -24 48 48" aria-hidden="true">${ICO[st==301?"x3":k]}</svg></button>`).join('');
- $('opts').innerHTML='<h2>Réglages</h2>'+(c.mode=='x01'?seg('start','Départ',[[301,301],[501,501],[701,701]])+seg('out','Finir sur',[['simple','Tout'],['double','Double'],['master','D ou T']])+seg('din','Entrer sur un double',[[false,'Non'],[true,'Oui']]):c.mode=='clock'?seg('fast','Doubles et triples',[[true,'Bonds'],[false,'Une case']]):c.mode=='hunt'?seg('rounds','Tours',[[5,5],[8,8],[12,12]]):c.mode=='shanghai'?seg('sr','Tours',[[7,7],[10,10],[20,20]]):c.mode=='killer'?seg('kz','Zone à toucher',[['double','Double'],['all','Toute la case']]):'')+seg('legs','Manches à gagner',[[1,1],[2,2],[3,3],[5,5]]);
+ $('modes').innerHTML=[['x01',MODES.x01,501],['x01',['301','Plus court, plus nerveux'],301],...Object.entries(MODES).slice(1)].map(([k,m,st])=>`<button data-m="${k}" data-st="${st||''}" aria-pressed="${c.mode==k&&(!st||(st==301)==(c.start==301))}"><svg viewBox="-24 -24 48 48" aria-hidden="true">${ICO[st==301?"x3":k]}</svg><span>${m[0]}</span></button>`).join('');
+ $('desc').textContent=c.mode=='x01'&&c.start==301?'Plus court, plus nerveux':MODES[c.mode][1];
+ $('opts').innerHTML='<h2>Réglages</h2>'+(c.mode=='x01'?seg('start','Départ',[[301,301],[501,501],[701,701]])+seg('out','Finir sur',[['simple','Tout'],['double','Double'],['master','D ou T']])+seg('din','Entrer sur un double',[[false,'Non'],[true,'Oui']]):c.mode=='clock'?seg('fast','Doubles et triples',[[true,'Bonds'],[false,'Une case']]):c.mode=='hunt'?seg('rounds','Tours',[[5,5],[8,8],[12,12]]):c.mode=='shanghai'?seg('sr','Tours',[[7,7],[10,10],[20,20]]):c.mode=='killer'?seg('kz','Zone à toucher',[['double','Double'],['all','Toute la case']]):c.mode=='powder'?seg('bt','Mèche au départ',[[20,'20 s'],[30,'30 s'],[45,'45 s']])+seg('bz','Cases à viser',[[1,'1'],[3,'3'],[5,'5']]):'')+seg('legs','Manches à gagner',[[1,1],[2,2],[3,3],[5,5]]);
  $('pls').innerHTML=c.players.map((n,i)=>`<div class="pl"><input id="p${i}" maxlength="14" autocomplete="off" aria-label="Nom du joueur ${i+1}" value="${esc(n)}"><button data-x="${i}" aria-label="Retirer ce joueur" ${c.players.length<2?'hidden':''}>×</button></div>`).join('');
- $('add').hidden=c.players.length>7;$('mix').hidden=c.players.length<2;const ko=c.mode=='killer'&&c.players.length<2;$('start').disabled=ko;$('start').textContent=ko?'Killer se joue à deux ou plus':'À vos fléchettes';
+ $('add').hidden=c.players.length>7;$('mix').hidden=c.players.length<2;const ko=LIVES(c)&&c.players.length<2;$('start').disabled=ko;$('start').textContent=ko?'Ce jeu se joue à deux ou plus':'À vos fléchettes';
  const e=Object.entries(S.pal).sort((a,b)=>b[1].w-a[1].w);$('palbox').hidden=!e.length;
  $('pal').innerHTML=e.map(([n,p])=>`<div class="pal"><b>${esc(n)}</b><b>${p.w} victoire${p.w>1?'s':''}</b><span>${p.g} partie${p.g>1?'s':''}${p.a?`, meilleure moyenne ${fr(p.a)}, meilleure volée ${p.b}`:''}${p.c?`, ${p.c} × 180`:''}</span></div>`).join('');
 }
@@ -297,16 +355,16 @@ $('pls').onclick=e=>{const b=e.target.closest('[data-x]');if(b){S.cfg.players.sp
 $('add').onclick=()=>{let k=S.cfg.players.length+1;while(S.cfg.players.includes('Pinou '+k))k++;S.cfg.players.push('Pinou '+k);home();save();const i=$('p'+(S.cfg.players.length-1));i.focus();i.select()};
 $('mix').onclick=()=>{const a=S.cfg.players;for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}home();save()};
 $('palx').onclick=()=>{const b=$('palx');if(b.dataset.ok){S.pal={};delete b.dataset.ok;b.textContent='Effacer le palmarès';home();save()}else{b.dataset.ok=1;b.textContent='Toucher encore pour confirmer'}};
-function begin(){S.cfg.players=S.cfg.players.map((n,i)=>n.trim()||'Pinou '+(i+1));S.th=[];S.seed=1+Math.floor(Math.random()*2e9);S.view='game';mul=1;$('toast').className='';show()}
+function begin(){burn=null;S.cfg.players=S.cfg.players.map((n,i)=>n.trim()||'Pinou '+(i+1));S.th=[];S.seed=1+Math.floor(Math.random()*2e9);S.view='game';mul=1;$('toast').className='';show()}
 $('start').onclick=()=>{begin();say(S.cfg.players[0]+', à toi !')};
 
 /* partie */
 const MK=['','<path d="M4 16L16 4"/>','<path d="M4 16L16 4M4 4L16 16"/>','<circle cx="10" cy="10" r="8"/><path d="M5 15L15 5M5 5L15 15"/>'];
-const avg=p=>!p.darts?0:S.cfg.mode!='x01'&&S.cfg.mode!='cricket'?p.val/p.darts*100:p.val/p.darts*3;
-const avgT=p=>S.cfg.mode=='x01'?`Moyenne ${fr(avg(p))}`:S.cfg.mode=='cricket'?`${fr(avg(p))} marques par volée`:`${Math.round(avg(p))} % de réussite`;
+const avg=p=>!p.darts?0:!['x01','cricket','shark'].includes(S.cfg.mode)?p.val/p.darts*100:p.val/p.darts*3;
+const avgT=p=>S.cfg.mode=='x01'||S.cfg.mode=='shark'?`Moyenne ${fr(avg(p))}`:S.cfg.mode=='cricket'?`${fr(avg(p))} marques par volée`:`${Math.round(avg(p))} % de réussite`;
 const val=p=>S.cfg.mode=='clock'?(p.sc==20?'Bull':p.sc+1):p.sc;
 const heart='<svg viewBox="0 0 24 22" style="height:.55em;margin-left:.12em" role="img" aria-label="vies"><path d="M12 21C-6 9 3-3 12 5C21-3 30 9 12 21Z" fill="#ef4056"/></svg>';
-function litFor(p){const m=S.cfg.mode;return m=='cricket'?CK:m=='clock'?[p.sc==20?25:p.sc+1]:m=='hunt'?[O[G.rab]]:m=='shanghai'?[(G.round-1)%20+1]:m=='killer'?(p.kil?G.P.filter(q=>q!=p&&q.sc>0).map(q=>q.no):[p.no]):m=='barrel'&&!ringFor()?[BT[Math.min(G.round,9)-1]]:null}
+function litFor(p){const m=S.cfg.mode;return m=='cricket'?CK:m=='clock'?[p.sc==20?25:p.sc+1]:m=='hunt'?[O[G.rab]]:m=='powder'?[...zone(G.bi,S.cfg.bz),25]:m=='shanghai'?[(G.round-1)%20+1]:m=='killer'?(p.kil?G.P.filter(q=>q!=p&&q.sc>0).map(q=>q.no):[p.no]):m=='barrel'&&!ringFor()?[BT[Math.min(G.round,9)-1]]:null}
 const ringFor=()=>{const m=S.cfg.mode,b=BT[Math.min(G.round,9)-1];return m=='killer'&&S.cfg.kz=='double'?2:m=='barrel'?({D:2,T:3})[b]:0};
 function game(){
  const c=S.cfg,p=G.P[G.cur],N=G.P.length,ck=c.mode=='cricket',lit=litFor(p);
@@ -318,44 +376,58 @@ function game(){
  else{
   let tip='';
   if(c.mode=='x01'){if(!p.open)tip='Il faut un double pour entrer';else{const f=finish(p.sc,3-G.vol.length,c.out);if(f)tip=f.map(lab).join('  ')}}
-  if(c.mode=='clock')tip='Numéro à viser';if(c.mode=='hunt')tip=`Pinou est sur le ${O[G.rab]}`;if(c.mode=='shanghai')tip=`Vise le ${lit[0]}`;if(c.mode=='barrel'){const b=BT[Math.min(G.round,9)-1];tip='Vise '+(b=='D'?'un double':b=='T'?'un triple':b==25?'le centre':'le '+b)}if(c.mode=='killer')tip=p.kil?`Killer (${p.no}) ! Vise ${lit.join(', ')}`:`Touche ton ${c.kz=='double'?'D':''}${p.no} pour devenir killer`;
-  $('card').innerHTML=`<div><h2>${esc(p.n)}${lg(p)}</h2>${tip?`<p class="fin">${tip}</p>`:''}<p>${avgT(p)}</p></div><div class="num">${val(p)}${c.mode=='killer'?heart:''}</div>`;
-  $('chips').innerHTML=Array.from({length:N-1},(_,k)=>G.P[(G.cur+k+1)%N]).map(q=>`<div style="${c.mode=='killer'&&q.sc<1?'opacity:.5':''}"><span>${esc(q.n)}${c.mode=='killer'?`, ${q.no}${q.kil?' killer':''}`:lg(q)}</span><b class="num">${val(q)}${c.mode=='killer'?heart:''}</b></div>`).join('');
+  if(c.mode=='clock')tip='Numéro à viser';if(c.mode=='hunt')tip=`Pinou est sur le ${O[G.rab]}`;if(c.mode=='shanghai')tip=`Vise le ${lit[0]}`;if(c.mode=='barrel'){const b=BT[Math.min(G.round,9)-1];tip='Vise '+(b=='D'?'un double':b=='T'?'un triple':b==25?'le centre':'le '+b)}if(c.mode=='powder')tip='Vise '+zone(G.bi,c.bz).join(', ');if(c.mode=='shark'){const v=G.vol.reduce((a,t)=>a+pts(t),0);tip=G.mark==null?'Fixe le score à battre':v>=G.mark?'Sauvé ! Monte la barre':`À battre : ${G.mark}`+(v?`, encore ${G.mark-v}`:'')}if(c.mode=='killer')tip=p.kil?`Killer (${p.no}) ! Vise ${lit.join(', ')}`:`Touche ton ${c.kz=='double'?'D':''}${p.no} pour devenir killer`;
+  $('card').innerHTML=`<div><h2>${esc(p.n)}${lg(p)}</h2>${tip?`<p class="fin">${tip}</p>`:''}<p>${avgT(p)}</p></div><div class="num">${val(p)}${LIVES(c)?heart:''}</div>`;
+  $('chips').innerHTML=Array.from({length:N-1},(_,k)=>G.P[(G.cur+k+1)%N]).map(q=>`<div style="${LIVES(c)&&q.sc<1?'opacity:.5':''}"><span>${esc(q.n)}${c.mode=='killer'?`, ${q.no}${q.kil?' killer':''}`:lg(q)}</span><b class="num">${val(q)}${LIVES(c)?heart:''}</b></div>`).join('');
  }
  volley();
+ const pw=c.mode=='powder';$('fuse').hidden=!pw;$('light').hidden=!pw||burn!=null;if(pw){$('lt').textContent=`${p.n}, mèche de ${fuseMax()} secondes. Prends tes fléchettes !`;rope()}
  $('board').style.display=S.keys?'none':'';$('keys').hidden=!S.keys;$('swap').textContent=S.keys?'Cible':'Pavé';$('undo').disabled=!S.th.length;$('undo').style.opacity=S.th.length?1:.45;
  if(S.keys)$('keys').innerHTML=['Simple','Double','Triple'].map((l,i)=>`<button class="w m" data-mul="${i+1}" aria-pressed="${mul==i+1}">${l}</button>`).join('')+Array.from({length:20},(_,i)=>`<button data-n="${i+1}" class="${lit?.includes(i+1)?'hot':''}">${i+1}</button>`).join('')+[['0','Raté'],['25','25'],['50','Bull']].map(([v,l])=>`<button class="w ${v!='0'&&lit?.includes(25)?'hot':''}" data-n="${v}">${l}</button>`).join('');
  else{
   let h=boardSvg(lit,ringFor());
-  if(c.mode=='hunt'){const[x,y]=xy(75,G.rab*Math.PI/10).split(' ');h+=`<g transform="translate(${x} ${y}) scale(.36)">${bunny('wide')}</g>`}
+  if(c.mode=='hunt'){const[x,y]=xy(79,G.rab*Math.PI/10).split(' ');h+=`<g transform="translate(${x} ${y}) scale(.36)">${bunny('wide')}</g>`}
   $('board').innerHTML=h+'<path id="hl" fill="#ff8126" stroke="#fff" stroke-width="1.500" pointer-events="none"/>'+G.vol.filter(t=>t.m||t.x!=null).map(t=>{let{x,y}=t;if(x==null)[x,y]=mid(t);return dart(x,y,.8)}).join('');
  }
 }
-const mid=t=>t.n==25?(t.m==2?[0,0]:[0,18]):xy(t.m==3?57:t.m==2?93:75,O.indexOf(t.n)*Math.PI/10).split(' ');
+const mid=t=>t.n==25?(t.m==2?[0,0]:[0,19.5]):xy(t.m==3?60:t.m==2?97.5:79,O.indexOf(t.n)*Math.PI/10).split(' ');
 function volley(){
- const v=G.vol,s=v.reduce((a,t)=>a+pts(t),0),tot=['x01','cricket'].includes(S.cfg.mode);
+ const v=G.vol,s=v.reduce((a,t)=>a+pts(t),0),tot=['x01','cricket','shark'].includes(S.cfg.mode);
  $('vol').innerHTML=[0,1,2].map(i=>v[i]?`<div class="done">${lab(v[i])}</div>`:i==v.length?`<div class="${aim?'aim':'next'}">${aim?lab(aim):''}</div>`:'<div></div>').join('')+`<div class="sum">${v.length&&tot?s:''}</div>`;
 }
 let tm;function toast(big,small,mood){const t=$('toast');t.innerHTML=`<div><svg viewBox="-50 -84 100 124">${bunny(mood)}</svg><div class="num">${big}</div><p>${small}</p></div>`;t.className='';void t.offsetWidth;t.className='show';clearTimeout(tm);tm=setTimeout(()=>t.className='',1500)}
+/* mèche : temps réel, en pause si le menu est ouvert ou l'appli en arrière-plan */
+let burn=null,lastT=0,lastTick=0;
+const fuseMax=()=>Math.max(10,S.cfg.bt-3*G.step);
+function rope(){const l=burn??fuseMax();$('rope').style.width=Math.max(0,l/fuseMax()*100)+'%';$('sec').textContent=Math.ceil(l);$('fuse').className=burn!=null&&burn<6?'hurry':''}
+function beep(f,d,v,type='square'){if(!S.snd||!ac)return;try{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type=type;o.frequency.setValueAtTime(f,t);if(type=='sawtooth')o.frequency.exponentialRampToValueAtTime(28,t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)}catch{}}
+$('fire').onclick=()=>{thud(1);burn=fuseMax();lastT=Date.now();lastTick=burn;game()};
+setInterval(()=>{const n=Date.now(),d=(n-lastT)/1000;lastT=n;if(burn==null||S.view!='game'||S.cfg.mode!='powder'||$('dlg').open||document.hidden)return;
+ burn-=Math.min(d,1);const st=burn<5?.25:burn<10?.5:1;if(lastTick-burn>=st){lastTick=burn;beep(burn<5?1250:850,.05,.12)}
+ if(burn<=0){pid=null;aim=null;hit({m:0,n:0,boom:1})}else rope()},100);
 function hit(...ts){
- if(G.over)return;const n0=G.count;S.th.push(...ts);G=sim(S.cfg,S.th,S.seed);mul=1;thud(ts[0].m);
+ if(G.over||(S.cfg.mode=='powder'&&burn==null))return;const n0=G.count;S.th.push(...ts);G=sim(S.cfg,S.th,S.seed);mul=1;thud(ts[0].m);
  if(G.count>n0){
+  burn=null;if(S.cfg.mode=='powder'&&G.last.bust)beep(190,.9,.6,'sawtooth');
   const l=G.last,m=S.cfg.mode,nx=G.P[G.cur].n;
   if(G.over){S.view='end';show();party();say(`Dans le mille ! ${G.P[G.winner].n} gagne la partie !`);return}
   if(l.win){toast('Manche',`pour ${esc(l.win.n)}`,'wide');party();say('Manche pour '+l.win.n)}
+  else if(m=='powder'||(m=='shark'&&l.bust)){const w=G.P[G.cur];
+   if(!l.bust){toast('Ouf !',`Le baril passe à ${esc(nx)}`,'wide');say(`Ouf ! À ${nx}`)}
+   else{const a=m=='shark'?'Croc !':'Boum !';toast(a,l.p.sc?`${esc(l.p.n)} : il reste ${l.p.sc} vie${l.p.sc>1?'s':''}`:`${esc(l.p.n)} est éliminé`,'sad');say(a+(m=='shark'?` ${nx}, ${G.mark} à battre`:''))}}
   else if(l.bust&&m=='barrel'){toast('Percé !',`Il reste ${l.p.sc} litres à ${esc(l.p.n)}`,'sad');say('Tonneau percé !')}
   else if(l.bust){toast('Trop !','La volée ne compte pas','sad');say(`Trop ! ${G.P.length>1?nx+', à toi':''}`)}
   else{const u=m=='hunt'?`carotte${l.pts>1?'s':''}`:m=='clock'?`case${l.pts>1?'s':''}`:m=='killer'?`vie${l.pts>1?'s':''} prise${l.pts>1?'s':''}`:m=='barrel'?'litres':'points';
    toast(l.pts,`${u} pour ${esc(l.p.n)}`,l.pts?'wink':'sad');if(m=='x01'&&l.pts==180)party();
-   say(m=='x01'?`${l.pts}${l.pts==180?' ! Magnifique !':''}`+(G.P.length>1?`. ${nx}${G.P[G.cur].sc<=170&&G.P[G.cur].open?`, reste ${G.P[G.cur].sc}`:''}`:''):`${l.pts} ${u}`)}
+   say(m=='x01'?`${l.pts}${l.pts==180?' ! Magnifique !':''}`+(G.P.length>1?`. ${nx}${G.P[G.cur].sc<=170&&G.P[G.cur].open?`, reste ${G.P[G.cur].sc}`:''}`:''):m=='shark'?`${nx}, ${l.pts} à battre`:`${l.pts} ${u}`)}
  }
  game();save();
 }
-const undo=()=>{const t=S.th.pop();if(t?.p)while(S.th.at(-1)?.p==t.p)S.th.pop();G=sim(S.cfg,S.th,S.seed);S.view='game';$('toast').className='';show()};
+const undo=()=>{burn=null;const t=S.th.pop();if(t?.p)while(S.th.at(-1)?.p==t.p)S.th.pop();G=sim(S.cfg,S.th,S.seed);S.view='game';$('toast').className='';show()};
 /* visée : on pose le doigt, on ajuste, on relâche */
 const bd=$('board');
 function at(e){const m=bd.getScreenCTM().inverse(),x=m.a*e.clientX+m.e,y=m.d*e.clientY+m.f,r=Math.hypot(x,y);
- if(r>129)return null;const q={x:+x.toFixed(1),y:+y.toFixed(1)};
+ if(r>124)return null;const q={x:+x.toFixed(1),y:+y.toFixed(1)};
  if(r<=R.bull)return{...q,m:2,n:25};if(r<=R.out)return{...q,m:1,n:25};if(r>R.do)return{...q,m:0,n:0};
  const i=Math.round((Math.atan2(x,-y)/(Math.PI/10)+20))%20;return{...q,m:RING.find(k=>r<=k[1])[2],n:O[i]}}
 function setAim(a){aim=a;volley();const h=$('hl');if(!h)return;let d='';if(a?.m){if(a.n==25){const r=a.m==2?R.bull:R.out;d=`M0 ${-r}A${r} ${r} 0 1 1 0 ${r}A${r} ${r} 0 1 1 0 ${-r}Z`}else{const i=O.indexOf(a.n),r=Math.hypot(a.x,a.y),k=RING.find(k=>r<=k[1]);d=arc(i,k[0],k[1])}}h.setAttribute('d',d)}
@@ -371,7 +443,12 @@ $('pass').onclick=()=>{const p=S.th.length+1;hit(...Array.from({length:3-G.vol.l
 $('undo').onclick=()=>S.th.length&&undo();
 $('swap').onclick=()=>{S.keys=!S.keys;game();save()};
 $('snd').onclick=()=>{S.snd=!S.snd;if(!S.snd)try{speechSynthesis.cancel()}catch{}game();save()};
-$('menu').onclick=()=>{const m=MODES[S.cfg.mode];$('rt').textContent=m[0];$('rx').textContent=m[2];$('dlg').showModal()};
+const rulesOf=k=>'<ul>'+RULES[k][1].map(x=>`<li>${x}</li>`).join('')+'</ul>';
+function openRules(inGame){const k=S.cfg.mode;
+ $('rt').textContent=inGame?RULES[k][0]:'Règles des jeux';
+ $('rx').innerHTML=(inGame?rulesOf(k):'')+Object.keys(RULES).filter(x=>!inGame||x!=k).map(x=>`<details name="r" ${!inGame&&x==k?'open':''}><summary><svg viewBox="-24 -24 48 48" aria-hidden="true">${ICO[x=='base'?'x3':x]}</svg>${RULES[x][0]}</summary>${rulesOf(x)}</details>`).join('');
+ $('res').textContent=inGame?'Reprendre':'Fermer';$('redo').hidden=$('quit').hidden=!inGame;$('dlg').showModal();$('dlg').scrollTop=0}
+$('menu').onclick=()=>openRules(true);$('rules').onclick=()=>openRules(false);
 $('res').onclick=()=>$('dlg').close();$('redo').onclick=()=>{$('dlg').close();begin()};$('quit').onclick=()=>{$('dlg').close();S.view='home';S.th=[];show()};
 
 /* fin */
