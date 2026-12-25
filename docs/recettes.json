@@ -2579,5 +2579,77 @@
       "Dressage : retirer délicatement les viandes, les légumes et les os. Filtrer le bouillon au chinois étamine (ou dans une passoire fine garnie d'un linge) et rectifier l'assaisonnement.",
       "Service en deux temps : servir d'abord le bouillon brûlant en assiette creuse ou en bol, avec une tranche de pain grillé frottée à l'ail et un peu de moelle écrasée à la fleur de sel. Présenter ensuite le grand plat chaud avec les viandes tranchées épais, les légumes bien alignés et lustrés d'une louche de bouillon, accompagnés de fleur de sel, de cornichons, de moutarde et de raifort."
     ]
+  },
+  {
+    "id": "gougeres",
+    "titre": "Gougères bourguignonnes",
+    "photo": "assets/photos/gougeres.svg",
+    "portions": 5,
+    "temps_prep": 20,
+    "temps_cuisson": 25,
+    "difficulte": "moyen",
+    "categories": [
+      "entrée",
+      "végétarien",
+      "apéritif"
+    ],
+    "astuce": "Pour 5 personnes en apéritif généreux ou entrée gourmande, soit environ 35 gougères moyennes. L'eau peut être remplacée pour moitié par du lait entier. Avec du beurre doux, doubler le sel.",
+    "ingredients": [
+      {
+        "quantite": 310,
+        "unite": "g",
+        "nom": "d'eau (ou moitié eau, moitié lait entier)"
+      },
+      {
+        "quantite": 125,
+        "unite": "g",
+        "nom": "de beurre demi-sel"
+      },
+      {
+        "quantite": 190,
+        "unite": "g",
+        "nom": "de farine de blé T55"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "d'œufs entiers (5 œufs moyens)"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de comté ou de gruyère affiné (pour la pâte)"
+      },
+      {
+        "quantite": 40,
+        "unite": "g",
+        "nom": "de comté ou de gruyère (pour le dessus)"
+      },
+      {
+        "quantite": 1,
+        "unite": "g",
+        "nom": "de noix de muscade"
+      },
+      {
+        "quantite": 1,
+        "unite": "g",
+        "nom": "de poivre noir"
+      },
+      {
+        "quantite": 2,
+        "unite": "g",
+        "nom": "de sel fin (4 g avec du beurre doux)"
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 200 °C (chaleur statique) et tapisser deux plaques de papier cuisson.",
+      "Porter à ébullition dans une casserole à fond épais {310 g} d'eau (ou {155 g} d'eau et {155 g} de lait entier), {125 g} de beurre demi-sel coupé en dés, {2 g} de sel fin, {1 g} de noix de muscade et {1 g} de poivre noir. Retirer du feu dès que l'ébullition est franche et le beurre totalement fondu.",
+      "Incorporer la farine : hors du feu, verser {190 g} de farine T55 tamisée en une seule fois et mélanger vigoureusement à la spatule en bois jusqu'à obtenir une boule homogène.",
+      "Dessécher la panade : remettre la casserole sur feu doux pendant 2 minutes en remuant sans cesse, pour que la pâte se détache des parois et laisse une fine pellicule au fond. Transvaser dans un grand saladier et laisser tiédir 2 minutes.",
+      "Incorporer les œufs : ajouter les {250 g} d'œufs entiers (environ {5} œufs moyens) un par un, en mélangeant énergiquement entre chaque ajout jusqu'à absorption complète. La pâte doit finir lisse, brillante et former un « ruban » qui retombe lentement en pointe de la spatule.",
+      "Ajouter le fromage : incorporer {150 g} de comté râpé et mélanger brièvement.",
+      "Dresser : à la poche à douille ou avec deux cuillères, former des petits tas de la taille d'une noix, bien espacés sur les plaques, puis parsemer avec les {40 g} de comté râpé restants.",
+      "Cuire 25 minutes à 200 °C sans ouvrir la porte du four pendant les 20 premières minutes. (Pour cuire les deux plaques en même temps, passer en chaleur tournante à 180–190 °C.)"
+    ]
   }
 ]

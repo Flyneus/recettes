@@ -94,6 +94,13 @@ function ingredientsDeLEtape(recette, texte) {
   });
 }
 
+// « {310 g} » dans une étape : quantité écrite dans le texte, recalculée selon les portions.
+function aDesQuantites(texte) { return /\{\d/.test(texte); }
+function etapeHtml(texte, k) {
+  return echapper(texte).replace(/\{(\d+(?:[.,]\d+)?)\s*([^{}]*)\}/g,
+    (_, n, u) => "<strong>" + formaterQuantite(Number(n.replace(",", ".")) * k) + (u ? " " + u : "") + "</strong>");
+}
+
 function slug(s) {
   return sansAccents(s).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "recette";
 }

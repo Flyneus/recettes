@@ -132,6 +132,7 @@
 
       let qtesPretes = false;
       function qtesHtml(texte) {
+        if (aDesQuantites(texte)) return "";
         const k = portions / r.portions;
         return ingredientsDeLEtape(r, texte).map(i => {
           const q = [formaterQuantite(i.quantite * k), i.unite].filter(Boolean).join(" ");
@@ -139,7 +140,8 @@
         }).join("");
       }
       function majQtes() {
-        ol.querySelectorAll("li").forEach((li, i) => { li.querySelector(".qtes").innerHTML = qtesHtml(r.etapes[i]); });
+        ol.querySelectorAll("li").forEach((li, i) => { li.querySelector(".texte").innerHTML = etapeHtml(r.etapes[i], portions / r.portions); li.querySelector(".qtes").innerHTML = qtesHtml(r.etapes[i]); });
+        $("#focus-texte").innerHTML = etapeHtml(r.etapes[courante], portions / r.portions);
         $("#focus-qtes").innerHTML = qtesHtml(r.etapes[courante]);
       }
 
@@ -188,7 +190,8 @@
         const n = r.etapes.length;
         courante = Math.max(0, Math.min(n - 1, courante));
         $("#focus-compteur").textContent = "Étape " + (courante + 1) + " sur " + n;
-        $("#focus-texte").textContent = r.etapes[courante];
+        
+        $("#focus-texte").innerHTML = etapeHtml(r.etapes[courante], portions / r.portions);
         $("#focus-qtes").innerHTML = qtesHtml(r.etapes[courante]);
         $("#prec").disabled = courante === 0;
         $("#suiv").textContent = courante === n - 1 ? "Terminé ✓" : "Suivante →";
