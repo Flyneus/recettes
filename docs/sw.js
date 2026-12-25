@@ -1,6 +1,6 @@
 "use strict";
 // Incrémenter VERSION pour forcer la mise à jour du cache après modification du site.
-const VERSION = "recettes-v13";
+const VERSION = "recettes-v14";
 const BASE = ["./", "index.html", "recette.html", "edition.html", "flechettes.html", "icon.svg", "favicon.ico", "icon-192.png", "icon-512.png", "manifest.webmanifest", "style.css", "common.js", "recettes.json"];
 
 self.addEventListener("install", e => {
@@ -9,7 +9,7 @@ self.addEventListener("install", e => {
 
 self.addEventListener("activate", e => {
   e.waitUntil(
-    caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k))))
+    caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("recettes-") && k !== VERSION).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
