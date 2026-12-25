@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <title>Fléchettes — compteur de scores</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .jeu { max-width: 640px; margin: 0 auto; padding: 16px 16px 48px; }
+    .jeu h1 { font-size: 1.8rem; margin: 8px 0 16px; }
+    .jeu fieldset { border: 0; padding: 0; margin: 0 0 16px; }
+    .jeu legend { font-weight: 600; margin-bottom: 8px; padding: 0; }
+    .choix { display: flex; flex-wrap: wrap; gap: 8px; }
+    .choix .chip { font-size: 17px; padding: 10px 18px; }
+    .joueur-ligne { display: flex; gap: 8px; margin-bottom: 8px; }
+    .joueur-ligne input { flex: 1; min-width: 0; font: inherit; padding: 10px 14px; border: 1px solid var(--ligne); border-radius: 10px; }
+    .joueur-ligne button { width: 46px; }
+    .case { display: flex; gap: 10px; align-items: center; margin-bottom: 16px; }
+    .case input { width: 20px; height: 20px; accent-color: var(--accent); }
+    .scores { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; }
+    .score { border: 2px solid var(--ligne); border-radius: 14px; padding: 8px 12px; text-align: center; }
+    .score.actif { border-color: var(--accent); background: var(--creme); }
+    .score .nom { font-weight: 600; overflow-wrap: anywhere; }
+    .score .points { font: 600 2.8rem/1.1 var(--serif); }
+    .score small { color: var(--doux); display: block; }
+    .info { min-height: 3.2em; text-align: center; margin: 10px 0; }
+    .info strong { color: var(--accent-fonce); }
+    .volee { display: flex; justify-content: center; gap: 8px; margin-bottom: 10px; }
+    .volee span { min-width: 72px; padding: 6px; border: 1px dashed var(--ligne); border-radius: 8px; text-align: center; font-weight: 600; }
+    .pad { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+    .pad button, .mult button { min-height: 50px; border: 1px solid var(--ligne); border-radius: 10px; background: #fff; color: var(--texte); font-weight: 600; }
+    .pad button:disabled { opacity: .3; }
+    .mult { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 6px; }
+    .mult button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+    table.cricket { width: 100%; border-collapse: collapse; text-align: center; table-layout: fixed; margin-bottom: 8px; }
+    .cricket th, .cricket td { border-bottom: 1px solid var(--ligne); padding: 2px 4px; overflow-wrap: anywhere; }
+    .cricket .actif { background: var(--creme); }
+    .cricket td { font-size: 1.3rem; }
+    .cricket tfoot td { font: 600 1.8rem var(--serif); }
+    .jeu .barre-actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+  </style>
+</head>
+<body>
+  <nav class="barre"><a class="retour" href="index.html">← Recettes</a></nav>
+  <main class="jeu">
+    <h1>Fléchettes</h1>
+
+    <form id="reglages">
+      <fieldset>
+        <legend>Jeu</legend>
+        <div class="choix" id="modes"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Joueurs</legend>
+        <div id="joueurs"></div>
+        <button type="button" class="bouton sec" id="ajouter">＋ Ajouter un joueur</button>
+      </fieldset>
+      <label class="case" id="ligne-double"><input type="checkbox" id="double"> Finir sur un double</label>
+      <button class="bouton" type="submit">Commencer la partie</button>
+    </form>
+
+    <section id="partie" hidden>
+      <div id="tableau"></div>
+      <p class="info" id="info" aria-live="polite"></p>
+      <div class="volee" id="volee"></div>
+      <div class="mult" id="mult">
+        <button type="button" data-m="1">Simple</button>
+        <button type="button" data-m="2">Double</button>
+        <button type="button" data-m="3">Triple</button>
+      </div>
+      <div class="pad" id="pad"></div>
+      <div class="barre-actions">
+        <button type="button" class="bouton sec" id="annuler">↶ Annuler</button>
+        <button type="button" class="bouton" id="revanche" hidden>Manche suivante</button>
+        <button type="button" class="bouton sec" id="quitter">Nouvelle partie</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="common.js"></script>
+  <script>
+    const MODES = [["301", "301"], ["501", "501"], ["701", "701"], ["cricket", "Cricket"]];
+    const CIBLES = [20, 19, 18, 17, 16, 15, 25];
+    const $ = id => document.getElementById(id);
+    const reglages = Object.assign({ mode: "501", noms: ["Joueur 1", "Joueur 2"], double: true }, store.get("flechettes-reglages", {}));
+    let partie = store.get("flechettes-partie", null);
+    let historique = store.get("flechettes-historique", []);
+    let mult = 1;
+
+    const nomCible = n => n === 25 ? "Bulle" : String(n);
+    const nomTir = (n, m) => n === 0 ? "Raté" : (m === 3 ? "T " : m === 2 ? "D " : "") + nomCible(n);
+
+    /* ---- Réglages ---- */
+    function dessinerReglages() {
+      $("modes").innerHTML = MODES.map(([v, l]) => `<button type="button" class="chip" data-mode="${v}" aria-pressed="${v === reglages.mode}">${l}</button>`).join("");
+      $("joueurs").innerHTML = reglages.noms.map((n, i) => `<div class="joueur-ligne">
+        <input value="${echapper(n)}" data-i="${i}" maxlength="20" aria-label="Nom du joueur ${i + 1}">
+        ${reglages.noms.length > 1 ? `<button type="button" class="bouton sec" data-retirer="${i}" aria-label="Retirer">✕</button>` : ""}</div>`).join("");
+      $("ajouter").hidden = reglages.noms.length >= 8;
+      $("double").checked = reglages.double;
+      $("ligne-double").hidden = reglages.mode === "cricket";
+    }
+
+    function nouvelleManche(noms, mode, double, manches, debut) {
+      const depart = mode === "cricket" ? 0 : Number(mode);
+      return {
+        mode, double, debut, actif: debut, tirs: [], message: "", gagnant: null,
+        joueurs: noms.map((nom, i) => ({ nom, score: depart, marques: CIBLES.map(() => 0), manches: manches[i] || 0, volees: 0, total: 0 })),
+        departVolee: depart
+      };
+    }
+
+    /* ---- Règles ---- */
+    function finirVolee() {
+      const j = partie.joueurs[partie.actif];
+      if (partie.mode !== "cricket") { j.volees++; j.total += partie.departVolee - j.score; }
+      partie.actif = (partie.actif + 1) % partie.joueurs.length;
+      partie.tirs = [];
+      partie.departVolee = partie.joueurs[partie.actif].score;
+    }
+
+    function gagner() {
+      const j = partie.joueurs[partie.actif];
+      if (partie.mode !== "cricket") { j.volees++; j.total += partie.departVolee - j.score; }
+      j.manches++;
+      partie.gagnant = partie.actif;
+    }
+
+    function lancer(n, m) {
+      if (partie.gagnant !== null) return;
+      historique.push(JSON.stringify(partie));
+      if (historique.length > 300) historique.shift();
+      const j = partie.joueurs[partie.actif];
+      partie.message = "";
+      partie.tirs.push(nomTir(n, m));
+
+      if (partie.mode === "cricket") {
+        const c = CIBLES.indexOf(n);
+        if (c >= 0) {
+          const avant = j.marques[c];
+          j.marques[c] = Math.min(3, avant + m);
+          const enPlus = avant + m - 3;
+          if (enPlus > 0 && partie.joueurs.some(a => a !== j && a.marques[c] < 3)) j.score += enPlus * n;
+        }
+        if (j.marques.every(x => x === 3) && partie.joueurs.every(a => a.score <= j.score)) return gagner();
+      } else {
+        const reste = j.score - n * m;
+        const depasse = reste < 0 || (partie.double && (reste === 1 || (reste === 0 && m !== 2)));
+        if (depasse) {
+          j.score = partie.departVolee;
+          partie.message = `<strong>${echapper(j.nom)} : dépassement</strong>, le score revient à ${j.score}.`;
+          return finirVolee();
+        }
+        j.score = reste;
+        if (reste === 0) return gagner();
+      }
+
+      if (partie.tirs.length === 3) {
+        partie.message = `${echapper(j.nom)} : ${partie.tirs.join(" · ")}`;
+        finirVolee();
+      }
+    }
+
+    // Combinaison la plus courte pour finir, avec les fléchettes restantes.
+    function finition(reste, fleches, double) {
+      const tirs = [];
+      for (const m of [3, 2, 1]) for (let n = 20; n >= 1; n--) tirs.push([n, m]);
+      tirs.push([25, 2], [25, 1]);
+      const finales = tirs.filter(([, m]) => !double || m === 2);
+      for (let nb = 1; nb <= fleches; nb++) {
+        const chercher = (r, k) => {
+          if (k === 1) {
+            const f = finales.find(([n, m]) => n * m === r);
+            return f ? [nomTir(...f)] : null;
+          }
+          for (const t of tirs) {
+            const suite = r > t[0] * t[1] && chercher(r - t[0] * t[1], k - 1);
+            if (suite) return [nomTir(...t), ...suite];
+          }
+          return null;
+        };
+        const res = chercher(reste, nb);
+        if (res) return res;
+      }
+      return null;
+    }
+
+    /* ---- Affichage ---- */
+    function tableauX01() {
+      return `<div class="scores">` + partie.joueurs.map((j, i) => {
+        // La moyenne ne porte que sur les volées terminées.
+        const moy = j.volees ? (j.total / j.volees).toFixed(1).replace(".", ",") : "–";
+        return `<div class="score${i === partie.actif ? " actif" : ""}">
+          <div class="nom">${echapper(j.nom)}</div><div class="points">${j.score}</div>
+          <small>Moyenne ${moy}</small><small>Manches : ${j.manches}</small></div>`;
+      }).join("") + `</div>`;
+    }
+
+    function tableauCricket() {
+      const cl = i => i === partie.actif ? ' class="actif"' : "";
+      const signes = ["", "／", "✕", "Ⓧ"];
+      return `<table class="cricket"><thead><tr><th></th>${partie.joueurs.map((j, i) => `<th${cl(i)}>${echapper(j.nom)}<br><small>${j.manches} m.</small></th>`).join("")}</tr></thead>
+        <tbody>${CIBLES.map((n, c) => `<tr><th>${nomCible(n)}</th>${partie.joueurs.map((j, i) => `<td${cl(i)}>${signes[j.marques[c]]}</td>`).join("")}</tr>`).join("")}</tbody>
+        <tfoot><tr><th>Points</th>${partie.joueurs.map((j, i) => `<td${cl(i)}>${j.score}</td>`).join("")}</tr></tfoot></table>`;
+    }
+
+    function dessiner() {
+      $("reglages").hidden = !!partie;
+      $("partie").hidden = !partie;
+      if (!partie) return dessinerReglages();
+
+      const cricket = partie.mode === "cricket";
+      const j = partie.joueurs[partie.actif];
+      $("tableau").innerHTML = cricket ? tableauCricket() : tableauX01();
+
+      let info = partie.message;
+      if (partie.gagnant !== null) info = `<strong>🎯 ${echapper(j.nom)} remporte la manche !</strong>`;
+      else {
+        info += `<br>Au tour de <strong>${echapper(j.nom)}</strong>`;
+        const fin = !cricket && finition(j.score, 3 - partie.tirs.length, partie.double);
+        if (fin) info += ` — pour finir : <strong>${fin.join(", ")}</strong>`;
+      }
+      $("info").innerHTML = info;
+      $("volee").innerHTML = [0, 1, 2].map(i => `<span>${partie.tirs[i] || "–"}</span>`).join("");
+
+      const fini = partie.gagnant !== null;
+      const numeros = cricket ? [20, 19, 18, 17, 16, 15] : Array.from({ length: 20 }, (_, i) => i + 1);
+      $("pad").innerHTML = [...numeros, 25, 0].map(n =>
+        `<button type="button" data-n="${n}"${fini || (n === 25 && mult === 3) ? " disabled" : ""}>${n === 0 ? "Raté" : nomCible(n)}</button>`).join("");
+      $("mult").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", Number(b.dataset.m) === mult));
+      $("annuler").disabled = !historique.length;
+      $("revanche").hidden = !fini;
+    }
+
+    function sauver() {
+      store.set("flechettes-reglages", reglages);
+      store.set("flechettes-partie", partie);
+      store.set("flechettes-historique", historique);
+      dessiner();
+    }
+
+    /* ---- Actions ---- */
+    $("modes").addEventListener("click", e => {
+      const b = e.target.closest("[data-mode]");
+      if (b) { reglages.mode = b.dataset.mode; sauver(); }
+    });
+    $("joueurs").addEventListener("input", e => {
+      reglages.noms[e.target.dataset.i] = e.target.value;
+      store.set("flechettes-reglages", reglages);
+    });
+    $("joueurs").addEventListener("click", e => {
+      const b = e.target.closest("[data-retirer]");
+      if (b) { reglages.noms.splice(Number(b.dataset.retirer), 1); sauver(); }
+    });
+    $("ajouter").addEventListener("click", () => { reglages.noms.push("Joueur " + (reglages.noms.length + 1)); sauver(); });
+    $("double").addEventListener("change", e => { reglages.double = e.target.checked; sauver(); });
+    $("reglages").addEventListener("submit", e => {
+      e.preventDefault();
+      const noms = reglages.noms.map((n, i) => n.trim() || "Joueur " + (i + 1));
+      partie = nouvelleManche(noms, reglages.mode, reglages.double, [], 0);
+      historique = []; mult = 1;
+      sauver();
+    });
+    $("mult").addEventListener("click", e => {
+      const b = e.target.closest("[data-m]");
+      if (b) { mult = Number(b.dataset.m); dessiner(); }
+    });
+    $("pad").addEventListener("click", e => {
+      const b = e.target.closest("[data-n]");
+      if (!b) return;
+      const n = Number(b.dataset.n), m = n === 0 ? 1 : mult;
+      mult = 1;
+      lancer(n, m);
+      sauver();
+    });
+    $("annuler").addEventListener("click", () => {
+      if (!historique.length) return;
+      partie = JSON.parse(historique.pop());
+      mult = 1;
+      sauver();
+    });
+    $("revanche").addEventListener("click", () => {
+      const debut = (partie.debut + 1) % partie.joueurs.length;
+      partie = nouvelleManche(partie.joueurs.map(j => j.nom), partie.mode, partie.double, partie.joueurs.map(j => j.manches), debut);
+      historique = []; mult = 1;
+      sauver();
+    });
+    $("quitter").addEventListener("click", () => {
+      if (partie.gagnant === null && historique.length && !confirm("Abandonner la partie en cours ?")) return;
+      partie = null; historique = [];
+      sauver();
+    });
+
+    dessiner();
+  </script>
+</body>
+</html>
