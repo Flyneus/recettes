@@ -3398,9 +3398,14 @@
         "nom": "d'eau"
       },
       {
-        "quantite": 8,
+        "quantite": 4,
         "unite": "g",
-        "nom": "de curcuma et de sel (4 g de chaque)"
+        "nom": "de curcuma"
+      },
+      {
+        "quantite": 4,
+        "unite": "g",
+        "nom": "de sel"
       },
       {
         "quantite": 30,
