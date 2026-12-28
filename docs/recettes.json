@@ -3814,5 +3814,141 @@
       "Mixer finement au mixeur plongeant. Si la soupe est trop épaisse, détendre avec {100} à {200 ml} d'eau chaude.",
       "Au moment de servir, arroser d'un filet d'huile infusée avec {3 g} de paprika et ajouter dans les bols environ {25 ml} de jus de citron."
     ]
+  },
+  {
+    "id": "gua-bao-porc",
+    "titre": "Gua bao au porc confit",
+    "photo": "assets/photos/gua-bao-porc.svg",
+    "portions": 5,
+    "temps_prep": 45,
+    "temps_cuisson": 110,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "viande",
+      "asiatique"
+    ],
+    "astuce": "Environ 11 à 12 baos pour 5 personnes. Lancer la pâte en premier : le porc confit pendant qu'elle lève (1 h à 1 h 30), puis 30 min de deuxième pousse.",
+    "ingredients": [
+      {
+        "quantite": 270,
+        "unite": "g",
+        "nom": "de lait entier tiède (ou moitié eau, moitié lait)"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de sucre en poudre"
+      },
+      {
+        "quantite": 7,
+        "unite": "g",
+        "nom": "de levure de boulanger sèche (ou 15 g de levure fraîche)"
+      },
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "de farine de blé T45 ou T55"
+      },
+      {
+        "quantite": 4,
+        "unite": "g",
+        "nom": "de levure chimique"
+      },
+      {
+        "quantite": 8,
+        "unite": "g",
+        "nom": "de sel fin (5 g pour la pâte, 3 g pour le porc)"
+      },
+      {
+        "quantite": 50,
+        "unite": "g",
+        "nom": "d'huile neutre"
+      },
+      {
+        "quantite": 800,
+        "unite": "g",
+        "nom": "d'échine de porc en tranches"
+      },
+      {
+        "quantite": 120,
+        "unite": "g",
+        "nom": "d'oignon"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "d'ail"
+      },
+      {
+        "quantite": 25,
+        "unite": "g",
+        "nom": "de gingembre frais"
+      },
+      {
+        "quantite": 2,
+        "unite": "g",
+        "nom": "de poudre de cinq épices"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "étoiles de badiane (environ 3 g)"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "de sauce soja claire"
+      },
+      {
+        "quantite": 25,
+        "unite": "g",
+        "nom": "de sauce soja sucrée"
+      },
+      {
+        "quantite": 40,
+        "unite": "g",
+        "nom": "de cassonade"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de vinaigre de riz (ou de cidre)"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "de vin de cuisine chinois (ou vin blanc sec)"
+      },
+      {
+        "quantite": 250,
+        "unite": "g",
+        "nom": "d'eau ou de bouillon"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "oignons nouveaux (ou cébette), coriandre fraîche"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "cacahuètes concassées (facultatif)"
+      }
+    ],
+    "etapes": [
+      "Levure : mélanger {270 g} de lait tiède, {30 g} de sucre et {7 g} de levure sèche (ou {15 g} de levure fraîche émiettée). Laisser reposer 10 minutes, jusqu'à ce que ça mousse légèrement.",
+      "Pétrir : dans la cuve du robot, verser {500 g} de farine, {4 g} de levure chimique (le secret d'un bao bien blanc et moelleux), {5 g} de sel et le mélange liquide. Pétrir 5 minutes, ajouter {25 g} d'huile neutre, puis pétrir encore 5 à 7 minutes jusqu'à obtenir une pâte très lisse et souple.",
+      "Première pousse : former une boule, couvrir d'un torchon humide et laisser lever 1 h à 1 h 30 à température ambiante (la pâte doit doubler). Lancer le porc pendant ce temps.",
+      "Saisir : couper {800 g} d'échine en larges lanières de 3 à 4 cm (ou laisser les tranches entières). Saler avec {3 g} de sel. Dans une cocotte chaude avec {15 g} d'huile neutre, saisir la viande 2 minutes de chaque côté à feu vif, puis réserver.",
+      "Aromates : à feu moyen, faire revenir {120 g} d'oignon émincé, {20 g} d'ail haché, {25 g} de gingembre râpé, {2 g} de cinq épices et {2} étoiles de badiane pendant 3 minutes.",
+      "Confit : déglacer avec {60 g} de sauce soja claire, {25 g} de sauce soja sucrée, {40 g} de cassonade, {30 g} de vinaigre de riz et {20 g} de vin de cuisine. Remettre la viande et son jus, verser {250 g} d'eau ou de bouillon. Couvrir hermétiquement et laisser confire 1 h 30 à feu très doux (ou au four à 150 °C, à couvert).",
+      "Effilocher et laquer : retirer la badiane et effilocher la viande à la fourchette. Faire réduire le jus 5 à 8 minutes à feu vif jusqu'à ce qu'il soit sirupeux, puis y remettre la viande pour la laquer.",
+      "Façonner : dégazer la pâte et la diviser en pâtons de 70 g (environ {11} à {12}). Les bouler, puis étaler chacun en un ovale d'environ 12 cm sur 8 cm, de 5 mm d'épaisseur.",
+      "Plier : badigeonner d'un peu d'huile neutre (environ {10 g} au total) pour que le bao ne se soude pas, plier en deux avec un petit carré de papier cuisson entre les deux pans, et poser chaque bao sur un autre carré de papier.",
+      "Deuxième pousse : couvrir et laisser lever 30 minutes, le temps qu'ils gonflent bien.",
+      "Vapeur : faire bouillir de l'eau dans un cuit-vapeur ou sous un panier en bambou, déposer les baos bien espacés et cuire 10 à 12 minutes à couvert. Éteindre le feu et attendre 2 minutes avant de soulever le couvercle, sinon le choc thermique les fait retomber.",
+      "Garnir : retirer le papier, ouvrir délicatement les baos encore tièdes et les garnir de porc bien chaud, de rondelles d'oignon nouveau, de coriandre fraîche et, pour le croquant, de cacahuètes concassées."
+    ]
   }
 ]
