@@ -3474,5 +3474,345 @@
       "Aromates : ajouter {150 g} d'oignons et les faire fondre 6 minutes. Ajouter {10 g} d'ail, {10 g} de gingembre, {250 g} de tomates concassées, {5 g} de garam masala et {4 g} de coriandre moulue. Cuire 5 minutes.",
       "Mélanger : verser la poêle sur les lentilles avec {200 g} de lait de coco (ou d'eau pour plus de légèreté). Mijoter 5 minutes, puis ajuster avec {15 g} de jus de citron et {15 g} de coriandre fraîche ciselée."
     ]
+  },
+  {
+    "id": "brioche-filante",
+    "titre": "Brioche filante (nuit au froid)",
+    "photo": "assets/photos/brioche-filante.svg",
+    "portions": 5,
+    "temps_prep": 45,
+    "temps_cuisson": 30,
+    "difficulte": "difficile",
+    "categories": [
+      "dessert",
+      "végétarien",
+      "pain",
+      "pâtisserie",
+      "goûter"
+    ],
+    "astuce": "À commencer la veille : 12 à 18 h de pousse au froid, puis 1 h 30 à 2 h d'apprêt avant cuisson. Une grande tresse ou un moule d'environ 1 kg. Dorure sans œuf.",
+    "ingredients": [
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "de farine T45 ou de gruau (au moins 12 % de protéines)"
+      },
+      {
+        "quantite": 160,
+        "unite": "g",
+        "nom": "d'œufs entiers (sortis 30 min avant)"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de lait entier (froid)"
+      },
+      {
+        "quantite": 70,
+        "unite": "g",
+        "nom": "de sucre semoule"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de beurre doux (mou mais plastique, 18–20 °C)"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de levure fraîche (ou 6 g de levure sèche)"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de sel fin"
+      },
+      {
+        "quantite": 0.5,
+        "unite": "",
+        "nom": "zeste de citron ou d'orange non traité (facultatif)"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "de lait entier (dorure)"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de sucre ou de miel (dorure)"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "d'eau (sirop, facultatif)"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "de sucre (sirop, facultatif)"
+      }
+    ],
+    "etapes": [
+      "Frasage (4 min, vitesse 1) : dans le bol du robot (crochet), mettre {500 g} de farine, {70 g} de sucre, {10 g} de sel, {160 g} d'œufs, {150 g} de lait entier, {15 g} de levure fraîche (sans contact direct avec le sel) et le zeste. Pétrir jusqu'à obtenir une masse homogène. Si la pâte reste trop sèche au fond, ajouter {15 g} à {30 g} de lait au maximum.",
+      "Développement du gluten (6 à 8 min, vitesse 2) : pétrir jusqu'à ce que la pâte se décolle des parois et devienne souple et lisse.",
+      "Beurre (8 à 12 min au total) : revenir en vitesse 1 et ajouter {150 g} de beurre mou en 3 ou 4 fois, en attendant que chaque part soit absorbée. Finir 5 à 7 min en vitesse 2 : la pâte doit s'étirer en voile fin sans casser, autour de 24–26 °C.",
+      "Pointage et nuit au froid : bouler rapidement, placer dans un saladier filmé au contact, laisser 1 h à 22–24 °C, puis mettre 12 à 18 h à 4 °C.",
+      "Façonnage : sortir la pâte froide. La diviser en 3 brins égaux d'environ {340 g} (ou, pour un moule à cake, en 6 boules d'environ {170 g}). Rouler sous tension sans trop fariner, tresser, puis poser sur une plaque recouverte de papier cuisson (ou dans le moule beurré).",
+      "Apprêt (1 h 30 à 2 h à 24–26 °C) : couvrir d'un linge ou d'un film non serré, jusqu'à ce que la tresse double de volume, soude ses brins et tremble légèrement.",
+      "Préchauffer le four à 175 °C (chaleur statique). Mélanger {30 g} de lait entier et {5 g} de sucre, puis badigeonner délicatement.",
+      "Cuire 28 à 35 min à 175 °C. Couvrir lâchement d'aluminium si la surface fonce dès 18–20 min.",
+      "Brillance (facultatif) : dès la sortie du four, porter {20 g} d'eau et {20 g} de sucre à ébullition et en passer un voile au pinceau.",
+      "Laisser refroidir sur grille au moins 45 min avant de tirer les fils."
+    ]
+  },
+  {
+    "id": "tajine-legumes",
+    "titre": "Tajine de légumes fondant et épicé",
+    "photo": "assets/photos/tajine-legumes.svg",
+    "portions": 5,
+    "temps_prep": 30,
+    "temps_cuisson": 55,
+    "difficulte": "facile",
+    "categories": [
+      "plat",
+      "végétarien",
+      "mijoté"
+    ],
+    "astuce": "Si les abricots sont très doux, ajouter 15 g de jus de citron frais au service. Garder des coupes larges (3 à 4 cm) pour que les légumes tiennent. Encore meilleur réchauffé le lendemain : garder amandes et herbes à part. Source : Éditions Larousse.",
+    "ingredients": [
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "d'huile d'olive"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "gousses d'ail (environ 10 g)"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de coriandre fraîche, plus 4 brins"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de persil plat"
+      },
+      {
+        "quantite": 6,
+        "unite": "g",
+        "nom": "de cumin moulu"
+      },
+      {
+        "quantite": 6,
+        "unite": "g",
+        "nom": "de gingembre en poudre"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de paprika doux"
+      },
+      {
+        "quantite": 2,
+        "unite": "g",
+        "nom": "de curcuma"
+      },
+      {
+        "quantite": 1,
+        "unite": "g",
+        "nom": "de cannelle"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de sel fin"
+      },
+      {
+        "quantite": 1,
+        "unite": "g",
+        "nom": "de poivre noir"
+      },
+      {
+        "quantite": 290,
+        "unite": "g",
+        "nom": "d'eau chaude ou de bouillon de légumes léger"
+      },
+      {
+        "quantite": 220,
+        "unite": "g",
+        "nom": "d'oignons jaunes"
+      },
+      {
+        "quantite": 120,
+        "unite": "g",
+        "nom": "de concentré de tomate (ou 250 g de tomates concassées)"
+      },
+      {
+        "quantite": 350,
+        "unite": "g",
+        "nom": "de pommes de terre"
+      },
+      {
+        "quantite": 400,
+        "unite": "g",
+        "nom": "de carottes"
+      },
+      {
+        "quantite": 450,
+        "unite": "g",
+        "nom": "de courge butternut ou de potimarron"
+      },
+      {
+        "quantite": 300,
+        "unite": "g",
+        "nom": "de courgettes"
+      },
+      {
+        "quantite": 360,
+        "unite": "g",
+        "nom": "de pois chiches cuits égouttés"
+      },
+      {
+        "quantite": 120,
+        "unite": "g",
+        "nom": "d'abricots secs moelleux"
+      },
+      {
+        "quantite": 60,
+        "unite": "g",
+        "nom": "de citron confit au sel"
+      },
+      {
+        "quantite": 80,
+        "unite": "g",
+        "nom": "d'olives violettes ou vertes dénoyautées"
+      },
+      {
+        "quantite": 30,
+        "unite": "g",
+        "nom": "d'amandes effilées torréfiées"
+      },
+      {
+        "quantite": 350,
+        "unite": "g",
+        "nom": "de semoule (poids sec) ou du pain maison"
+      }
+    ],
+    "etapes": [
+      "Chermoula : dans un bol, mélanger {40 g} d'huile d'olive, {2} gousses d'ail hachées, {15 g} de coriandre ciselée, {15 g} de persil plat ciselé, {6 g} de cumin, {6 g} de gingembre en poudre, {5 g} de paprika doux, {2 g} de curcuma, {1 g} de cannelle, {5 g} de sel et {1 g} de poivre. Délayer avec {40 g} d'eau pour obtenir une pâte souple.",
+      "Base : dans un plat à tajine (ou une cocotte à fond épais), chauffer {20 g} d'huile d'olive à feu doux. Faire suer {220 g} d'oignons émincés 6 min, jusqu'à ce qu'ils soient translucides.",
+      "Incorporer {120 g} de concentré de tomate (ou {250 g} de tomates concassées) et {60 g} de chermoula, puis laisser revenir 2 min en remuant.",
+      "Monter en dôme : déposer au fond {350 g} de pommes de terre en gros quartiers, puis répartir {400 g} de carottes en tronçons épais, {450 g} de courge en cubes de 3 cm et {300 g} de courgettes en gros bâtonnets.",
+      "Glisser entre les légumes {360 g} de pois chiches, {120 g} d'abricots secs et {60 g} de citron confit (chair rincée, écorce en lamelles).",
+      "Mouiller : napper avec le reste de la chermoula, verser {250 g} d'eau chaude ou de bouillon sur les bords sans noyer le dôme, puis poser {4} brins de coriandre.",
+      "Couvrir et laisser mijoter 40 à 45 min à feu très doux. Avec une terre cuite brute, placer un diffuseur de chaleur dessous dès le départ.",
+      "Ajouter {80 g} d'olives et poursuivre 5 min à découvert pour concentrer le jus.",
+      "Parsemer de {30 g} d'amandes effilées et servir brûlant avec {350 g} de semoule (poids sec) ou du pain maison."
+    ]
+  },
+  {
+    "id": "mercimek-corbasi",
+    "titre": "Mercimek çorbası (soupe turque aux lentilles corail)",
+    "photo": "assets/photos/mercimek-corbasi.svg",
+    "portions": 5,
+    "temps_prep": 15,
+    "temps_cuisson": 35,
+    "difficulte": "facile",
+    "categories": [
+      "entrée",
+      "végétarien",
+      "soupe"
+    ],
+    "astuce": "Version sans gluten : remplacer la farine par 20 g de fécule de maïs. Le concentré de tomate peut être remplacé par 15 g de pâte de piment doux (biber salçası).",
+    "ingredients": [
+      {
+        "quantite": 320,
+        "unite": "g",
+        "nom": "de lentilles corail"
+      },
+      {
+        "quantite": 35,
+        "unite": "g",
+        "nom": "de beurre (ou 30 ml d'huile d'olive)"
+      },
+      {
+        "quantite": 180,
+        "unite": "g",
+        "nom": "d'oignon jaune"
+      },
+      {
+        "quantite": 150,
+        "unite": "g",
+        "nom": "de carotte"
+      },
+      {
+        "quantite": 2,
+        "unite": "",
+        "nom": "gousses d'ail (environ 10 g)"
+      },
+      {
+        "quantite": 25,
+        "unite": "g",
+        "nom": "de farine de blé"
+      },
+      {
+        "quantite": 25,
+        "unite": "g",
+        "nom": "de concentré de tomate"
+      },
+      {
+        "quantite": 4,
+        "unite": "g",
+        "nom": "de cumin moulu"
+      },
+      {
+        "quantite": 2,
+        "unite": "g",
+        "nom": "de paprika doux"
+      },
+      {
+        "quantite": 1,
+        "unite": "g",
+        "nom": "de menthe séchée"
+      },
+      {
+        "quantite": 1.5,
+        "unite": "L",
+        "nom": "de bouillon de légumes chaud"
+      },
+      {
+        "quantite": 6,
+        "unite": "g",
+        "nom": "de sel fin (à ajuster)"
+      },
+      {
+        "quantite": 3,
+        "unite": "g",
+        "nom": "de paprika (pour l'huile de service)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "un filet d'huile (pour le service)"
+      },
+      {
+        "quantite": 25,
+        "unite": "ml",
+        "nom": "de jus de citron (un demi-citron)"
+      }
+    ],
+    "etapes": [
+      "Rincer {320 g} de lentilles corail à l'eau froide jusqu'à ce que l'eau soit claire, puis égoutter.",
+      "Dans un faitout, faire fondre {35 g} de beurre (ou {30 ml} d'huile d'olive) à feu moyen. Ajouter {180 g} d'oignon émincé et {150 g} de carotte en dés, et faire revenir 6 à 8 minutes sans colorer.",
+      "Ajouter {2} gousses d'ail hachées et {25 g} de farine (ou {20 g} de fécule de maïs). Mélanger 1 minute pour torréfier.",
+      "Incorporer {25 g} de concentré de tomate (ou {15 g} de biber salçası), {4 g} de cumin, {2 g} de paprika doux et {1 g} de menthe séchée, puis remuer 30 secondes.",
+      "Verser {1,5 L} de bouillon chaud, ajouter les lentilles et {6 g} de sel. Porter à ébullition, puis laisser mijoter à couvert 20 à 25 minutes à feu doux en remuant de temps en temps.",
+      "Mixer finement au mixeur plongeant. Si la soupe est trop épaisse, détendre avec {100} à {200 ml} d'eau chaude.",
+      "Au moment de servir, arroser d'un filet d'huile infusée avec {3 g} de paprika et ajouter dans les bols environ {25 ml} de jus de citron."
+    ]
   }
 ]
