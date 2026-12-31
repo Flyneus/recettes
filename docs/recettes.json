@@ -4285,5 +4285,119 @@
       "Aérer : battre énergiquement quelques instants, jusqu'à voir de fines bulles.",
       "Cuire : chauffer le billig à 210–230 °C, graisser légèrement au tampon, verser une louche et étaler au rozell. Retourner quand les bords se décollent et dorent."
     ]
+  },
+  {
+    "id": "satay-poulet",
+    "titre": "Brochettes satay, sauce cacahuète",
+    "photo": "assets/photos/satay-poulet.svg",
+    "portions": 5,
+    "temps_prep": 40,
+    "temps_cuisson": 20,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "viande",
+      "asiatique"
+    ],
+    "astuce": "Environ 15 à 20 brochettes. Mariner au moins 2 h, idéalement une nuit. Sans viande : cubes de tempeh ou de chou-fleur rôti, marinés dans la même base. Pour arroser en fin de cuisson, tapoter avec une botte de citronnelle trempée dans du lait de coco frais (pas dans la marinade du poulet cru).",
+    "ingredients": [
+      {
+        "quantite": 55,
+        "unite": "g",
+        "nom": "d'échalotes (30 g marinade, 25 g sauce)"
+      },
+      {
+        "quantite": 25,
+        "unite": "g",
+        "nom": "d'ail (15 g marinade, 10 g sauce)"
+      },
+      {
+        "quantite": 20,
+        "unite": "g",
+        "nom": "de cœur de citronnelle (1 tige)"
+      },
+      {
+        "quantite": 15,
+        "unite": "g",
+        "nom": "de gingembre frais"
+      },
+      {
+        "quantite": 10,
+        "unite": "g",
+        "nom": "de curcuma en poudre (ou 25 g frais)"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de coriandre moulue"
+      },
+      {
+        "quantite": 3,
+        "unite": "g",
+        "nom": "de cumin moulu"
+      },
+      {
+        "quantite": 25,
+        "unite": "g",
+        "nom": "de sucre de palme (ou cassonade)"
+      },
+      {
+        "quantite": 6,
+        "unite": "g",
+        "nom": "de sel fin"
+      },
+      {
+        "quantite": 900,
+        "unite": "g",
+        "nom": "de hauts de cuisse de poulet désossés"
+      },
+      {
+        "quantite": 370,
+        "unite": "g",
+        "nom": "de lait de coco entier"
+      },
+      {
+        "quantite": 30,
+        "unite": "ml",
+        "nom": "de sauce soja claire"
+      },
+      {
+        "quantite": 25,
+        "unite": "g",
+        "nom": "d'huile neutre"
+      },
+      {
+        "quantite": 200,
+        "unite": "g",
+        "nom": "de pâte de cacahuète 100 % arachide"
+      },
+      {
+        "quantite": 10,
+        "unite": "ml",
+        "nom": "de jus de citron vert"
+      },
+      {
+        "quantite": 5,
+        "unite": "g",
+        "nom": "de pâte de piment (à ajuster)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "citron vert, concombre, coriandre fraîche, riz jasmin (au choix)"
+      }
+    ],
+    "etapes": [
+      "Bumbu : hacher {30 g} d'échalotes et {15 g} d'ail. Ciseler {20 g} de cœur de citronnelle et râper {15 g} de gingembre.",
+      "Mixer ces aromates avec {10 g} de curcuma en poudre (ou {25 g} frais), {5 g} de coriandre moulue, {3 g} de cumin, {10 g} de sucre de palme et {6 g} de sel, jusqu'à une pâte homogène.",
+      "Tailler {900 g} de poulet en lanières d'environ 1,5 cm d'épaisseur. Mélanger la pâte avec {120 g} de lait de coco et {15 ml} de sauce soja.",
+      "Mariner : enrober le poulet et placer au réfrigérateur au moins 2 h (idéalement une nuit). Faire tremper des pics en bois 30 min dans l'eau froide.",
+      "Monter : égoutter légèrement la viande en gardant la marinade, puis piquer chaque lanière en accordéon.",
+      "Cuire : chauffer très fort un gril, une plancha ou une poêle avec {15 g} d'huile neutre. Saisir 3 à 4 minutes par face en badigeonnant de marinade, sans brûler les sucres. Ne plus badigeonner dans les dernières minutes, et vérifier que le poulet est cuit à cœur.",
+      "Sauce : faire revenir {25 g} d'échalote ciselée et {10 g} d'ail écrasé dans {10 g} d'huile neutre, 2 minutes à feu doux sans coloration.",
+      "Ajouter {200 g} de pâte de cacahuète, {250 g} de lait de coco, {15 g} de sucre de palme, {15 ml} de sauce soja, {10 ml} de jus de citron vert et {5 g} de pâte de piment.",
+      "Laisser mijoter 5 à 8 minutes en remuant, jusqu'à ce que la sauce épaississe et qu'un filet d'huile remonte. Si elle est trop dense, détendre avec {30} à {60 ml} d'eau chaude.",
+      "Servir les brochettes brûlantes avec la sauce à part, des quartiers de citron vert, des rondelles de concombre et, au choix, du riz jasmin ou de la coriandre."
+    ]
   }
 ]
