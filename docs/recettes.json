@@ -4230,5 +4230,60 @@
       "Couvrir et laisser reposer 1 à 2 h au frais (ou une nuit). Si la pâte a trop épaissi, la détendre d'un filet de lait ou d'eau.",
       "Cuire : chauffer une poêle légèrement beurrée à feu moyen-vif. Verser une petite louche en faisant tourner la poêle, cuire environ 1 min jusqu'à ce que les bords se décollent, retourner et cuire encore 30 s."
     ]
+  },
+  {
+    "id": "galettes-ble-noir",
+    "titre": "Galettes de blé noir (sans œuf)",
+    "photo": "assets/photos/galettes-ble-noir.svg",
+    "portions": 6,
+    "temps_prep": 15,
+    "temps_cuisson": 45,
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "végétarien",
+      "breton"
+    ],
+    "astuce": "Environ 18 à 20 galettes, soit 3 par personne. Préparer le pâton la veille (repos idéal de 24 h au frais). Sans billig, une grande poêle bien chaude fait l'affaire.",
+    "ingredients": [
+      {
+        "quantite": 600,
+        "unite": "g",
+        "nom": "de farine de blé noir (sarrasin)"
+      },
+      {
+        "quantite": 18,
+        "unite": "g",
+        "nom": "de gros sel"
+      },
+      {
+        "quantite": 450,
+        "unite": "g",
+        "nom": "d'eau froide (pour le pâton)"
+      },
+      {
+        "quantite": 7,
+        "unite": "g",
+        "nom": "de miel (1 cuillère à café)"
+      },
+      {
+        "quantite": 500,
+        "unite": "g",
+        "nom": "d'eau froide pour détendre (450 à 550 g)"
+      },
+      {
+        "quantite": null,
+        "unite": "",
+        "nom": "matière grasse pour graisser le billig"
+      }
+    ],
+    "etapes": [
+      "Secs : verser {600 g} de farine de blé noir et {18 g} de gros sel dans un saladier, puis mélanger rapidement.",
+      "Pâton : ajouter {450 g} d'eau froide petit à petit, à la main ou au fouet, puis {7 g} de miel. Le pâton doit être épais, souple, homogène et sans grumeaux.",
+      "Repos : couvrir et laisser reposer au frais, idéalement 24 h.",
+      "Détendre : incorporer progressivement {450 g} à {550 g} d'eau froide en fouettant, jusqu'à une pâte fluide qui nappe la louche.",
+      "Aérer : battre énergiquement quelques instants, jusqu'à voir de fines bulles.",
+      "Cuire : chauffer le billig à 210–230 °C, graisser légèrement au tampon, verser une louche et étaler au rozell. Retourner quand les bords se décollent et dorent."
+    ]
   }
 ]
